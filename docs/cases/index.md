@@ -15,8 +15,8 @@
 
 ## 相关入口
 
-- [分析模型库](/models/)
-- [知识研究方法](/guide/knowledge-methodology)
-- [十二大知识模块](/modules/)
-- [人生阶段](/life-stages/)
-- [现实问题解决中心](/problems/)
+- [分析模型库](../models/index.md)
+- [知识研究方法](../guide/knowledge-methodology.md)
+- [十二大知识模块](../modules/index.md)
+- [人生阶段](../life-stages/index.md)
+- [现实问题解决中心](../problems/index.md)

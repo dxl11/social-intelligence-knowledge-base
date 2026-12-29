@@ -13,7 +13,9 @@ const rootDir = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
 /**
  * VitePress 站点配置。
- * 文档源目录为 docs/，公共静态资源位于仓库根目录 public/。
+ * 文档源目录为 docs/，只作为可选网站展示层。
+ * 知识正文和 GitHub 阅读入口位于 knowledge/。
+ * 公共静态资源位于仓库根目录 public/。
  * GitHub Pages 的 base 由 site.config.ts 统一解析，避免写死仓库名。
  */
 export default defineConfig({
@@ -21,6 +23,7 @@ export default defineConfig({
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   srcDir: 'docs',
+  srcExclude: ['README.md'],
   outDir: '.vitepress/dist',
   cacheDir: '.vitepress/cache',
   base: resolveSiteBase(),

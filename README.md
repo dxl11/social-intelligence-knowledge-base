@@ -2,53 +2,77 @@
 
 英文名称：Social Intelligence & Life Navigation Knowledge Base
 
-这是一个面向普通人的综合型社会认知知识库，系统研究人性、心理、社会关系、利益交换、社会规则、组织运行、沟通表达、风险防范、财富认知和人生决策。
+这是一个以 GitHub 为主要阅读入口的 Markdown 知识库。打开本仓库即可直接阅读和理解内容，不需要安装 Node.js、npm，也不需要运行任何命令。
 
-当前仓库已完成骨架建设和第二次架构升级：十二大理论模块、八个人生阶段、七大跨阶段问题方向、网站导航、AI Skill 和质量检查已经建立。知识文章和场景正文将按研究进度逐步补充，尚未完成的内容会显示为 **规划中**。
+本库面向普通人，整理人性、心理、社会关系、利益交换、社会规则、组织运行、沟通表达、风险防范、财富认知和人生决策相关问题。尚未完成研究的内容会标记为 **规划中**。
 
-## 项目交付
+## 项目定位
 
-1. Markdown 知识库
-2. 可供 AI 使用的 Skill
-3. 基于知识库内容的阅读网站
-4. 可长期维护和协作的 Git 仓库
+本项目首先是知识库，不是必须安装和运行的软件。
 
-## 技术架构
+1. GitHub 仓库中的 Markdown 文件就是正式阅读材料。
+2. `knowledge/` 是知识内容的主要存储位置。
+3. `docs/` 是网站展示层，用于增强阅读体验，不是知识正文的唯一来源。
+4. VitePress 和 GitHub Pages 是可选功能。
+5. JSON 校验和 Markdown 链接检查是项目维护者使用的可选工具。
 
-- 网站框架：VitePress
-- 前端：Vue 3
-- 语言：TypeScript
-- 内容：Markdown
-- 配置：JSON / TypeScript
-- 搜索：VitePress 本地搜索
-- 部署：GitHub Pages
-- 自动化：GitHub Actions
+## 普通读者如何阅读
 
-理论正文只保存在 `knowledge/articles/`，场景正文只保存在 `knowledge/scenarios/`。网站页面负责导航和阅读，不另行保存第二份正文。目录、导航和搜索索引尽量由统一 JSON 数据生成。
+直接在 GitHub 中打开下列 Markdown 文件即可：
+
+1. [知识库阅读首页](knowledge/README.md)
+2. [十二大理论知识模块](knowledge/modules.md)
+3. [人生阶段](knowledge/life-stages.md)
+4. [现实问题](knowledge/problems.md)
+5. [场景目录](knowledge/scenarios.md)
+6. [知识研究方法](knowledge/guide/knowledge-methodology.md)
+7. [证据和资料分级标准](knowledge/guide/evidence-standards.md)
+8. [AI Skill](skills/SKILL.md)
+
+推荐路径：
+
+- 想理解机制和概念：从理论知识进入对应模块。
+- 问题发生在特定生活处境中：从人生阶段进入。
+- 已经知道问题类型：从现实问题进入。
+
+当前已入库示例草稿：
+
+- [关系冲突中如何区分事实、感受与利益分歧](knowledge/articles/SI-02-001.md)
+- [宿舍室友长期冲突时如何处理](knowledge/scenarios/UNI-001.md)
+
+普通读者到这里就可以开始阅读。下面的目录结构用于帮助理解仓库，不要求安装任何环境。
 
 ## 目录结构
 
 ```text
 social-intelligence-knowledge-base/
-├── README.md
-├── LICENSE
-├── CONTRIBUTING.md
-├── CHANGELOG.md
-├── ROADMAP.md
-├── package.json
-├── tsconfig.json
-├── site.config.ts
-├── .github/workflows/deploy.yml
-├── docs/                  # 网站导航与阅读页
-├── knowledge/             # 模块、主题、人生阶段、场景与知识正文
-├── templates/             # 文章、场景、案例、模型、资料模板
-├── skills/                # AI Skill
-├── scripts/               # 校验、侧边栏生成、链接检查
-├── .vitepress/            # 网站配置与主题
-└── public/                # 静态资源
+├── README.md                 # 仓库入口：先说明如何阅读
+├── knowledge/                # 知识内容主存储，GitHub 直接阅读
+│   ├── README.md             # 知识库阅读首页
+│   ├── modules.md            # 十二大模块总览
+│   ├── modules/              # 各模块阅读页
+│   ├── life-stages.md        # 人生阶段总览
+│   ├── life-stages/          # 各阶段阅读页
+│   ├── problems.md           # 现实问题索引
+│   ├── scenarios.md          # 场景目录
+│   ├── articles/             # 理论文章正文
+│   ├── scenarios/            # 场景文章正文
+│   ├── cases/                # 案例库
+│   ├── models/               # 分析模型库
+│   ├── sources/              # 参考资料
+│   ├── guide/                # 研究方法与证据标准
+│   └── *.json                # 维护用目录数据
+├── docs/                     # 网站展示层，可选增强阅读
+├── templates/                # 文章、场景、案例、模型、资料模板
+├── skills/                   # AI Skill
+├── scripts/                  # 维护者可选工具
+├── .vitepress/               # 可选网站配置
+└── public/                   # 网站静态资源
 ```
 
-## 十二大模块
+## 知识内容
+
+### 十二大模块
 
 1. 人性与行为心理学
 2. 人际关系与社会交往
@@ -63,56 +87,15 @@ social-intelligence-knowledge-base/
 11. 社会风险与自我保护
 12. 认知成长与个人修养
 
-模块定义见 `knowledge/modules.json`，主题定义见 `knowledge/topics.json`。
+阅读入口：[knowledge/modules.md](knowledge/modules.md)
 
-## 人生阶段与现实问题
+### 人生阶段与现实问题
 
-在保留十二大理论模块的前提下，本库新增两套独立分类：
+1. 八个人生阶段，阅读入口：[knowledge/life-stages.md](knowledge/life-stages.md)
+2. 七大跨阶段问题方向，阅读入口：[knowledge/problems.md](knowledge/problems.md)
+3. 场景目录，阅读入口：[knowledge/scenarios.md](knowledge/scenarios.md)
 
-1. 八个人生阶段，定义见 `knowledge/life-stages.json`
-2. 七大跨阶段问题方向，定义见 `knowledge/scenario-categories.json`
-
-场景目录见 `knowledge/scenarios.json`。理论、人生阶段和现实问题可以互相引用。年龄范围只作为参考。
-
-## 本地运行
-
-需要 Node.js 20 或更高版本。
-
-```bash
-npm install
-npm run validate
-npm run dev
-```
-
-常用命令：
-
-```bash
-npm run dev          # 启动本地阅读网站
-npm run build        # 构建静态站点
-npm run preview      # 预览构建结果
-npm run validate     # 校验模块、主题和文章元数据
-npm run check-links  # 检查内部链接和文章引用
-```
-
-本地开发默认地址以终端输出为准，通常是 `http://localhost:5173`。
-
-## GitHub Pages 部署
-
-仓库名和 GitHub 用户名尚未写死。部署路径由 `site.config.ts` 根据环境变量解析。
-
-1. 将本仓库推送到 GitHub。
-2. 打开仓库 **Settings → Pages**。
-3. 在 **Build and deployment** 中，将 Source 设为 **GitHub Actions**。
-4. 确认默认分支为 `main`。推送到 `main` 后，`.github/workflows/deploy.yml` 会自动校验、构建并部署。
-5. 也可以在 Actions 页面手动运行 **Deploy VitePress site to GitHub Pages**。
-
-路径说明：
-
-- 本地开发和普通构建使用 `/`。
-- GitHub Actions 会设置 `GITHUB_PAGES=true`，并根据 `GITHUB_REPOSITORY` 自动生成 `/<repo>/`。
-- 如果使用自定义域名，请在仓库 **Settings → Secrets and variables → Actions → Variables** 中新增 `SITE_BASE`，值为 `/`。
-
-构建失败时，工作流会直接失败，不会继续部署。
+理论、人生阶段和现实问题可以互相引用。年龄范围只作为参考。
 
 ## 知识管理原则
 
@@ -129,25 +112,65 @@ npm run check-links  # 检查内部链接和文章引用
 
 详见：
 
-- [知识研究方法](docs/guide/knowledge-methodology.md)
-- [证据和资料分级标准](docs/guide/evidence-standards.md)
+- [知识研究方法](knowledge/guide/knowledge-methodology.md)
+- [证据和资料分级标准](knowledge/guide/evidence-standards.md)
 - [贡献规范](CONTRIBUTING.md)
 
-## 新增一篇知识文章
+## 项目维护者说明
+
+以下内容只面向维护者和需要增强阅读体验的人。普通读者可以忽略。
+
+### 可选维护工具
+
+需要 Node.js 20 或更高版本时，才使用下列命令。它们用于校验目录数据和检查链接，不是阅读本知识库的前提。
+
+```bash
+npm install
+npm run validate
+npm run check-links
+npm run generate
+```
+
+- `npm run validate`：校验模块、主题、人生阶段和文章元数据
+- `npm run check-links`：检查内部链接和文章引用
+- `npm run generate`：根据 JSON 目录刷新 GitHub 阅读索引，并生成网站导航
+
+### 新增一篇知识文章
 
 1. 复制 `templates/article-template.md`。
 2. 填写全部元数据字段。
 3. 将文件保存到 `knowledge/articles/`。
-4. 运行 `npm run validate` 和 `npm run check-links`。
-5. 运行 `npm run dev` 检查网站阅读页。
+4. 文章内部链接使用相对 Markdown 路径，例如 `../scenarios/UNI-001.md`。
+5. 维护者可选择运行校验和链接检查。
 
-## 新增一篇场景文章
+### 新增一篇场景文章
 
 1. 在 `knowledge/scenarios.json` 中登记目录条目，状态不得把规划中内容标为已完成。
 2. 复制 `templates/scenario-template.md`。
 3. 填写全部元数据字段，并关联理论模块或理论文章。
 4. 将文件保存到 `knowledge/scenarios/`。
-5. 运行 `npm run validate` 和 `npm run check-links`。
+5. 维护者可选择运行校验和链接检查。
+
+### 可选网站
+
+VitePress 阅读网站和 GitHub Pages 用于增强阅读体验。它们读取 `knowledge/` 中的正文，不另行保存第二份知识内容。
+
+维护者如需本地预览：
+
+```bash
+npm run dev
+npm run build
+npm run preview
+```
+
+如需部署 GitHub Pages：
+
+1. 将仓库推送到 GitHub。
+2. 打开仓库 **Settings → Pages**。
+3. 将 Source 设为 **GitHub Actions**。
+4. 确认默认分支。当前工作流支持 `master` 和 `main`，也可在 Actions 页面手动运行。
+
+即使网站未部署，GitHub 上的 Markdown 仍然可以直接阅读。
 
 ## 许可证
 

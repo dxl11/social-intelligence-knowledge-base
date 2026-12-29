@@ -1,10 +1,12 @@
-# 将 VitePress 站点构建并部署到 GitHub Pages。
+# 将可选 VitePress 站点构建并部署到 GitHub Pages。
+# 普通读者直接阅读仓库中的 Markdown，不依赖本工作流。
 # 仓库名通过 GitHub 内置变量 GITHUB_REPOSITORY 自动解析，无需写死用户名或仓库名。
 name: Deploy VitePress site to GitHub Pages
 
 on:
   push:
     branches:
+      - master
       - main
   workflow_dispatch:
 

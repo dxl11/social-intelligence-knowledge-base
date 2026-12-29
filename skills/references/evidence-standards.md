@@ -1,6 +1,6 @@
 # 证据标准（Skill 用）
 
-完整定义以 `docs/guide/evidence-standards.md` 为准。
+完整定义以 `knowledge/guide/evidence-standards.md` 为准。
 
 | 级别 | 来源类型 |
 | --- | --- |

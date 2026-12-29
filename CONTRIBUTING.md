@@ -1,6 +1,6 @@
 # 贡献规范
 
-感谢参与社会生存与人际认知知识库。本项目接受长期协作，但所有贡献都必须遵守证据约束和安全边界。
+感谢参与社会生存与人际认知知识库。本项目首先是 GitHub 上可直接阅读的 Markdown 知识库。普通读者不需要安装依赖或运行命令。本文件面向准备提交内容的贡献者和维护者。
 
 ## 可以贡献的内容
 
@@ -15,8 +15,8 @@
 
 ## 贡献前请先阅读
 
-- `docs/guide/knowledge-methodology.md`
-- `docs/guide/evidence-standards.md`
+- `knowledge/guide/knowledge-methodology.md`
+- `knowledge/guide/evidence-standards.md`
 - `skills/references/safety-boundaries.md`
 
 ## 必须遵守的原则
@@ -39,13 +39,8 @@
 3. 填写全部元数据：`id`、`title`、`module`、`topic`、`status`、`version`、`created`、`updated`、`evidence_level`、`jurisdiction`、`tags`、`related`、`related_scenarios`、`sources`。
 4. 按模板十五个章节撰写正文。
 5. 将文件保存到 `knowledge/articles/`，不要复制到 `docs/`。
-6. 运行：
-
-```bash
-npm run validate
-npm run check-links
-npm run build
-```
+6. 内部链接使用相对 Markdown 路径，保证 GitHub 可以直接打开。
+7. 维护者可选择运行校验和链接检查。普通贡献者提交 Markdown 即可进入审阅。
 
 ## 场景文章贡献流程
 
@@ -55,7 +50,8 @@ npm run build
 4. 填写全部元数据：`id`、`title`、`life_stage`、`scenario_category`、`problem_type`、`status`、`version`、`created`、`updated`、`tags`、`related_articles`、`related_modules`、`related_cases`、`sources`、`jurisdiction`。
 5. 按模板章节撰写正文，并根据场景性质调整，不要把所有问题简化成话术。
 6. 将文件保存到 `knowledge/scenarios/`，不要复制到 `docs/`。
-7. 运行校验、链接检查和构建。
+7. 内部链接使用相对 Markdown 路径。
+8. 维护者可选择运行校验、链接检查和网站生成。
 
 场景 ID 前缀约定：
 
@@ -88,12 +84,29 @@ npm run build
 - 把单一地区经验写成普遍规则且不标注适用范围
 - 为了填满目录而编写的空洞正文
 
+## 维护者可选检查
+
+普通读者不需要执行这些命令。维护者在合并前可选择运行：
+
+```bash
+npm run validate
+npm run check-links
+npm run generate
+npm run build
+```
+
+- `validate`：JSON 数据校验
+- `check-links`：Markdown 链接检查
+- `generate`：刷新 GitHub 阅读索引和网站导航
+- `build`：构建可选阅读网站
+
 ## 文档与代码
 
 - 所有文本文件使用 UTF-8。
 - 中文路径可用，但知识条目文件名建议使用稳定 ID。
-- 修改模块或主题时，必须同步更新 JSON 数据，并运行生成脚本。
+- 修改模块或主题时，必须同步更新 JSON 数据。GitHub 阅读索引由维护者按需重新生成。
 - 公共函数需要保留参数、返回值和异常说明。
+- 不要为了网站运行而改动 `knowledge/` 的基本结构。
 
 ## 提交建议
 

@@ -6,6 +6,8 @@ import {
   scenariosForArticle
 } from './lib/catalog.ts'
 import { stringifyFrontMatter } from './lib/frontmatter.ts'
+import { generateGithubIndex } from './generate-github-index.ts'
+import { rewriteKnowledgeLinksForSite } from './lib/github-links.ts'
 import { buildScenarioSidebar, generateScenarioPages } from './lib/generate-scenario-pages.ts'
 import {
   loadArticles,
@@ -30,8 +32,9 @@ import type {
 } from './lib/types.ts'
 
 /**
- * 根据模块、主题、人生阶段、问题方向和文章数据生成网站导航与阅读页。
+ * 根据模块、主题、人生阶段、问题方向和文章数据生成网站导航、阅读页和 GitHub 阅读索引。
  * 理论正文只从 knowledge/articles/ 读取，场景正文只从 knowledge/scenarios/ 读取。
+ * GitHub 阅读索引写入 knowledge/，网站页面写入 docs/。
  */
 export function generateSidebar(): void {
   const modules = loadModules()
@@ -47,6 +50,7 @@ export function generateSidebar(): void {
   writeArticlePages(modules, topics, articles, scenarios)
   writeArticleIndex(articles)
   generateScenarioPages(modules, lifeStages, problemTypes, scenarios, scenarioArticles, articles)
+  generateGithubIndex()
 
   console.log(
     `已生成侧边栏、${topics.length} 个主题导航页、${articles.length} 个理论文章阅读页、${lifeStages.length} 个人生阶段，以及 ${scenarios.length} 个场景阅读页。`
@@ -291,7 +295,7 @@ function writeArticlePages(
       `- 适用地区：${meta.jurisdiction}`,
       `- 版本：${meta.version}`,
       '',
-      stripLeadingTitle(article.body, meta.title),
+      rewriteKnowledgeLinksForSite(stripLeadingTitle(article.body, meta.title)),
       '',
       '## 关联现实场景',
       '',

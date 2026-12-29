@@ -15,6 +15,6 @@
 
 ## 相关入口
 
-- [案例库](/cases/)
-- [知识研究方法](/guide/knowledge-methodology)
-- [AI 分析工作流](/about/)
+- [案例库](../cases/index.md)
+- [知识研究方法](../guide/knowledge-methodology.md)
+- [AI 分析工作流](../about/index.md)

@@ -11,6 +11,7 @@ import {
   statusLabel
 } from './catalog.ts'
 import { stringifyScenarioFrontMatter } from './frontmatter.ts'
+import { rewriteKnowledgeLinksForSite } from './github-links.ts'
 import { DOCS_DIR } from './paths.ts'
 import { articlePagePath, scenarioPagePath } from './scenario-ids.ts'
 import type {
@@ -475,7 +476,7 @@ function writeScenarioReadingPages(
         : item.related_cases.map((caseId) => `- ${caseId}`).join('\n')
 
     const body = article
-      ? stripLeadingTitle(article.body, item.title)
+      ? rewriteKnowledgeLinksForSite(stripLeadingTitle(article.body, item.title))
       : [
           '## 建设状态',
           '',

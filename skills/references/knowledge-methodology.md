@@ -1,6 +1,6 @@
 # 知识研究方法（Skill 用）
 
-本文件供分析助手在回答时遵守。完整项目规范以 `docs/guide/knowledge-methodology.md` 为准。
+本文件供分析助手在回答时遵守。完整项目规范以 `knowledge/guide/knowledge-methodology.md` 为准。
 
 ## 必须遵守
 
