@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "jsx": "preserve",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@knowledge/*": ["knowledge/*"],
+      "@site/*": ["*"]
+    }
+  },
+  "include": [
+    "site.config.ts",
+    "scripts/**/*.ts",
+    ".vitepress/**/*.ts",
+    ".vitepress/**/*.vue",
+    "knowledge/**/*.json"
+  ]
+}

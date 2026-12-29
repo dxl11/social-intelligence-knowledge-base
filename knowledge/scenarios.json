@@ -1,0 +1,1691 @@
+{
+  "schemaVersion": "1.1.0",
+  "updated": "2026-12-29",
+  "note": "本文件是场景目录的权威清单。正文如已撰写，保存在 knowledge/scenarios/，状态以文章元数据为准。规划中条目不得标记为已完成。",
+  "scenarios": [
+    {
+      "id": "TEA-001",
+      "title": "被同学孤立或排挤时如何判断处境",
+      "life_stage": [
+        "01"
+      ],
+      "scenario_category": "01-01",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "青少年与学生阶段",
+        "同学关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "TEA-002",
+      "title": "校园中难以融入集体时如何看待自己的处境",
+      "life_stage": [
+        "01"
+      ],
+      "scenario_category": "01-02",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "青少年与学生阶段",
+        "校园交往"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "TEA-003",
+      "title": "与老师发生冲突后如何保护自己并继续学习",
+      "life_stage": [
+        "01"
+      ],
+      "scenario_category": "01-03",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "青少年与学生阶段",
+        "师生关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "TEA-004",
+      "title": "与父母期望冲突时如何表达自己的想法",
+      "life_stage": [
+        "01"
+      ],
+      "scenario_category": "01-04",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "青少年与学生阶段",
+        "家庭关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "TEA-005",
+      "title": "青少年情感困扰中如何区分喜欢、压力与边界",
+      "life_stage": [
+        "01"
+      ],
+      "scenario_category": "01-05",
+      "problem_type": "07",
+      "status": "planned",
+      "tags": [
+        "青少年与学生阶段",
+        "青少年情感"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "TEA-006",
+      "title": "自我评价过低时如何避免被单一比较定义",
+      "life_stage": [
+        "01"
+      ],
+      "scenario_category": "01-06",
+      "problem_type": "07",
+      "status": "planned",
+      "tags": [
+        "青少年与学生阶段",
+        "自我成长"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "TEA-007",
+      "title": "网络社交中遭遇嘲讽或隐私泄露时如何应对",
+      "life_stage": [
+        "01"
+      ],
+      "scenario_category": "01-07",
+      "problem_type": "05",
+      "status": "planned",
+      "tags": [
+        "青少年与学生阶段",
+        "网络社交"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-001",
+      "title": "宿舍室友长期冲突时如何处理",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-01",
+      "problem_type": "04",
+      "status": "draft",
+      "tags": [
+        "大学生与校园生活阶段",
+        "宿舍与室友关系"
+      ],
+      "related_articles": [
+        "SI-02-001"
+      ],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-002",
+      "title": "大学里难以建立稳定朋友关系时如何判断原因",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-02",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "朋友与校园社交"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "03",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-003",
+      "title": "校园恋爱中出现控制或反复拉扯时如何看待",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-03",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "校园恋爱与情感"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "03",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-004",
+      "title": "小组作业中分工严重不均时如何处理",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-04",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "学习与校园合作"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "03",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-005",
+      "title": "社团或学生组织中被过度摊派事务时如何应对",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-05",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "社团与学生组织"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "03",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-006",
+      "title": "与导师沟通不畅或期待不一致时如何处理",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-06",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "师生与导师关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "03",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-007",
+      "title": "兼职或实习中承诺与实际安排不符时如何判断",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-07",
+      "problem_type": "06",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "兼职、实习与求职"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "03",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-008",
+      "title": "同学之间借贷或共同消费产生矛盾时如何处理",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-08",
+      "problem_type": "02",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "金钱与消费问题"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "03",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-009",
+      "title": "进入大学后持续不适应时如何拆解问题",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-09",
+      "problem_type": "07",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "个人成长与校园适应"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "03",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-010",
+      "title": "校园中遇到骚扰、欺凌或人身威胁时如何识别风险",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-10",
+      "problem_type": "05",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "校园安全与风险"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "03",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-001",
+      "title": "初入职场后持续紧张和不适应时如何判断",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-01",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "职场适应"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-002",
+      "title": "上级安排明显超出职责范围时如何应对",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-02",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "上下级关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-003",
+      "title": "同事推诿或抢功时如何保护自己的工作成果",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-03",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "同事关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-004",
+      "title": "工作分配不公且无人说明标准时如何处理",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-04",
+      "problem_type": "02",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "工作分配"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-005",
+      "title": "汇报和沟通反复被误解时如何澄清事实",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-05",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "职场沟通"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-006",
+      "title": "第一份工作与预期差距很大时如何做去留判断",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-06",
+      "problem_type": "06",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "职业发展"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-007",
+      "title": "试用期权益不清或被要求放弃权利时如何识别风险",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-07",
+      "problem_type": "05",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "劳动权益"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-008",
+      "title": "同事频繁越界打听隐私或占用私人时间时如何应对",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-08",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "人际边界"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-009",
+      "title": "遭遇职场欺凌、威胁或打击报复时如何升级处理",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-09",
+      "problem_type": "05",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "职场风险"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CAR-010",
+      "title": "收入刚能覆盖生活时如何安排独立生活",
+      "life_stage": [
+        "03"
+      ],
+      "scenario_category": "03-10",
+      "problem_type": "06",
+      "status": "planned",
+      "tags": [
+        "毕业生与初入职场阶段",
+        "经济独立与生活适应"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ADT-001",
+      "title": "朋友关系逐渐疏远时如何判断是否需要修复",
+      "life_stage": [
+        "04"
+      ],
+      "scenario_category": "04-01",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "成年人日常社会生活阶段",
+        "朋友关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ADT-002",
+      "title": "社交场合中持续感到被比较或被利用时如何看待",
+      "life_stage": [
+        "04"
+      ],
+      "scenario_category": "04-02",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "成年人日常社会生活阶段",
+        "社会交往"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ADT-003",
+      "title": "朋友或熟人借钱不还时如何处理",
+      "life_stage": [
+        "04"
+      ],
+      "scenario_category": "04-03",
+      "problem_type": "02",
+      "status": "planned",
+      "tags": [
+        "成年人日常社会生活阶段",
+        "金钱往来"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ADT-004",
+      "title": "邻里噪音或公共空间冲突时如何处理",
+      "life_stage": [
+        "04"
+      ],
+      "scenario_category": "04-04",
+      "problem_type": "04",
+      "status": "planned",
+      "tags": [
+        "成年人日常社会生活阶段",
+        "邻里关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ADT-005",
+      "title": "租房中遇到押金、维修或房东纠纷时如何应对",
+      "life_stage": [
+        "04"
+      ],
+      "scenario_category": "04-05",
+      "problem_type": "05",
+      "status": "planned",
+      "tags": [
+        "成年人日常社会生活阶段",
+        "租房生活"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ADT-006",
+      "title": "人情往来变成单方面索取时如何设定边界",
+      "life_stage": [
+        "04"
+      ],
+      "scenario_category": "04-06",
+      "problem_type": "02",
+      "status": "planned",
+      "tags": [
+        "成年人日常社会生活阶段",
+        "人情往来"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ADT-007",
+      "title": "消费攀比或冲动消费影响生活时如何判断",
+      "life_stage": [
+        "04"
+      ],
+      "scenario_category": "04-07",
+      "problem_type": "02",
+      "status": "planned",
+      "tags": [
+        "成年人日常社会生活阶段",
+        "消费生活"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ADT-008",
+      "title": "日常生活中遇到诈骗或财产风险时如何识别",
+      "life_stage": [
+        "04"
+      ],
+      "scenario_category": "04-08",
+      "problem_type": "05",
+      "status": "planned",
+      "tags": [
+        "成年人日常社会生活阶段",
+        "社会安全"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ADT-009",
+      "title": "成年人长期自我否定时如何区分事实与评价",
+      "life_stage": [
+        "04"
+      ],
+      "scenario_category": "04-09",
+      "problem_type": "07",
+      "status": "planned",
+      "tags": [
+        "成年人日常社会生活阶段",
+        "自我成长"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-001",
+      "title": "恋爱选择中难以判断对方是否合适时如何收集信息",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-01",
+      "problem_type": "06",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "恋爱选择"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-002",
+      "title": "恋爱相处中反复争吵却无法解决问题时如何处理",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-02",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "恋爱相处"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-003",
+      "title": "婚前对金钱、家庭和生活方式分歧很大时如何面对",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-03",
+      "problem_type": "06",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "婚前问题"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-004",
+      "title": "婚后家务和责任分配失衡时如何沟通",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-04",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "婚后生活"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-005",
+      "title": "夫妻沟通中一方长期回避或贬低对方时如何处理",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-05",
+      "problem_type": "04",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "夫妻沟通"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-006",
+      "title": "伴侣与原生家庭边界不清时如何处理",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-06",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "家庭边界"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-007",
+      "title": "关系中出现隐瞒、欺骗或信任破裂时如何判断",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-07",
+      "problem_type": "03",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "忠诚与信任"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-008",
+      "title": "伴侣在子女养育问题上严重冲突时如何处理",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-08",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "子女问题"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-009",
+      "title": "婚姻出现长期冷暴力或分离意向时如何识别风险",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-09",
+      "problem_type": "04",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "婚姻危机"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "REL-010",
+      "title": "家庭财务不透明或财产安排争议时如何处理",
+      "life_stage": [
+        "05"
+      ],
+      "scenario_category": "05-10",
+      "problem_type": "02",
+      "status": "planned",
+      "tags": [
+        "恋爱、婚姻与伴侣关系阶段",
+        "家庭财务与财产"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "FAM-001",
+      "title": "亲子冲突长期无法沟通时如何拆解问题",
+      "life_stage": [
+        "06"
+      ],
+      "scenario_category": "06-01",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "家庭关系与代际关系阶段",
+        "亲子关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "05",
+        "08"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "FAM-002",
+      "title": "父母养老责任在子女之间分配不均时如何处理",
+      "life_stage": [
+        "06"
+      ],
+      "scenario_category": "06-02",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "家庭关系与代际关系阶段",
+        "父母养老"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "05",
+        "08"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "FAM-003",
+      "title": "兄弟姐妹因赡养或财产发生矛盾时如何处理",
+      "life_stage": [
+        "06"
+      ],
+      "scenario_category": "06-03",
+      "problem_type": "04",
+      "status": "planned",
+      "tags": [
+        "家庭关系与代际关系阶段",
+        "兄弟姐妹关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "05",
+        "08"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "FAM-004",
+      "title": "家庭共同财务缺少规则时如何建立边界",
+      "life_stage": [
+        "06"
+      ],
+      "scenario_category": "06-04",
+      "problem_type": "02",
+      "status": "planned",
+      "tags": [
+        "家庭关系与代际关系阶段",
+        "家庭财务"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "05",
+        "08"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "FAM-005",
+      "title": "亲属频繁干涉私人决定时如何应对",
+      "life_stage": [
+        "06"
+      ],
+      "scenario_category": "06-05",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "家庭关系与代际关系阶段",
+        "亲属交往"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "05",
+        "08"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "FAM-006",
+      "title": "亲家之间因礼俗或责任发生冲突时如何处理",
+      "life_stage": [
+        "06"
+      ],
+      "scenario_category": "06-06",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "家庭关系与代际关系阶段",
+        "亲家关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "05",
+        "08"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "FAM-007",
+      "title": "家庭责任长期由一人承担时如何重新协商",
+      "life_stage": [
+        "06"
+      ],
+      "scenario_category": "06-07",
+      "problem_type": "04",
+      "status": "planned",
+      "tags": [
+        "家庭关系与代际关系阶段",
+        "家庭责任分配"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "05",
+        "08"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "MID-001",
+      "title": "中年事业停滞或失业压力下如何判断下一步",
+      "life_stage": [
+        "07"
+      ],
+      "scenario_category": "07-01",
+      "problem_type": "07",
+      "status": "planned",
+      "tags": [
+        "中年生活阶段",
+        "事业压力"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "07",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "MID-002",
+      "title": "中年夫妻关系冷淡或冲突增多时如何看待",
+      "life_stage": [
+        "07"
+      ],
+      "scenario_category": "07-02",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "中年生活阶段",
+        "夫妻关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "07",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "MID-003",
+      "title": "子女教育焦虑演变为家庭冲突时如何处理",
+      "life_stage": [
+        "07"
+      ],
+      "scenario_category": "07-03",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "中年生活阶段",
+        "子女教育"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "07",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "MID-004",
+      "title": "同时面对子女教育和父母养老时如何安排优先级",
+      "life_stage": [
+        "07"
+      ],
+      "scenario_category": "07-04",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "中年生活阶段",
+        "父母养老"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "07",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "MID-005",
+      "title": "家庭收入下降或债务压力增大时如何处理",
+      "life_stage": [
+        "07"
+      ],
+      "scenario_category": "07-05",
+      "problem_type": "02",
+      "status": "planned",
+      "tags": [
+        "中年生活阶段",
+        "家庭财务"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "07",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "MID-006",
+      "title": "中年社交圈缩小后如何判断孤独与关系需求",
+      "life_stage": [
+        "07"
+      ],
+      "scenario_category": "07-06",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "中年生活阶段",
+        "人际关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "07",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "MID-007",
+      "title": "面临转行、迁居或其他重大人生选择时如何决策",
+      "life_stage": [
+        "07"
+      ],
+      "scenario_category": "07-07",
+      "problem_type": "06",
+      "status": "planned",
+      "tags": [
+        "中年生活阶段",
+        "人生选择"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "07",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "MID-008",
+      "title": "健康问题开始影响工作和家庭时如何调整生活",
+      "life_stage": [
+        "07"
+      ],
+      "scenario_category": "07-08",
+      "problem_type": "07",
+      "status": "planned",
+      "tags": [
+        "中年生活阶段",
+        "健康与生活"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "07",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ELD-001",
+      "title": "养老方式选择中家庭意见不一致时如何处理",
+      "life_stage": [
+        "08"
+      ],
+      "scenario_category": "08-01",
+      "problem_type": "06",
+      "status": "planned",
+      "tags": [
+        "老年生活与晚年阶段",
+        "养老生活"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "06",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ELD-002",
+      "title": "与成年子女关系疏远或冲突时如何沟通",
+      "life_stage": [
+        "08"
+      ],
+      "scenario_category": "08-02",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "老年生活与晚年阶段",
+        "子女关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "06",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ELD-003",
+      "title": "晚年财产保管和继承安排存在风险时如何保护自己",
+      "life_stage": [
+        "08"
+      ],
+      "scenario_category": "08-03",
+      "problem_type": "05",
+      "status": "planned",
+      "tags": [
+        "老年生活与晚年阶段",
+        "财产保护"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "06",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ELD-004",
+      "title": "晚年亲密关系中出现依赖或控制时如何判断",
+      "life_stage": [
+        "08"
+      ],
+      "scenario_category": "08-04",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "老年生活与晚年阶段",
+        "亲密关系"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "06",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ELD-005",
+      "title": "退休后社交减少、归属感下降时如何看待",
+      "life_stage": [
+        "08"
+      ],
+      "scenario_category": "08-05",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "老年生活与晚年阶段",
+        "社会交往"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "06",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ELD-006",
+      "title": "健康照护责任不清或照护者压力过大时如何处理",
+      "life_stage": [
+        "08"
+      ],
+      "scenario_category": "08-06",
+      "problem_type": "07",
+      "status": "planned",
+      "tags": [
+        "老年生活与晚年阶段",
+        "健康照护"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "06",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ELD-007",
+      "title": "老年人遭遇诈骗或不当诱导时如何识别风险",
+      "life_stage": [
+        "08"
+      ],
+      "scenario_category": "08-07",
+      "problem_type": "05",
+      "status": "planned",
+      "tags": [
+        "老年生活与晚年阶段",
+        "社会风险"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "06",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "ELD-008",
+      "title": "晚年生活安排缺少共识时如何做长期规划",
+      "life_stage": [
+        "08"
+      ],
+      "scenario_category": "08-08",
+      "problem_type": "06",
+      "status": "planned",
+      "tags": [
+        "老年生活与晚年阶段",
+        "晚年规划"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "06",
+        "08",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "CRO-001",
+      "title": "同一冲突同时涉及多个生活阶段时如何拆解",
+      "life_stage": [
+        "03",
+        "04",
+        "05"
+      ],
+      "scenario_category": "03-08",
+      "problem_type": "04",
+      "status": "planned",
+      "tags": [
+        "跨阶段",
+        "边界",
+        "冲突"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "05",
+        "10"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    }
+  ]
+}

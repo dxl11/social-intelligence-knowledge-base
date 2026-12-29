@@ -1,0 +1,25 @@
+{
+  "name": "social-intelligence-knowledge-base",
+  "version": "0.2.0",
+  "private": true,
+  "description": "社会生存与人际认知知识库 / Social Intelligence & Life Navigation Knowledge Base",
+  "type": "module",
+  "scripts": {
+    "generate": "tsx scripts/generate-sidebar.ts",
+    "dev": "npm run generate && vitepress dev",
+    "build": "npm run generate && vitepress build",
+    "preview": "vitepress preview",
+    "validate": "tsx scripts/validate-knowledge.ts",
+    "check-links": "npm run generate && tsx scripts/check-links.ts"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.7",
+    "tsx": "4.23.17",
+    "typescript": "5.9.3",
+    "vitepress": "1.6.4",
+    "vue": "3.5.48"
+  }
+}

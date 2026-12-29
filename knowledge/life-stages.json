@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.1.0",
+  "updated": "2026-12-29",
+  "note": "年龄范围只作为参考，不得将所有人机械地按照年龄分类。同一现实问题可以关联多个阶段。",
+  "lifeStages": [
+    {
+      "id": "01",
+      "order": 1,
+      "slug": "01-teen-student",
+      "title": "青少年与学生阶段",
+      "englishTitle": "Adolescence and School Years",
+      "ageHint": "参考年龄大约为 12 至 18 岁，仅供理解常见处境，不以年龄作为唯一划分标准。",
+      "summary": "关注中学及同龄学生在同学、师生、家庭、情感、网络和自我成长中的常见处境。",
+      "status": "planned",
+      "relatedModules": ["01", "02", "05", "06", "08", "11", "12"],
+      "categories": [
+        { "id": "01-01", "order": 1, "slug": "classmate-relations", "title": "同学关系" },
+        { "id": "01-02", "order": 2, "slug": "campus-interaction", "title": "校园交往" },
+        { "id": "01-03", "order": 3, "slug": "teacher-student", "title": "师生关系" },
+        { "id": "01-04", "order": 4, "slug": "family-relations", "title": "家庭关系" },
+        { "id": "01-05", "order": 5, "slug": "teen-emotions", "title": "青少年情感" },
+        { "id": "01-06", "order": 6, "slug": "self-growth", "title": "自我成长" },
+        { "id": "01-07", "order": 7, "slug": "online-social", "title": "网络社交" }
+      ]
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "slug": "02-university",
+      "title": "大学生与校园生活阶段",
+      "englishTitle": "University and Campus Life",
+      "ageHint": "参考对象为大学生及同等校园生活阶段，不以年龄作为唯一划分标准。",
+      "summary": "关注宿舍、校园社交、恋爱、学习合作、社团、师生、实习求职、消费和校园安全。",
+      "status": "planned",
+      "relatedModules": ["01", "02", "03", "05", "06", "07", "09", "11", "12"],
+      "categories": [
+        { "id": "02-01", "order": 1, "slug": "dorm-roommates", "title": "宿舍与室友关系" },
+        { "id": "02-02", "order": 2, "slug": "friends-campus-social", "title": "朋友与校园社交" },
+        { "id": "02-03", "order": 3, "slug": "campus-romance", "title": "校园恋爱与情感" },
+        { "id": "02-04", "order": 4, "slug": "study-cooperation", "title": "学习与校园合作" },
+        { "id": "02-05", "order": 5, "slug": "clubs-organizations", "title": "社团与学生组织" },
+        { "id": "02-06", "order": 6, "slug": "teacher-advisor", "title": "师生与导师关系" },
+        { "id": "02-07", "order": 7, "slug": "part-time-internship-job", "title": "兼职、实习与求职" },
+        { "id": "02-08", "order": 8, "slug": "money-consumption", "title": "金钱与消费问题" },
+        { "id": "02-09", "order": 9, "slug": "campus-adaptation", "title": "个人成长与校园适应" },
+        { "id": "02-10", "order": 10, "slug": "campus-safety", "title": "校园安全与风险" }
+      ]
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "slug": "03-career-start",
+      "title": "毕业生与初入职场阶段",
+      "englishTitle": "Graduates and Early Career",
+      "ageHint": "参考对象为即将毕业或刚进入职场的人，不以年龄作为唯一划分标准。",
+      "summary": "关注职场适应、上下级与同事关系、工作分配、沟通、发展、权益、边界、风险和经济独立。",
+      "status": "planned",
+      "relatedModules": ["02", "03", "04", "05", "06", "07", "09", "10", "11"],
+      "categories": [
+        { "id": "03-01", "order": 1, "slug": "workplace-adaptation", "title": "职场适应" },
+        { "id": "03-02", "order": 2, "slug": "supervisor-relations", "title": "上下级关系" },
+        { "id": "03-03", "order": 3, "slug": "coworker-relations", "title": "同事关系" },
+        { "id": "03-04", "order": 4, "slug": "work-allocation", "title": "工作分配" },
+        { "id": "03-05", "order": 5, "slug": "workplace-communication", "title": "职场沟通" },
+        { "id": "03-06", "order": 6, "slug": "career-development", "title": "职业发展" },
+        { "id": "03-07", "order": 7, "slug": "labor-rights", "title": "劳动权益" },
+        { "id": "03-08", "order": 8, "slug": "interpersonal-boundaries", "title": "人际边界" },
+        { "id": "03-09", "order": 9, "slug": "workplace-risks", "title": "职场风险" },
+        { "id": "03-10", "order": 10, "slug": "financial-independence", "title": "经济独立与生活适应" }
+      ]
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "slug": "04-adult-life",
+      "title": "成年人日常社会生活阶段",
+      "englishTitle": "Everyday Adult Social Life",
+      "ageHint": "覆盖成年人日常社会生活，不以固定年龄段作为唯一划分标准。",
+      "summary": "关注朋友、社交、金钱往来、邻里、租房、人情、消费、社会安全和日常自我成长。",
+      "status": "planned",
+      "relatedModules": ["02", "03", "04", "05", "06", "09", "11", "12"],
+      "categories": [
+        { "id": "04-01", "order": 1, "slug": "friendship", "title": "朋友关系" },
+        { "id": "04-02", "order": 2, "slug": "social-interaction", "title": "社会交往" },
+        { "id": "04-03", "order": 3, "slug": "money-dealings", "title": "金钱往来" },
+        { "id": "04-04", "order": 4, "slug": "neighbors", "title": "邻里关系" },
+        { "id": "04-05", "order": 5, "slug": "renting", "title": "租房生活" },
+        { "id": "04-06", "order": 6, "slug": "favor-exchange", "title": "人情往来" },
+        { "id": "04-07", "order": 7, "slug": "consumption-life", "title": "消费生活" },
+        { "id": "04-08", "order": 8, "slug": "social-safety", "title": "社会安全" },
+        { "id": "04-09", "order": 9, "slug": "self-growth", "title": "自我成长" }
+      ]
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "slug": "05-intimate-relationship",
+      "title": "恋爱、婚姻与伴侣关系阶段",
+      "englishTitle": "Romance, Marriage and Partnership",
+      "ageHint": "按恋爱、婚姻或伴侣关系状态归类，不以年龄作为唯一划分标准。",
+      "summary": "关注恋爱选择与相处、婚前婚后、夫妻沟通、家庭边界、信任、子女、婚姻危机和家庭财务。",
+      "status": "planned",
+      "relatedModules": ["01", "02", "05", "06", "08", "09", "11", "12"],
+      "categories": [
+        { "id": "05-01", "order": 1, "slug": "partner-choice", "title": "恋爱选择" },
+        { "id": "05-02", "order": 2, "slug": "dating-life", "title": "恋爱相处" },
+        { "id": "05-03", "order": 3, "slug": "premarital-issues", "title": "婚前问题" },
+        { "id": "05-04", "order": 4, "slug": "married-life", "title": "婚后生活" },
+        { "id": "05-05", "order": 5, "slug": "couple-communication", "title": "夫妻沟通" },
+        { "id": "05-06", "order": 6, "slug": "family-boundaries", "title": "家庭边界" },
+        { "id": "05-07", "order": 7, "slug": "loyalty-trust", "title": "忠诚与信任" },
+        { "id": "05-08", "order": 8, "slug": "children-issues", "title": "子女问题" },
+        { "id": "05-09", "order": 9, "slug": "marriage-crisis", "title": "婚姻危机" },
+        { "id": "05-10", "order": 10, "slug": "family-finance-property", "title": "家庭财务与财产" }
+      ]
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "slug": "06-family-generations",
+      "title": "家庭关系与代际关系阶段",
+      "englishTitle": "Family and Intergenerational Relations",
+      "ageHint": "按家庭角色和代际关系归类，不以年龄作为唯一划分标准。",
+      "summary": "关注亲子、养老、兄弟姐妹、家庭财务、亲属、亲家和家庭责任分配。",
+      "status": "planned",
+      "relatedModules": ["02", "03", "05", "08", "09", "11", "12"],
+      "categories": [
+        { "id": "06-01", "order": 1, "slug": "parent-child", "title": "亲子关系" },
+        { "id": "06-02", "order": 2, "slug": "elder-care", "title": "父母养老" },
+        { "id": "06-03", "order": 3, "slug": "siblings", "title": "兄弟姐妹关系" },
+        { "id": "06-04", "order": 4, "slug": "family-finance", "title": "家庭财务" },
+        { "id": "06-05", "order": 5, "slug": "relatives", "title": "亲属交往" },
+        { "id": "06-06", "order": 6, "slug": "in-laws", "title": "亲家关系" },
+        { "id": "06-07", "order": 7, "slug": "family-responsibility", "title": "家庭责任分配" }
+      ]
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "slug": "07-midlife",
+      "title": "中年生活阶段",
+      "englishTitle": "Midlife",
+      "ageHint": "参考年龄大约为 40 至 60 岁，仅供理解常见处境，不以年龄作为唯一划分标准。",
+      "summary": "关注事业压力、夫妻关系、子女教育、父母养老、家庭财务、人际、人生选择和健康生活。",
+      "status": "planned",
+      "relatedModules": ["02", "07", "08", "09", "10", "11", "12"],
+      "categories": [
+        { "id": "07-01", "order": 1, "slug": "career-pressure", "title": "事业压力" },
+        { "id": "07-02", "order": 2, "slug": "couple-relations", "title": "夫妻关系" },
+        { "id": "07-03", "order": 3, "slug": "children-education", "title": "子女教育" },
+        { "id": "07-04", "order": 4, "slug": "elder-care", "title": "父母养老" },
+        { "id": "07-05", "order": 5, "slug": "family-finance", "title": "家庭财务" },
+        { "id": "07-06", "order": 6, "slug": "interpersonal-relations", "title": "人际关系" },
+        { "id": "07-07", "order": 7, "slug": "life-choices", "title": "人生选择" },
+        { "id": "07-08", "order": 8, "slug": "health-life", "title": "健康与生活" }
+      ]
+    },
+    {
+      "id": "08",
+      "order": 8,
+      "slug": "08-elder-life",
+      "title": "老年生活与晚年阶段",
+      "englishTitle": "Later Life and Aging",
+      "ageHint": "参考年龄大约为 60 岁以上，仅供理解常见处境，不以年龄作为唯一划分标准。",
+      "summary": "关注养老生活、子女关系、财产保护、亲密关系、社会交往、健康照护、社会风险和晚年规划。",
+      "status": "planned",
+      "relatedModules": ["02", "06", "08", "09", "10", "11", "12"],
+      "categories": [
+        { "id": "08-01", "order": 1, "slug": "elder-living", "title": "养老生活" },
+        { "id": "08-02", "order": 2, "slug": "children-relations", "title": "子女关系" },
+        { "id": "08-03", "order": 3, "slug": "property-protection", "title": "财产保护" },
+        { "id": "08-04", "order": 4, "slug": "intimate-relations", "title": "亲密关系" },
+        { "id": "08-05", "order": 5, "slug": "social-interaction", "title": "社会交往" },
+        { "id": "08-06", "order": 6, "slug": "health-care", "title": "健康照护" },
+        { "id": "08-07", "order": 7, "slug": "social-risks", "title": "社会风险" },
+        { "id": "08-08", "order": 8, "slug": "later-life-planning", "title": "晚年规划" }
+      ]
+    }
+  ]
+}

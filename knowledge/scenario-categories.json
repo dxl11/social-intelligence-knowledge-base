@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.1.0",
+  "updated": "2026-12-29",
+  "problemTypes": [
+    {
+      "id": "01",
+      "order": 1,
+      "slug": "relationship-dilemmas",
+      "title": "人际关系困境",
+      "summary": "处理朋友、同学、同事、伴侣和家人之间的相处困难、疏远、误会与关系失衡。",
+      "status": "planned"
+    },
+    {
+      "id": "02",
+      "order": 2,
+      "slug": "interest-money-disputes",
+      "title": "利益与金钱纠纷",
+      "summary": "处理借贷、消费、分配、报酬、共同财务和资源争夺中的现实利益问题。",
+      "status": "planned"
+    },
+    {
+      "id": "03",
+      "order": 3,
+      "slug": "deception-manipulation",
+      "title": "欺骗与操纵",
+      "summary": "识别虚假承诺、信息隐瞒、情感操控和其他不当影响，并保留判断所需的不确定性。",
+      "status": "planned"
+    },
+    {
+      "id": "04",
+      "order": 4,
+      "slug": "conflict-disputes",
+      "title": "冲突与矛盾",
+      "summary": "处理争执升级、长期积怨、立场对立和难以直接沟通的现实冲突。",
+      "status": "planned"
+    },
+    {
+      "id": "05",
+      "order": 5,
+      "slug": "self-protection",
+      "title": "自我保护",
+      "summary": "识别人身、财产、隐私、劳动和关系中的风险，并给出合法、可执行的保护路径。",
+      "status": "planned"
+    },
+    {
+      "id": "06",
+      "order": 6,
+      "slug": "major-life-choices",
+      "title": "重大人生选择",
+      "summary": "处理升学、职业、婚恋、迁移、照护和其他高影响、难撤回的选择。",
+      "status": "planned"
+    },
+    {
+      "id": "07",
+      "order": 7,
+      "slug": "psychological-emotional-distress",
+      "title": "心理与情绪困境",
+      "summary": "处理压力、孤独、羞耻、愤怒、失落等情绪困扰，并在必要时提示寻求专业帮助。",
+      "status": "planned"
+    }
+  ]
+}

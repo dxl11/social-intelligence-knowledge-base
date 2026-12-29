@@ -1,0 +1,846 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-29",
+  "topics": [
+    {
+      "id": "01-01",
+      "moduleId": "01",
+      "order": 1,
+      "title": "人的基本欲望与行为动机",
+      "status": "planned"
+    },
+    {
+      "id": "01-02",
+      "moduleId": "01",
+      "order": 2,
+      "title": "自尊、虚荣与社会比较",
+      "status": "planned"
+    },
+    {
+      "id": "01-03",
+      "moduleId": "01",
+      "order": 3,
+      "title": "利益、恐惧与趋利避害",
+      "status": "planned"
+    },
+    {
+      "id": "01-04",
+      "moduleId": "01",
+      "order": 4,
+      "title": "嫉妒、攀比与竞争心理",
+      "status": "planned"
+    },
+    {
+      "id": "01-05",
+      "moduleId": "01",
+      "order": 5,
+      "title": "信任、怀疑与安全感",
+      "status": "planned"
+    },
+    {
+      "id": "01-06",
+      "moduleId": "01",
+      "order": 6,
+      "title": "认知偏差与自我欺骗",
+      "status": "planned"
+    },
+    {
+      "id": "01-07",
+      "moduleId": "01",
+      "order": 7,
+      "title": "情绪与行为决策",
+      "status": "planned"
+    },
+    {
+      "id": "01-08",
+      "moduleId": "01",
+      "order": 8,
+      "title": "说谎、欺骗与心理防御",
+      "status": "planned"
+    },
+    {
+      "id": "01-09",
+      "moduleId": "01",
+      "order": 9,
+      "title": "人格差异与个体行为",
+      "status": "planned"
+    },
+    {
+      "id": "01-10",
+      "moduleId": "01",
+      "order": 10,
+      "title": "群体心理与从众行为",
+      "status": "planned"
+    },
+    {
+      "id": "02-01",
+      "moduleId": "02",
+      "order": 1,
+      "title": "关系建立与初始印象",
+      "status": "planned"
+    },
+    {
+      "id": "02-02",
+      "moduleId": "02",
+      "order": 2,
+      "title": "关系维护与长期互动",
+      "status": "planned"
+    },
+    {
+      "id": "02-03",
+      "moduleId": "02",
+      "order": 3,
+      "title": "社交距离与关系边界",
+      "status": "planned"
+    },
+    {
+      "id": "02-04",
+      "moduleId": "02",
+      "order": 4,
+      "title": "人情往来与互惠原则",
+      "status": "planned"
+    },
+    {
+      "id": "02-05",
+      "moduleId": "02",
+      "order": 5,
+      "title": "朋友关系与利益关系",
+      "status": "planned"
+    },
+    {
+      "id": "02-06",
+      "moduleId": "02",
+      "order": 6,
+      "title": "熟人社会与陌生人社会",
+      "status": "planned"
+    },
+    {
+      "id": "02-07",
+      "moduleId": "02",
+      "order": 7,
+      "title": "关系冲突与矛盾处理",
+      "status": "planned"
+    },
+    {
+      "id": "02-08",
+      "moduleId": "02",
+      "order": 8,
+      "title": "关系降级与关系终止",
+      "status": "planned"
+    },
+    {
+      "id": "02-09",
+      "moduleId": "02",
+      "order": 9,
+      "title": "社交圈层与关系网络",
+      "status": "planned"
+    },
+    {
+      "id": "02-10",
+      "moduleId": "02",
+      "order": 10,
+      "title": "孤独、归属感与社会支持",
+      "status": "planned"
+    },
+    {
+      "id": "03-01",
+      "moduleId": "03",
+      "order": 1,
+      "title": "利益识别与利益结构",
+      "status": "planned"
+    },
+    {
+      "id": "03-02",
+      "moduleId": "03",
+      "order": 2,
+      "title": "资源交换与互惠关系",
+      "status": "planned"
+    },
+    {
+      "id": "03-03",
+      "moduleId": "03",
+      "order": 3,
+      "title": "合作与竞争机制",
+      "status": "planned"
+    },
+    {
+      "id": "03-04",
+      "moduleId": "03",
+      "order": 4,
+      "title": "博弈论基础与现实应用",
+      "status": "planned"
+    },
+    {
+      "id": "03-05",
+      "moduleId": "03",
+      "order": 5,
+      "title": "谈判与利益协调",
+      "status": "planned"
+    },
+    {
+      "id": "03-06",
+      "moduleId": "03",
+      "order": 6,
+      "title": "激励机制与行为选择",
+      "status": "planned"
+    },
+    {
+      "id": "03-07",
+      "moduleId": "03",
+      "order": 7,
+      "title": "承诺、信用与违约",
+      "status": "planned"
+    },
+    {
+      "id": "03-08",
+      "moduleId": "03",
+      "order": 8,
+      "title": "权力、依赖与议价能力",
+      "status": "planned"
+    },
+    {
+      "id": "03-09",
+      "moduleId": "03",
+      "order": 9,
+      "title": "零和博弈与非零和博弈",
+      "status": "planned"
+    },
+    {
+      "id": "03-10",
+      "moduleId": "03",
+      "order": 10,
+      "title": "合作关系中的风险控制",
+      "status": "planned"
+    },
+    {
+      "id": "04-01",
+      "moduleId": "04",
+      "order": 1,
+      "title": "正式规则与非正式规则",
+      "status": "planned"
+    },
+    {
+      "id": "04-02",
+      "moduleId": "04",
+      "order": 2,
+      "title": "社会规范与行为约束",
+      "status": "planned"
+    },
+    {
+      "id": "04-03",
+      "moduleId": "04",
+      "order": 3,
+      "title": "权力结构与权力来源",
+      "status": "planned"
+    },
+    {
+      "id": "04-04",
+      "moduleId": "04",
+      "order": 4,
+      "title": "组织运行与组织行为",
+      "status": "planned"
+    },
+    {
+      "id": "04-05",
+      "moduleId": "04",
+      "order": 5,
+      "title": "层级制度与角色分工",
+      "status": "planned"
+    },
+    {
+      "id": "04-06",
+      "moduleId": "04",
+      "order": 6,
+      "title": "社会资本与资源网络",
+      "status": "planned"
+    },
+    {
+      "id": "04-07",
+      "moduleId": "04",
+      "order": 7,
+      "title": "制度激励与约束机制",
+      "status": "planned"
+    },
+    {
+      "id": "04-08",
+      "moduleId": "04",
+      "order": 8,
+      "title": "圈层结构与社会流动",
+      "status": "planned"
+    },
+    {
+      "id": "04-09",
+      "moduleId": "04",
+      "order": 9,
+      "title": "组织中的信息与决策",
+      "status": "planned"
+    },
+    {
+      "id": "04-10",
+      "moduleId": "04",
+      "order": 10,
+      "title": "社会运行中的规则边界",
+      "status": "planned"
+    },
+    {
+      "id": "05-01",
+      "moduleId": "05",
+      "order": 1,
+      "title": "表达逻辑与信息组织",
+      "status": "planned"
+    },
+    {
+      "id": "05-02",
+      "moduleId": "05",
+      "order": 2,
+      "title": "倾听与有效提问",
+      "status": "planned"
+    },
+    {
+      "id": "05-03",
+      "moduleId": "05",
+      "order": 3,
+      "title": "沟通中的心理机制",
+      "status": "planned"
+    },
+    {
+      "id": "05-04",
+      "moduleId": "05",
+      "order": 4,
+      "title": "说服与影响力",
+      "status": "planned"
+    },
+    {
+      "id": "05-05",
+      "moduleId": "05",
+      "order": 5,
+      "title": "拒绝、请求与边界表达",
+      "status": "planned"
+    },
+    {
+      "id": "05-06",
+      "moduleId": "05",
+      "order": 6,
+      "title": "批评、反馈与冲突沟通",
+      "status": "planned"
+    },
+    {
+      "id": "05-07",
+      "moduleId": "05",
+      "order": 7,
+      "title": "非语言沟通与肢体语言",
+      "status": "planned"
+    },
+    {
+      "id": "05-08",
+      "moduleId": "05",
+      "order": 8,
+      "title": "不同场景的表达策略",
+      "status": "planned"
+    },
+    {
+      "id": "05-09",
+      "moduleId": "05",
+      "order": 9,
+      "title": "复杂沟通与信息澄清",
+      "status": "planned"
+    },
+    {
+      "id": "05-10",
+      "moduleId": "05",
+      "order": 10,
+      "title": "沟通失误与关系修复",
+      "status": "planned"
+    },
+    {
+      "id": "06-01",
+      "moduleId": "06",
+      "order": 1,
+      "title": "观察行为而非轻信表象",
+      "status": "planned"
+    },
+    {
+      "id": "06-02",
+      "moduleId": "06",
+      "order": 2,
+      "title": "言行一致性与可信度",
+      "status": "planned"
+    },
+    {
+      "id": "06-03",
+      "moduleId": "06",
+      "order": 3,
+      "title": "人格特征与行为模式",
+      "status": "planned"
+    },
+    {
+      "id": "06-04",
+      "moduleId": "06",
+      "order": 4,
+      "title": "识别操纵与情绪控制",
+      "status": "planned"
+    },
+    {
+      "id": "06-05",
+      "moduleId": "06",
+      "order": 5,
+      "title": "识别虚假承诺与欺骗",
+      "status": "planned"
+    },
+    {
+      "id": "06-06",
+      "moduleId": "06",
+      "order": 6,
+      "title": "识别关系中的利用行为",
+      "status": "planned"
+    },
+    {
+      "id": "06-07",
+      "moduleId": "06",
+      "order": 7,
+      "title": "信息验证与交叉判断",
+      "status": "planned"
+    },
+    {
+      "id": "06-08",
+      "moduleId": "06",
+      "order": 8,
+      "title": "风险信号与危险关系",
+      "status": "planned"
+    },
+    {
+      "id": "06-09",
+      "moduleId": "06",
+      "order": 9,
+      "title": "判断他人的能力边界",
+      "status": "planned"
+    },
+    {
+      "id": "06-10",
+      "moduleId": "06",
+      "order": 10,
+      "title": "避免错误归因与标签化",
+      "status": "planned"
+    },
+    {
+      "id": "07-01",
+      "moduleId": "07",
+      "order": 1,
+      "title": "组织结构与职场规则",
+      "status": "planned"
+    },
+    {
+      "id": "07-02",
+      "moduleId": "07",
+      "order": 2,
+      "title": "上下级关系与协作",
+      "status": "planned"
+    },
+    {
+      "id": "07-03",
+      "moduleId": "07",
+      "order": 3,
+      "title": "同事关系与团队合作",
+      "status": "planned"
+    },
+    {
+      "id": "07-04",
+      "moduleId": "07",
+      "order": 4,
+      "title": "职场沟通与汇报",
+      "status": "planned"
+    },
+    {
+      "id": "07-05",
+      "moduleId": "07",
+      "order": 5,
+      "title": "绩效、贡献与价值交换",
+      "status": "planned"
+    },
+    {
+      "id": "07-06",
+      "moduleId": "07",
+      "order": 6,
+      "title": "职场权力与组织政治",
+      "status": "planned"
+    },
+    {
+      "id": "07-07",
+      "moduleId": "07",
+      "order": 7,
+      "title": "职业发展与能力积累",
+      "status": "planned"
+    },
+    {
+      "id": "07-08",
+      "moduleId": "07",
+      "order": 8,
+      "title": "工作边界与权益保护",
+      "status": "planned"
+    },
+    {
+      "id": "07-09",
+      "moduleId": "07",
+      "order": 9,
+      "title": "组织变动与职业风险",
+      "status": "planned"
+    },
+    {
+      "id": "07-10",
+      "moduleId": "07",
+      "order": 10,
+      "title": "职业选择与长期规划",
+      "status": "planned"
+    },
+    {
+      "id": "08-01",
+      "moduleId": "08",
+      "order": 1,
+      "title": "亲密关系的心理基础",
+      "status": "planned"
+    },
+    {
+      "id": "08-02",
+      "moduleId": "08",
+      "order": 2,
+      "title": "依恋模式与情感需求",
+      "status": "planned"
+    },
+    {
+      "id": "08-03",
+      "moduleId": "08",
+      "order": 3,
+      "title": "伴侣选择与关系匹配",
+      "status": "planned"
+    },
+    {
+      "id": "08-04",
+      "moduleId": "08",
+      "order": 4,
+      "title": "婚姻中的责任与分工",
+      "status": "planned"
+    },
+    {
+      "id": "08-05",
+      "moduleId": "08",
+      "order": 5,
+      "title": "家庭权力与家庭决策",
+      "status": "planned"
+    },
+    {
+      "id": "08-06",
+      "moduleId": "08",
+      "order": 6,
+      "title": "家庭冲突与沟通",
+      "status": "planned"
+    },
+    {
+      "id": "08-07",
+      "moduleId": "08",
+      "order": 7,
+      "title": "亲子关系与代际教育",
+      "status": "planned"
+    },
+    {
+      "id": "08-08",
+      "moduleId": "08",
+      "order": 8,
+      "title": "原生家庭与代际影响",
+      "status": "planned"
+    },
+    {
+      "id": "08-09",
+      "moduleId": "08",
+      "order": 9,
+      "title": "亲密关系中的信任与边界",
+      "status": "planned"
+    },
+    {
+      "id": "08-10",
+      "moduleId": "08",
+      "order": 10,
+      "title": "分离、离婚与关系重建",
+      "status": "planned"
+    },
+    {
+      "id": "09-01",
+      "moduleId": "09",
+      "order": 1,
+      "title": "财富认知与经济行为",
+      "status": "planned"
+    },
+    {
+      "id": "09-02",
+      "moduleId": "09",
+      "order": 2,
+      "title": "收入、支出与消费决策",
+      "status": "planned"
+    },
+    {
+      "id": "09-03",
+      "moduleId": "09",
+      "order": 3,
+      "title": "资源配置与机会成本",
+      "status": "planned"
+    },
+    {
+      "id": "09-04",
+      "moduleId": "09",
+      "order": 4,
+      "title": "社会资源与人脉价值",
+      "status": "planned"
+    },
+    {
+      "id": "09-05",
+      "moduleId": "09",
+      "order": 5,
+      "title": "财富积累与长期规划",
+      "status": "planned"
+    },
+    {
+      "id": "09-06",
+      "moduleId": "09",
+      "order": 6,
+      "title": "风险收益与概率判断",
+      "status": "planned"
+    },
+    {
+      "id": "09-07",
+      "moduleId": "09",
+      "order": 7,
+      "title": "信用、债务与财务安全",
+      "status": "planned"
+    },
+    {
+      "id": "09-08",
+      "moduleId": "09",
+      "order": 8,
+      "title": "经济周期与个人选择",
+      "status": "planned"
+    },
+    {
+      "id": "09-09",
+      "moduleId": "09",
+      "order": 9,
+      "title": "资源不平等与社会结构",
+      "status": "planned"
+    },
+    {
+      "id": "09-10",
+      "moduleId": "09",
+      "order": 10,
+      "title": "金钱与人际关系",
+      "status": "planned"
+    },
+    {
+      "id": "10-01",
+      "moduleId": "10",
+      "order": 1,
+      "title": "决策模型与决策质量",
+      "status": "planned"
+    },
+    {
+      "id": "10-02",
+      "moduleId": "10",
+      "order": 2,
+      "title": "概率思维与不确定性",
+      "status": "planned"
+    },
+    {
+      "id": "10-03",
+      "moduleId": "10",
+      "order": 3,
+      "title": "机会成本与沉没成本",
+      "status": "planned"
+    },
+    {
+      "id": "10-04",
+      "moduleId": "10",
+      "order": 4,
+      "title": "短期利益与长期收益",
+      "status": "planned"
+    },
+    {
+      "id": "10-05",
+      "moduleId": "10",
+      "order": 5,
+      "title": "风险管理与止损思维",
+      "status": "planned"
+    },
+    {
+      "id": "10-06",
+      "moduleId": "10",
+      "order": 6,
+      "title": "信息筛选与事实验证",
+      "status": "planned"
+    },
+    {
+      "id": "10-07",
+      "moduleId": "10",
+      "order": 7,
+      "title": "系统思维与因果分析",
+      "status": "planned"
+    },
+    {
+      "id": "10-08",
+      "moduleId": "10",
+      "order": 8,
+      "title": "复杂问题拆解",
+      "status": "planned"
+    },
+    {
+      "id": "10-09",
+      "moduleId": "10",
+      "order": 9,
+      "title": "选择、取舍与优先级",
+      "status": "planned"
+    },
+    {
+      "id": "10-10",
+      "moduleId": "10",
+      "order": 10,
+      "title": "复盘与持续学习",
+      "status": "planned"
+    },
+    {
+      "id": "11-01",
+      "moduleId": "11",
+      "order": 1,
+      "title": "常见诈骗与欺诈机制",
+      "status": "planned"
+    },
+    {
+      "id": "11-02",
+      "moduleId": "11",
+      "order": 2,
+      "title": "信息安全与隐私保护",
+      "status": "planned"
+    },
+    {
+      "id": "11-03",
+      "moduleId": "11",
+      "order": 3,
+      "title": "个人财产与交易安全",
+      "status": "planned"
+    },
+    {
+      "id": "11-04",
+      "moduleId": "11",
+      "order": 4,
+      "title": "合同、证据与法律意识",
+      "status": "planned"
+    },
+    {
+      "id": "11-05",
+      "moduleId": "11",
+      "order": 5,
+      "title": "关系风险与情感操纵",
+      "status": "planned"
+    },
+    {
+      "id": "11-06",
+      "moduleId": "11",
+      "order": 6,
+      "title": "网络环境与信息风险",
+      "status": "planned"
+    },
+    {
+      "id": "11-07",
+      "moduleId": "11",
+      "order": 7,
+      "title": "职场权益与劳动风险",
+      "status": "planned"
+    },
+    {
+      "id": "11-08",
+      "moduleId": "11",
+      "order": 8,
+      "title": "家庭财产与责任风险",
+      "status": "planned"
+    },
+    {
+      "id": "11-09",
+      "moduleId": "11",
+      "order": 9,
+      "title": "突发事件与危机应对",
+      "status": "planned"
+    },
+    {
+      "id": "11-10",
+      "moduleId": "11",
+      "order": 10,
+      "title": "个人安全与风险预防",
+      "status": "planned"
+    },
+    {
+      "id": "12-01",
+      "moduleId": "12",
+      "order": 1,
+      "title": "自我认知与自我评价",
+      "status": "planned"
+    },
+    {
+      "id": "12-02",
+      "moduleId": "12",
+      "order": 2,
+      "title": "情绪识别与情绪调节",
+      "status": "planned"
+    },
+    {
+      "id": "12-03",
+      "moduleId": "12",
+      "order": 3,
+      "title": "自律与行为习惯",
+      "status": "planned"
+    },
+    {
+      "id": "12-04",
+      "moduleId": "12",
+      "order": 4,
+      "title": "独立思考与自主判断",
+      "status": "planned"
+    },
+    {
+      "id": "12-05",
+      "moduleId": "12",
+      "order": 5,
+      "title": "价值观与人生原则",
+      "status": "planned"
+    },
+    {
+      "id": "12-06",
+      "moduleId": "12",
+      "order": 6,
+      "title": "自信、自尊与心理韧性",
+      "status": "planned"
+    },
+    {
+      "id": "12-07",
+      "moduleId": "12",
+      "order": 7,
+      "title": "责任感与边界意识",
+      "status": "planned"
+    },
+    {
+      "id": "12-08",
+      "moduleId": "12",
+      "order": 8,
+      "title": "耐心、克制与延迟满足",
+      "status": "planned"
+    },
+    {
+      "id": "12-09",
+      "moduleId": "12",
+      "order": 9,
+      "title": "逆境适应与挫折恢复",
+      "status": "planned"
+    },
+    {
+      "id": "12-10",
+      "moduleId": "12",
+      "order": 10,
+      "title": "成熟、修养与人格发展",
+      "status": "planned"
+    }
+  ]
+}
