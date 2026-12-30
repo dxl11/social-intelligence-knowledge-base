@@ -9,6 +9,7 @@ import { stringifyFrontMatter } from './lib/frontmatter.ts'
 import { generateGithubIndex } from './generate-github-index.ts'
 import { rewriteKnowledgeLinksForSite } from './lib/github-links.ts'
 import { generateAttachmentPages } from './lib/generate-attachment-pages.ts'
+import { generateRootReadme } from './lib/generate-readme.ts'
 import { buildScenarioSidebar, generateScenarioPages } from './lib/generate-scenario-pages.ts'
 import {
   loadArticles,
@@ -37,6 +38,7 @@ import type {
  * 根据模块、主题、人生阶段、问题方向和文章数据生成网站导航、阅读页和 GitHub 阅读索引。
  * 理论正文只从 knowledge/articles/ 读取，场景正文只从 knowledge/scenarios/ 读取。
  * GitHub 阅读索引写入 knowledge/，网站页面写入 docs/。
+ * 仓库根目录 README 同步更新为可阅读条目目录。
  */
 export function generateSidebar(): void {
   const modules = loadModules()
@@ -54,6 +56,7 @@ export function generateSidebar(): void {
   generateScenarioPages(modules, lifeStages, problemTypes, scenarios, scenarioArticles, articles)
   const attachments = generateAttachmentPages()
   generateGithubIndex()
+  generateRootReadme()
 
   console.log(
     `已生成侧边栏、${topics.length} 个主题导航页、${articles.length} 个理论文章阅读页、${lifeStages.length} 个人生阶段、${scenarios.length} 个场景阅读页、${attachments.cases} 个案例阅读页、${attachments.models} 个模型阅读页，以及 ${attachments.glossary} 个术语阅读页。`
