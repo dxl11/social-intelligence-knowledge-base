@@ -6,11 +6,259 @@ Social Intelligence & Life Navigation Knowledge Base
 
 阅读时把心理过程和社会运行放在一起看。欲望、情绪、自尊、比较与信任，会与当时的关系、资源和规范交织。先分清可以核对的事实、对动机的推测，以及仍缺少依据的部分。理解人性，是为了把行为和处境看清楚；理解社会，是为了看见规则与约束如何限制选择。
 
-本库同时保留理论知识、人生阶段和生活场景、跨阶段现实问题三条线索。目录中可以点击的条目已经有可阅读内容；暂时不能点击的条目还没有写成正文。当前已入库正文多为草稿，适合直接阅读，尚未作为正式发布稿。
+本库同时保留跨阶段现实问题、人生阶段和生活场景、理论知识三条线索。目录中可以点击的条目已经有可阅读内容；暂时不能点击的条目还没有写成正文。当前已入库正文多为草稿，适合直接阅读，尚未作为正式发布稿。
 
 ---
 
-# 第一编　理论知识体系
+# 第一编　现实问题与解决方法
+
+本编按七个跨阶段问题方向编排，便于按困扰查找。可以点击的场景已经有可阅读文章。
+
+问题总览：[现实问题](knowledge/problems.md)
+
+## 第一章　人际关系困境
+
+处理朋友、同学、同事、伴侣和家人之间的相处困难、疏远、误会与关系失衡。
+
+1. [被同学孤立或排挤时如何判断处境](knowledge/scenarios/TEA-001.md)　TEA-001
+2. [校园中难以融入集体时如何看待自己的处境](knowledge/scenarios/TEA-002.md)　TEA-002
+3. [与老师发生冲突后如何保护自己并继续学习](knowledge/scenarios/TEA-003.md)　TEA-003
+4. [与父母期望冲突时如何表达自己的想法](knowledge/scenarios/TEA-004.md)　TEA-004
+5. [大学里难以建立稳定朋友关系时如何判断原因](knowledge/scenarios/UNI-002.md)　UNI-002
+6. [校园恋爱中出现控制或反复拉扯时如何看待](knowledge/scenarios/UNI-003.md)　UNI-003
+7. [小组作业有人不做事或分工严重不均时如何处理](knowledge/scenarios/UNI-004.md)　UNI-004
+8. [社团或学生组织中被过度摊派事务时如何应对](knowledge/scenarios/UNI-005.md)　UNI-005
+9. [与导师沟通不畅或期待不一致时如何处理](knowledge/scenarios/UNI-006.md)　UNI-006
+10. [朋友突然疏远自己怎么办](knowledge/scenarios/UNI-014.md)　UNI-014
+11. [初入职场后持续紧张和不适应时如何判断](knowledge/scenarios/CAR-001.md)　CAR-001
+12. [上级安排明显超出职责范围时如何应对](knowledge/scenarios/CAR-002.md)　CAR-002
+13. [同事推诿或抢功时如何保护自己的工作成果](knowledge/scenarios/CAR-003.md)　CAR-003
+14. [汇报和沟通反复被误解时如何澄清事实](knowledge/scenarios/CAR-005.md)　CAR-005
+15. [同事频繁越界打听隐私或占用私人时间时如何应对](knowledge/scenarios/CAR-008.md)　CAR-008
+16. [朋友关系逐渐疏远时如何判断是否需要修复](knowledge/scenarios/ADT-001.md)　ADT-001
+17. [社交场合中持续感到被比较或被利用时如何看待](knowledge/scenarios/ADT-002.md)　ADT-002
+18. [恋爱相处中反复争吵却无法解决问题时如何处理](knowledge/scenarios/REL-002.md)　REL-002
+19. [婚后家务和责任分配失衡时如何沟通](knowledge/scenarios/REL-004.md)　REL-004
+20. [伴侣与原生家庭边界不清时如何处理](knowledge/scenarios/REL-006.md)　REL-006
+21. [伴侣在子女养育问题上严重冲突时如何处理](knowledge/scenarios/REL-008.md)　REL-008
+22. [亲子冲突长期无法沟通时如何拆解问题](knowledge/scenarios/FAM-001.md)　FAM-001
+23. [父母养老责任在子女之间分配不均时如何处理](knowledge/scenarios/FAM-002.md)　FAM-002
+24. [亲属频繁干涉私人决定时如何应对](knowledge/scenarios/FAM-005.md)　FAM-005
+25. [亲家之间因礼俗或责任发生冲突时如何处理](knowledge/scenarios/FAM-006.md)　FAM-006
+26. [中年夫妻关系冷淡或冲突增多时如何看待](knowledge/scenarios/MID-002.md)　MID-002
+27. [子女教育焦虑演变为家庭冲突时如何处理](knowledge/scenarios/MID-003.md)　MID-003
+28. [同时面对子女教育和父母养老时如何安排优先级](knowledge/scenarios/MID-004.md)　MID-004
+29. [中年社交圈缩小后如何判断孤独与关系需求](knowledge/scenarios/MID-006.md)　MID-006
+30. [与成年子女关系疏远或冲突时如何沟通](knowledge/scenarios/ELD-002.md)　ELD-002
+31. [晚年亲密关系中出现依赖或控制时如何判断](knowledge/scenarios/ELD-004.md)　ELD-004
+32. [退休后社交减少、归属感下降时如何看待](knowledge/scenarios/ELD-005.md)　ELD-005
+
+## 第二章　利益与金钱纠纷
+
+处理借贷、消费、分配、报酬、共同财务和资源争夺中的现实利益问题。
+
+1. [同学之间借贷或共同消费产生矛盾时如何处理](knowledge/scenarios/UNI-008.md)　UNI-008
+2. [室友借钱不还怎么办](knowledge/scenarios/UNI-013.md)　UNI-013
+3. [工作分配不公且无人说明标准时如何处理](knowledge/scenarios/CAR-004.md)　CAR-004
+4. [朋友或熟人借钱不还时如何处理](knowledge/scenarios/ADT-003.md)　ADT-003
+5. [人情往来变成单方面索取时如何设定边界](knowledge/scenarios/ADT-006.md)　ADT-006
+6. [消费攀比或冲动消费影响生活时如何判断](knowledge/scenarios/ADT-007.md)　ADT-007
+7. [家庭财务不透明或财产安排争议时如何处理](knowledge/scenarios/REL-010.md)　REL-010
+8. [家庭共同财务缺少规则时如何建立边界](knowledge/scenarios/FAM-004.md)　FAM-004
+9. [家庭收入下降或债务压力增大时如何处理](knowledge/scenarios/MID-005.md)　MID-005
+
+## 第三章　欺骗与操纵
+
+识别虚假承诺、信息隐瞒、情感操控和其他不当影响，并保留判断所需的不确定性。
+
+1. [关系中出现隐瞒、欺骗或信任破裂时如何判断](knowledge/scenarios/REL-007.md)　REL-007
+
+## 第四章　冲突与矛盾
+
+处理争执升级、长期积怨、立场对立和难以直接沟通的现实冲突。
+
+1. [宿舍室友长期冲突时如何处理](knowledge/scenarios/UNI-001.md)　UNI-001
+2. [室友不讲卫生怎么办](knowledge/scenarios/UNI-011.md)　UNI-011
+3. [室友未经允许使用自己的物品怎么办](knowledge/scenarios/UNI-012.md)　UNI-012
+4. [邻里噪音或公共空间冲突时如何处理](knowledge/scenarios/ADT-004.md)　ADT-004
+5. [夫妻沟通中一方长期回避或贬低对方时如何处理](knowledge/scenarios/REL-005.md)　REL-005
+6. [婚姻出现长期冷暴力或分离意向时如何识别风险](knowledge/scenarios/REL-009.md)　REL-009
+7. [兄弟姐妹因赡养或财产发生矛盾时如何处理](knowledge/scenarios/FAM-003.md)　FAM-003
+8. [家庭责任长期由一人承担时如何重新协商](knowledge/scenarios/FAM-007.md)　FAM-007
+9. [同一冲突同时涉及多个生活阶段时如何拆解](knowledge/scenarios/CRO-001.md)　CRO-001
+
+## 第五章　自我保护
+
+识别人身、财产、隐私、劳动和关系中的风险，并给出合法、可执行的保护路径。
+
+1. [网络社交中遭遇嘲讽或隐私泄露时如何应对](knowledge/scenarios/TEA-007.md)　TEA-007
+2. [校园中遇到骚扰、欺凌或人身威胁时如何识别风险](knowledge/scenarios/UNI-010.md)　UNI-010
+3. [试用期权益不清或被要求放弃权利时如何识别风险](knowledge/scenarios/CAR-007.md)　CAR-007
+4. [遭遇职场欺凌、威胁或打击报复时如何升级处理](knowledge/scenarios/CAR-009.md)　CAR-009
+5. [租房中遇到押金、维修或房东纠纷时如何应对](knowledge/scenarios/ADT-005.md)　ADT-005
+6. [日常生活中遇到诈骗或财产风险时如何识别](knowledge/scenarios/ADT-008.md)　ADT-008
+7. [晚年财产保管和继承安排存在风险时如何保护自己](knowledge/scenarios/ELD-003.md)　ELD-003
+8. [老年人遭遇诈骗或不当诱导时如何识别风险](knowledge/scenarios/ELD-007.md)　ELD-007
+
+## 第六章　重大人生选择
+
+处理升学、职业、婚恋、迁移、照护和其他高影响、难撤回的选择。
+
+1. [兼职或实习中承诺与实际安排不符时如何判断](knowledge/scenarios/UNI-007.md)　UNI-007
+2. [第一份工作与预期差距很大时如何做去留判断](knowledge/scenarios/CAR-006.md)　CAR-006
+3. [收入刚能覆盖生活时如何安排独立生活](knowledge/scenarios/CAR-010.md)　CAR-010
+4. [恋爱选择中难以判断对方是否合适时如何收集信息](knowledge/scenarios/REL-001.md)　REL-001
+5. [婚前对金钱、家庭和生活方式分歧很大时如何面对](knowledge/scenarios/REL-003.md)　REL-003
+6. [面临转行、迁居或其他重大人生选择时如何决策](knowledge/scenarios/MID-007.md)　MID-007
+7. [养老方式选择中家庭意见不一致时如何处理](knowledge/scenarios/ELD-001.md)　ELD-001
+8. [晚年生活安排缺少共识时如何做长期规划](knowledge/scenarios/ELD-008.md)　ELD-008
+
+## 第七章　心理与情绪困境
+
+处理压力、孤独、羞耻、愤怒、失落等情绪困扰，并在必要时提示寻求专业帮助。
+
+1. [青少年情感困扰中如何区分喜欢、压力与边界](knowledge/scenarios/TEA-005.md)　TEA-005
+2. [自我评价过低时如何避免被单一比较定义](knowledge/scenarios/TEA-006.md)　TEA-006
+3. [进入大学后持续不适应时如何拆解问题](knowledge/scenarios/UNI-009.md)　UNI-009
+4. [成年人长期自我否定时如何区分事实与评价](knowledge/scenarios/ADT-009.md)　ADT-009
+5. [中年事业停滞或失业压力下如何判断下一步](knowledge/scenarios/MID-001.md)　MID-001
+6. [健康问题开始影响工作和家庭时如何调整生活](knowledge/scenarios/MID-008.md)　MID-008
+7. [健康照护责任不清或照护者压力过大时如何处理](knowledge/scenarios/ELD-006.md)　ELD-006
+
+---
+
+# 第二编　人生阶段与生活场景
+
+本编按八个人生阶段编排。年龄只作为参考。可以点击的场景已经有可阅读文章。
+
+## 第一章　青少年与学生阶段
+
+关注中学及同龄学生在同学、师生、家庭、情感、网络和自我成长中的常见处境。  
+[青少年与学生阶段](knowledge/life-stages/01-teen-student.md)
+
+1. 同学关系：[被同学孤立或排挤时如何判断处境](knowledge/scenarios/TEA-001.md)　TEA-001
+2. 校园交往：[校园中难以融入集体时如何看待自己的处境](knowledge/scenarios/TEA-002.md)　TEA-002
+3. 师生关系：[与老师发生冲突后如何保护自己并继续学习](knowledge/scenarios/TEA-003.md)　TEA-003
+4. 家庭关系：[与父母期望冲突时如何表达自己的想法](knowledge/scenarios/TEA-004.md)　TEA-004
+5. 青少年情感：[青少年情感困扰中如何区分喜欢、压力与边界](knowledge/scenarios/TEA-005.md)　TEA-005
+6. 自我成长：[自我评价过低时如何避免被单一比较定义](knowledge/scenarios/TEA-006.md)　TEA-006
+7. 网络社交：[网络社交中遭遇嘲讽或隐私泄露时如何应对](knowledge/scenarios/TEA-007.md)　TEA-007
+
+## 第二章　大学生与校园生活阶段
+
+关注宿舍、校园社交、恋爱、学习合作、社团、师生、实习求职、消费和校园安全。  
+[大学生与校园生活阶段](knowledge/life-stages/02-university.md)
+
+1. 宿舍与室友关系
+   - [宿舍室友长期冲突时如何处理](knowledge/scenarios/UNI-001.md)　UNI-001
+   - [室友不讲卫生怎么办](knowledge/scenarios/UNI-011.md)　UNI-011
+   - [室友未经允许使用自己的物品怎么办](knowledge/scenarios/UNI-012.md)　UNI-012
+   - [室友借钱不还怎么办](knowledge/scenarios/UNI-013.md)　UNI-013
+2. 朋友与校园社交
+   - [大学里难以建立稳定朋友关系时如何判断原因](knowledge/scenarios/UNI-002.md)　UNI-002
+   - [朋友突然疏远自己怎么办](knowledge/scenarios/UNI-014.md)　UNI-014
+3. 校园恋爱与情感：[校园恋爱中出现控制或反复拉扯时如何看待](knowledge/scenarios/UNI-003.md)　UNI-003
+4. 学习与校园合作：[小组作业有人不做事或分工严重不均时如何处理](knowledge/scenarios/UNI-004.md)　UNI-004
+5. 社团与学生组织：[社团或学生组织中被过度摊派事务时如何应对](knowledge/scenarios/UNI-005.md)　UNI-005
+6. 师生与导师关系：[与导师沟通不畅或期待不一致时如何处理](knowledge/scenarios/UNI-006.md)　UNI-006
+7. 兼职、实习与求职：[兼职或实习中承诺与实际安排不符时如何判断](knowledge/scenarios/UNI-007.md)　UNI-007
+8. 金钱与消费问题：[同学之间借贷或共同消费产生矛盾时如何处理](knowledge/scenarios/UNI-008.md)　UNI-008
+9. 个人成长与校园适应：[进入大学后持续不适应时如何拆解问题](knowledge/scenarios/UNI-009.md)　UNI-009
+10. 校园安全与风险：[校园中遇到骚扰、欺凌或人身威胁时如何识别风险](knowledge/scenarios/UNI-010.md)　UNI-010
+
+## 第三章　毕业生与初入职场阶段
+
+关注职场适应、上下级与同事关系、工作分配、沟通、发展、权益、边界、风险和经济独立。  
+[毕业生与初入职场阶段](knowledge/life-stages/03-career-start.md)
+
+1. 职场适应：[初入职场后持续紧张和不适应时如何判断](knowledge/scenarios/CAR-001.md)　CAR-001
+2. 上下级关系：[上级安排明显超出职责范围时如何应对](knowledge/scenarios/CAR-002.md)　CAR-002
+3. 同事关系：[同事推诿或抢功时如何保护自己的工作成果](knowledge/scenarios/CAR-003.md)　CAR-003
+4. 工作分配：[工作分配不公且无人说明标准时如何处理](knowledge/scenarios/CAR-004.md)　CAR-004
+5. 职场沟通：[汇报和沟通反复被误解时如何澄清事实](knowledge/scenarios/CAR-005.md)　CAR-005
+6. 职业发展：[第一份工作与预期差距很大时如何做去留判断](knowledge/scenarios/CAR-006.md)　CAR-006
+7. 劳动权益：[试用期权益不清或被要求放弃权利时如何识别风险](knowledge/scenarios/CAR-007.md)　CAR-007
+8. 人际边界
+   - [同事频繁越界打听隐私或占用私人时间时如何应对](knowledge/scenarios/CAR-008.md)　CAR-008
+   - [同一冲突同时涉及多个生活阶段时如何拆解](knowledge/scenarios/CRO-001.md)　CRO-001
+9. 职场风险：[遭遇职场欺凌、威胁或打击报复时如何升级处理](knowledge/scenarios/CAR-009.md)　CAR-009
+10. 经济独立与生活适应：[收入刚能覆盖生活时如何安排独立生活](knowledge/scenarios/CAR-010.md)　CAR-010
+
+## 第四章　成年人日常社会生活阶段
+
+关注朋友、社交、金钱往来、邻里、租房、人情、消费、社会安全和日常自我成长。  
+[成年人日常社会生活阶段](knowledge/life-stages/04-adult-life.md)
+
+1. 朋友关系：[朋友关系逐渐疏远时如何判断是否需要修复](knowledge/scenarios/ADT-001.md)　ADT-001
+2. 社会交往：[社交场合中持续感到被比较或被利用时如何看待](knowledge/scenarios/ADT-002.md)　ADT-002
+3. 金钱往来：[朋友或熟人借钱不还时如何处理](knowledge/scenarios/ADT-003.md)　ADT-003
+4. 邻里关系：[邻里噪音或公共空间冲突时如何处理](knowledge/scenarios/ADT-004.md)　ADT-004
+5. 租房生活：[租房中遇到押金、维修或房东纠纷时如何应对](knowledge/scenarios/ADT-005.md)　ADT-005
+6. 人情往来：[人情往来变成单方面索取时如何设定边界](knowledge/scenarios/ADT-006.md)　ADT-006
+7. 消费生活：[消费攀比或冲动消费影响生活时如何判断](knowledge/scenarios/ADT-007.md)　ADT-007
+8. 社会安全：[日常生活中遇到诈骗或财产风险时如何识别](knowledge/scenarios/ADT-008.md)　ADT-008
+9. 自我成长：[成年人长期自我否定时如何区分事实与评价](knowledge/scenarios/ADT-009.md)　ADT-009
+
+## 第五章　恋爱、婚姻与伴侣关系阶段
+
+关注恋爱选择与相处、婚前婚后、夫妻沟通、家庭边界、信任、子女、婚姻危机和家庭财务。  
+[恋爱、婚姻与伴侣关系阶段](knowledge/life-stages/05-intimate-relationship.md)
+
+1. 恋爱选择：[恋爱选择中难以判断对方是否合适时如何收集信息](knowledge/scenarios/REL-001.md)　REL-001
+2. 恋爱相处：[恋爱相处中反复争吵却无法解决问题时如何处理](knowledge/scenarios/REL-002.md)　REL-002
+3. 婚前问题：[婚前对金钱、家庭和生活方式分歧很大时如何面对](knowledge/scenarios/REL-003.md)　REL-003
+4. 婚后生活：[婚后家务和责任分配失衡时如何沟通](knowledge/scenarios/REL-004.md)　REL-004
+5. 夫妻沟通：[夫妻沟通中一方长期回避或贬低对方时如何处理](knowledge/scenarios/REL-005.md)　REL-005
+6. 家庭边界：[伴侣与原生家庭边界不清时如何处理](knowledge/scenarios/REL-006.md)　REL-006
+7. 忠诚与信任：[关系中出现隐瞒、欺骗或信任破裂时如何判断](knowledge/scenarios/REL-007.md)　REL-007
+8. 子女问题：[伴侣在子女养育问题上严重冲突时如何处理](knowledge/scenarios/REL-008.md)　REL-008
+9. 婚姻危机：[婚姻出现长期冷暴力或分离意向时如何识别风险](knowledge/scenarios/REL-009.md)　REL-009
+10. 家庭财务与财产：[家庭财务不透明或财产安排争议时如何处理](knowledge/scenarios/REL-010.md)　REL-010
+
+## 第六章　家庭关系与代际关系阶段
+
+关注亲子、养老、兄弟姐妹、家庭财务、亲属、亲家和家庭责任分配。  
+[家庭关系与代际关系阶段](knowledge/life-stages/06-family-generations.md)
+
+1. 亲子关系：[亲子冲突长期无法沟通时如何拆解问题](knowledge/scenarios/FAM-001.md)　FAM-001
+2. 父母养老：[父母养老责任在子女之间分配不均时如何处理](knowledge/scenarios/FAM-002.md)　FAM-002
+3. 兄弟姐妹关系：[兄弟姐妹因赡养或财产发生矛盾时如何处理](knowledge/scenarios/FAM-003.md)　FAM-003
+4. 家庭财务：[家庭共同财务缺少规则时如何建立边界](knowledge/scenarios/FAM-004.md)　FAM-004
+5. 亲属交往：[亲属频繁干涉私人决定时如何应对](knowledge/scenarios/FAM-005.md)　FAM-005
+6. 亲家关系：[亲家之间因礼俗或责任发生冲突时如何处理](knowledge/scenarios/FAM-006.md)　FAM-006
+7. 家庭责任分配：[家庭责任长期由一人承担时如何重新协商](knowledge/scenarios/FAM-007.md)　FAM-007
+
+## 第七章　中年生活阶段
+
+关注事业压力、夫妻关系、子女教育、父母养老、家庭财务、人际、人生选择和健康生活。  
+[中年生活阶段](knowledge/life-stages/07-midlife.md)
+
+1. 事业压力：[中年事业停滞或失业压力下如何判断下一步](knowledge/scenarios/MID-001.md)　MID-001
+2. 夫妻关系：[中年夫妻关系冷淡或冲突增多时如何看待](knowledge/scenarios/MID-002.md)　MID-002
+3. 子女教育：[子女教育焦虑演变为家庭冲突时如何处理](knowledge/scenarios/MID-003.md)　MID-003
+4. 父母养老：[同时面对子女教育和父母养老时如何安排优先级](knowledge/scenarios/MID-004.md)　MID-004
+5. 家庭财务：[家庭收入下降或债务压力增大时如何处理](knowledge/scenarios/MID-005.md)　MID-005
+6. 人际关系：[中年社交圈缩小后如何判断孤独与关系需求](knowledge/scenarios/MID-006.md)　MID-006
+7. 人生选择：[面临转行、迁居或其他重大人生选择时如何决策](knowledge/scenarios/MID-007.md)　MID-007
+8. 健康与生活：[健康问题开始影响工作和家庭时如何调整生活](knowledge/scenarios/MID-008.md)　MID-008
+
+## 第八章　老年生活与晚年阶段
+
+关注养老生活、子女关系、财产保护、亲密关系、社会交往、健康照护、社会风险和晚年规划。  
+[老年生活与晚年阶段](knowledge/life-stages/08-elder-life.md)
+
+1. 养老生活：[养老方式选择中家庭意见不一致时如何处理](knowledge/scenarios/ELD-001.md)　ELD-001
+2. 子女关系：[与成年子女关系疏远或冲突时如何沟通](knowledge/scenarios/ELD-002.md)　ELD-002
+3. 财产保护：[晚年财产保管和继承安排存在风险时如何保护自己](knowledge/scenarios/ELD-003.md)　ELD-003
+4. 亲密关系：[晚年亲密关系中出现依赖或控制时如何判断](knowledge/scenarios/ELD-004.md)　ELD-004
+5. 社会交往：[退休后社交减少、归属感下降时如何看待](knowledge/scenarios/ELD-005.md)　ELD-005
+6. 健康照护：[健康照护责任不清或照护者压力过大时如何处理](knowledge/scenarios/ELD-006.md)　ELD-006
+7. 社会风险：[老年人遭遇诈骗或不当诱导时如何识别风险](knowledge/scenarios/ELD-007.md)　ELD-007
+8. 晚年规划：[晚年生活安排缺少共识时如何做长期规划](knowledge/scenarios/ELD-008.md)　ELD-008
+
+---
+
+# 第三编　理论知识体系
 
 本编按十二个理论模块编排。每个模块列出十个二级主题。可以点击的主题已经有可阅读文章。
 
@@ -205,254 +453,6 @@ Social Intelligence & Life Navigation Knowledge Base
 8. [12-08　耐心、克制与延迟满足](knowledge/articles/SI-12-008.md)
 9. [12-09　逆境适应与挫折恢复](knowledge/articles/SI-12-009.md)
 10. [12-10　成熟、修养与人格发展](knowledge/articles/SI-12-010.md)
-
----
-
-# 第二编　人生阶段与生活场景
-
-本编按八个人生阶段编排。年龄只作为参考。可以点击的场景已经有可阅读文章。
-
-## 第一章　青少年与学生阶段
-
-关注中学及同龄学生在同学、师生、家庭、情感、网络和自我成长中的常见处境。  
-[青少年与学生阶段](knowledge/life-stages/01-teen-student.md)
-
-1. 同学关系：[被同学孤立或排挤时如何判断处境](knowledge/scenarios/TEA-001.md)　TEA-001
-2. 校园交往：[校园中难以融入集体时如何看待自己的处境](knowledge/scenarios/TEA-002.md)　TEA-002
-3. 师生关系：[与老师发生冲突后如何保护自己并继续学习](knowledge/scenarios/TEA-003.md)　TEA-003
-4. 家庭关系：[与父母期望冲突时如何表达自己的想法](knowledge/scenarios/TEA-004.md)　TEA-004
-5. 青少年情感：[青少年情感困扰中如何区分喜欢、压力与边界](knowledge/scenarios/TEA-005.md)　TEA-005
-6. 自我成长：[自我评价过低时如何避免被单一比较定义](knowledge/scenarios/TEA-006.md)　TEA-006
-7. 网络社交：[网络社交中遭遇嘲讽或隐私泄露时如何应对](knowledge/scenarios/TEA-007.md)　TEA-007
-
-## 第二章　大学生与校园生活阶段
-
-关注宿舍、校园社交、恋爱、学习合作、社团、师生、实习求职、消费和校园安全。  
-[大学生与校园生活阶段](knowledge/life-stages/02-university.md)
-
-1. 宿舍与室友关系
-   - [宿舍室友长期冲突时如何处理](knowledge/scenarios/UNI-001.md)　UNI-001
-   - [室友不讲卫生怎么办](knowledge/scenarios/UNI-011.md)　UNI-011
-   - [室友未经允许使用自己的物品怎么办](knowledge/scenarios/UNI-012.md)　UNI-012
-   - [室友借钱不还怎么办](knowledge/scenarios/UNI-013.md)　UNI-013
-2. 朋友与校园社交
-   - [大学里难以建立稳定朋友关系时如何判断原因](knowledge/scenarios/UNI-002.md)　UNI-002
-   - [朋友突然疏远自己怎么办](knowledge/scenarios/UNI-014.md)　UNI-014
-3. 校园恋爱与情感：[校园恋爱中出现控制或反复拉扯时如何看待](knowledge/scenarios/UNI-003.md)　UNI-003
-4. 学习与校园合作：[小组作业有人不做事或分工严重不均时如何处理](knowledge/scenarios/UNI-004.md)　UNI-004
-5. 社团与学生组织：[社团或学生组织中被过度摊派事务时如何应对](knowledge/scenarios/UNI-005.md)　UNI-005
-6. 师生与导师关系：[与导师沟通不畅或期待不一致时如何处理](knowledge/scenarios/UNI-006.md)　UNI-006
-7. 兼职、实习与求职：[兼职或实习中承诺与实际安排不符时如何判断](knowledge/scenarios/UNI-007.md)　UNI-007
-8. 金钱与消费问题：[同学之间借贷或共同消费产生矛盾时如何处理](knowledge/scenarios/UNI-008.md)　UNI-008
-9. 个人成长与校园适应：[进入大学后持续不适应时如何拆解问题](knowledge/scenarios/UNI-009.md)　UNI-009
-10. 校园安全与风险：[校园中遇到骚扰、欺凌或人身威胁时如何识别风险](knowledge/scenarios/UNI-010.md)　UNI-010
-
-## 第三章　毕业生与初入职场阶段
-
-关注职场适应、上下级与同事关系、工作分配、沟通、发展、权益、边界、风险和经济独立。  
-[毕业生与初入职场阶段](knowledge/life-stages/03-career-start.md)
-
-1. 职场适应：[初入职场后持续紧张和不适应时如何判断](knowledge/scenarios/CAR-001.md)　CAR-001
-2. 上下级关系：[上级安排明显超出职责范围时如何应对](knowledge/scenarios/CAR-002.md)　CAR-002
-3. 同事关系：[同事推诿或抢功时如何保护自己的工作成果](knowledge/scenarios/CAR-003.md)　CAR-003
-4. 工作分配：[工作分配不公且无人说明标准时如何处理](knowledge/scenarios/CAR-004.md)　CAR-004
-5. 职场沟通：[汇报和沟通反复被误解时如何澄清事实](knowledge/scenarios/CAR-005.md)　CAR-005
-6. 职业发展：[第一份工作与预期差距很大时如何做去留判断](knowledge/scenarios/CAR-006.md)　CAR-006
-7. 劳动权益：[试用期权益不清或被要求放弃权利时如何识别风险](knowledge/scenarios/CAR-007.md)　CAR-007
-8. 人际边界
-   - [同事频繁越界打听隐私或占用私人时间时如何应对](knowledge/scenarios/CAR-008.md)　CAR-008
-   - [同一冲突同时涉及多个生活阶段时如何拆解](knowledge/scenarios/CRO-001.md)　CRO-001
-9. 职场风险：[遭遇职场欺凌、威胁或打击报复时如何升级处理](knowledge/scenarios/CAR-009.md)　CAR-009
-10. 经济独立与生活适应：[收入刚能覆盖生活时如何安排独立生活](knowledge/scenarios/CAR-010.md)　CAR-010
-
-## 第四章　成年人日常社会生活阶段
-
-关注朋友、社交、金钱往来、邻里、租房、人情、消费、社会安全和日常自我成长。  
-[成年人日常社会生活阶段](knowledge/life-stages/04-adult-life.md)
-
-1. 朋友关系：[朋友关系逐渐疏远时如何判断是否需要修复](knowledge/scenarios/ADT-001.md)　ADT-001
-2. 社会交往：[社交场合中持续感到被比较或被利用时如何看待](knowledge/scenarios/ADT-002.md)　ADT-002
-3. 金钱往来：[朋友或熟人借钱不还时如何处理](knowledge/scenarios/ADT-003.md)　ADT-003
-4. 邻里关系：[邻里噪音或公共空间冲突时如何处理](knowledge/scenarios/ADT-004.md)　ADT-004
-5. 租房生活：[租房中遇到押金、维修或房东纠纷时如何应对](knowledge/scenarios/ADT-005.md)　ADT-005
-6. 人情往来：[人情往来变成单方面索取时如何设定边界](knowledge/scenarios/ADT-006.md)　ADT-006
-7. 消费生活：[消费攀比或冲动消费影响生活时如何判断](knowledge/scenarios/ADT-007.md)　ADT-007
-8. 社会安全：[日常生活中遇到诈骗或财产风险时如何识别](knowledge/scenarios/ADT-008.md)　ADT-008
-9. 自我成长：[成年人长期自我否定时如何区分事实与评价](knowledge/scenarios/ADT-009.md)　ADT-009
-
-## 第五章　恋爱、婚姻与伴侣关系阶段
-
-关注恋爱选择与相处、婚前婚后、夫妻沟通、家庭边界、信任、子女、婚姻危机和家庭财务。  
-[恋爱、婚姻与伴侣关系阶段](knowledge/life-stages/05-intimate-relationship.md)
-
-1. 恋爱选择：[恋爱选择中难以判断对方是否合适时如何收集信息](knowledge/scenarios/REL-001.md)　REL-001
-2. 恋爱相处：[恋爱相处中反复争吵却无法解决问题时如何处理](knowledge/scenarios/REL-002.md)　REL-002
-3. 婚前问题：[婚前对金钱、家庭和生活方式分歧很大时如何面对](knowledge/scenarios/REL-003.md)　REL-003
-4. 婚后生活：[婚后家务和责任分配失衡时如何沟通](knowledge/scenarios/REL-004.md)　REL-004
-5. 夫妻沟通：[夫妻沟通中一方长期回避或贬低对方时如何处理](knowledge/scenarios/REL-005.md)　REL-005
-6. 家庭边界：[伴侣与原生家庭边界不清时如何处理](knowledge/scenarios/REL-006.md)　REL-006
-7. 忠诚与信任：[关系中出现隐瞒、欺骗或信任破裂时如何判断](knowledge/scenarios/REL-007.md)　REL-007
-8. 子女问题：[伴侣在子女养育问题上严重冲突时如何处理](knowledge/scenarios/REL-008.md)　REL-008
-9. 婚姻危机：[婚姻出现长期冷暴力或分离意向时如何识别风险](knowledge/scenarios/REL-009.md)　REL-009
-10. 家庭财务与财产：[家庭财务不透明或财产安排争议时如何处理](knowledge/scenarios/REL-010.md)　REL-010
-
-## 第六章　家庭关系与代际关系阶段
-
-关注亲子、养老、兄弟姐妹、家庭财务、亲属、亲家和家庭责任分配。  
-[家庭关系与代际关系阶段](knowledge/life-stages/06-family-generations.md)
-
-1. 亲子关系：[亲子冲突长期无法沟通时如何拆解问题](knowledge/scenarios/FAM-001.md)　FAM-001
-2. 父母养老：[父母养老责任在子女之间分配不均时如何处理](knowledge/scenarios/FAM-002.md)　FAM-002
-3. 兄弟姐妹关系：[兄弟姐妹因赡养或财产发生矛盾时如何处理](knowledge/scenarios/FAM-003.md)　FAM-003
-4. 家庭财务：[家庭共同财务缺少规则时如何建立边界](knowledge/scenarios/FAM-004.md)　FAM-004
-5. 亲属交往：[亲属频繁干涉私人决定时如何应对](knowledge/scenarios/FAM-005.md)　FAM-005
-6. 亲家关系：[亲家之间因礼俗或责任发生冲突时如何处理](knowledge/scenarios/FAM-006.md)　FAM-006
-7. 家庭责任分配：[家庭责任长期由一人承担时如何重新协商](knowledge/scenarios/FAM-007.md)　FAM-007
-
-## 第七章　中年生活阶段
-
-关注事业压力、夫妻关系、子女教育、父母养老、家庭财务、人际、人生选择和健康生活。  
-[中年生活阶段](knowledge/life-stages/07-midlife.md)
-
-1. 事业压力：[中年事业停滞或失业压力下如何判断下一步](knowledge/scenarios/MID-001.md)　MID-001
-2. 夫妻关系：[中年夫妻关系冷淡或冲突增多时如何看待](knowledge/scenarios/MID-002.md)　MID-002
-3. 子女教育：[子女教育焦虑演变为家庭冲突时如何处理](knowledge/scenarios/MID-003.md)　MID-003
-4. 父母养老：[同时面对子女教育和父母养老时如何安排优先级](knowledge/scenarios/MID-004.md)　MID-004
-5. 家庭财务：[家庭收入下降或债务压力增大时如何处理](knowledge/scenarios/MID-005.md)　MID-005
-6. 人际关系：[中年社交圈缩小后如何判断孤独与关系需求](knowledge/scenarios/MID-006.md)　MID-006
-7. 人生选择：[面临转行、迁居或其他重大人生选择时如何决策](knowledge/scenarios/MID-007.md)　MID-007
-8. 健康与生活：[健康问题开始影响工作和家庭时如何调整生活](knowledge/scenarios/MID-008.md)　MID-008
-
-## 第八章　老年生活与晚年阶段
-
-关注养老生活、子女关系、财产保护、亲密关系、社会交往、健康照护、社会风险和晚年规划。  
-[老年生活与晚年阶段](knowledge/life-stages/08-elder-life.md)
-
-1. 养老生活：[养老方式选择中家庭意见不一致时如何处理](knowledge/scenarios/ELD-001.md)　ELD-001
-2. 子女关系：[与成年子女关系疏远或冲突时如何沟通](knowledge/scenarios/ELD-002.md)　ELD-002
-3. 财产保护：[晚年财产保管和继承安排存在风险时如何保护自己](knowledge/scenarios/ELD-003.md)　ELD-003
-4. 亲密关系：[晚年亲密关系中出现依赖或控制时如何判断](knowledge/scenarios/ELD-004.md)　ELD-004
-5. 社会交往：[退休后社交减少、归属感下降时如何看待](knowledge/scenarios/ELD-005.md)　ELD-005
-6. 健康照护：[健康照护责任不清或照护者压力过大时如何处理](knowledge/scenarios/ELD-006.md)　ELD-006
-7. 社会风险：[老年人遭遇诈骗或不当诱导时如何识别风险](knowledge/scenarios/ELD-007.md)　ELD-007
-8. 晚年规划：[晚年生活安排缺少共识时如何做长期规划](knowledge/scenarios/ELD-008.md)　ELD-008
-
----
-
-# 第三编　现实问题与解决方法
-
-本编按七个跨阶段问题方向编排，便于按困扰查找。可以点击的场景已经有可阅读文章。
-
-问题总览：[现实问题](knowledge/problems.md)
-
-## 第一章　人际关系困境
-
-处理朋友、同学、同事、伴侣和家人之间的相处困难、疏远、误会与关系失衡。
-
-1. [被同学孤立或排挤时如何判断处境](knowledge/scenarios/TEA-001.md)　TEA-001
-2. [校园中难以融入集体时如何看待自己的处境](knowledge/scenarios/TEA-002.md)　TEA-002
-3. [与老师发生冲突后如何保护自己并继续学习](knowledge/scenarios/TEA-003.md)　TEA-003
-4. [与父母期望冲突时如何表达自己的想法](knowledge/scenarios/TEA-004.md)　TEA-004
-5. [大学里难以建立稳定朋友关系时如何判断原因](knowledge/scenarios/UNI-002.md)　UNI-002
-6. [校园恋爱中出现控制或反复拉扯时如何看待](knowledge/scenarios/UNI-003.md)　UNI-003
-7. [小组作业有人不做事或分工严重不均时如何处理](knowledge/scenarios/UNI-004.md)　UNI-004
-8. [社团或学生组织中被过度摊派事务时如何应对](knowledge/scenarios/UNI-005.md)　UNI-005
-9. [与导师沟通不畅或期待不一致时如何处理](knowledge/scenarios/UNI-006.md)　UNI-006
-10. [朋友突然疏远自己怎么办](knowledge/scenarios/UNI-014.md)　UNI-014
-11. [初入职场后持续紧张和不适应时如何判断](knowledge/scenarios/CAR-001.md)　CAR-001
-12. [上级安排明显超出职责范围时如何应对](knowledge/scenarios/CAR-002.md)　CAR-002
-13. [同事推诿或抢功时如何保护自己的工作成果](knowledge/scenarios/CAR-003.md)　CAR-003
-14. [汇报和沟通反复被误解时如何澄清事实](knowledge/scenarios/CAR-005.md)　CAR-005
-15. [同事频繁越界打听隐私或占用私人时间时如何应对](knowledge/scenarios/CAR-008.md)　CAR-008
-16. [朋友关系逐渐疏远时如何判断是否需要修复](knowledge/scenarios/ADT-001.md)　ADT-001
-17. [社交场合中持续感到被比较或被利用时如何看待](knowledge/scenarios/ADT-002.md)　ADT-002
-18. [恋爱相处中反复争吵却无法解决问题时如何处理](knowledge/scenarios/REL-002.md)　REL-002
-19. [婚后家务和责任分配失衡时如何沟通](knowledge/scenarios/REL-004.md)　REL-004
-20. [伴侣与原生家庭边界不清时如何处理](knowledge/scenarios/REL-006.md)　REL-006
-21. [伴侣在子女养育问题上严重冲突时如何处理](knowledge/scenarios/REL-008.md)　REL-008
-22. [亲子冲突长期无法沟通时如何拆解问题](knowledge/scenarios/FAM-001.md)　FAM-001
-23. [父母养老责任在子女之间分配不均时如何处理](knowledge/scenarios/FAM-002.md)　FAM-002
-24. [亲属频繁干涉私人决定时如何应对](knowledge/scenarios/FAM-005.md)　FAM-005
-25. [亲家之间因礼俗或责任发生冲突时如何处理](knowledge/scenarios/FAM-006.md)　FAM-006
-26. [中年夫妻关系冷淡或冲突增多时如何看待](knowledge/scenarios/MID-002.md)　MID-002
-27. [子女教育焦虑演变为家庭冲突时如何处理](knowledge/scenarios/MID-003.md)　MID-003
-28. [同时面对子女教育和父母养老时如何安排优先级](knowledge/scenarios/MID-004.md)　MID-004
-29. [中年社交圈缩小后如何判断孤独与关系需求](knowledge/scenarios/MID-006.md)　MID-006
-30. [与成年子女关系疏远或冲突时如何沟通](knowledge/scenarios/ELD-002.md)　ELD-002
-31. [晚年亲密关系中出现依赖或控制时如何判断](knowledge/scenarios/ELD-004.md)　ELD-004
-32. [退休后社交减少、归属感下降时如何看待](knowledge/scenarios/ELD-005.md)　ELD-005
-
-## 第二章　利益与金钱纠纷
-
-处理借贷、消费、分配、报酬、共同财务和资源争夺中的现实利益问题。
-
-1. [同学之间借贷或共同消费产生矛盾时如何处理](knowledge/scenarios/UNI-008.md)　UNI-008
-2. [室友借钱不还怎么办](knowledge/scenarios/UNI-013.md)　UNI-013
-3. [工作分配不公且无人说明标准时如何处理](knowledge/scenarios/CAR-004.md)　CAR-004
-4. [朋友或熟人借钱不还时如何处理](knowledge/scenarios/ADT-003.md)　ADT-003
-5. [人情往来变成单方面索取时如何设定边界](knowledge/scenarios/ADT-006.md)　ADT-006
-6. [消费攀比或冲动消费影响生活时如何判断](knowledge/scenarios/ADT-007.md)　ADT-007
-7. [家庭财务不透明或财产安排争议时如何处理](knowledge/scenarios/REL-010.md)　REL-010
-8. [家庭共同财务缺少规则时如何建立边界](knowledge/scenarios/FAM-004.md)　FAM-004
-9. [家庭收入下降或债务压力增大时如何处理](knowledge/scenarios/MID-005.md)　MID-005
-
-## 第三章　欺骗与操纵
-
-识别虚假承诺、信息隐瞒、情感操控和其他不当影响，并保留判断所需的不确定性。
-
-1. [关系中出现隐瞒、欺骗或信任破裂时如何判断](knowledge/scenarios/REL-007.md)　REL-007
-
-## 第四章　冲突与矛盾
-
-处理争执升级、长期积怨、立场对立和难以直接沟通的现实冲突。
-
-1. [宿舍室友长期冲突时如何处理](knowledge/scenarios/UNI-001.md)　UNI-001
-2. [室友不讲卫生怎么办](knowledge/scenarios/UNI-011.md)　UNI-011
-3. [室友未经允许使用自己的物品怎么办](knowledge/scenarios/UNI-012.md)　UNI-012
-4. [邻里噪音或公共空间冲突时如何处理](knowledge/scenarios/ADT-004.md)　ADT-004
-5. [夫妻沟通中一方长期回避或贬低对方时如何处理](knowledge/scenarios/REL-005.md)　REL-005
-6. [婚姻出现长期冷暴力或分离意向时如何识别风险](knowledge/scenarios/REL-009.md)　REL-009
-7. [兄弟姐妹因赡养或财产发生矛盾时如何处理](knowledge/scenarios/FAM-003.md)　FAM-003
-8. [家庭责任长期由一人承担时如何重新协商](knowledge/scenarios/FAM-007.md)　FAM-007
-9. [同一冲突同时涉及多个生活阶段时如何拆解](knowledge/scenarios/CRO-001.md)　CRO-001
-
-## 第五章　自我保护
-
-识别人身、财产、隐私、劳动和关系中的风险，并给出合法、可执行的保护路径。
-
-1. [网络社交中遭遇嘲讽或隐私泄露时如何应对](knowledge/scenarios/TEA-007.md)　TEA-007
-2. [校园中遇到骚扰、欺凌或人身威胁时如何识别风险](knowledge/scenarios/UNI-010.md)　UNI-010
-3. [试用期权益不清或被要求放弃权利时如何识别风险](knowledge/scenarios/CAR-007.md)　CAR-007
-4. [遭遇职场欺凌、威胁或打击报复时如何升级处理](knowledge/scenarios/CAR-009.md)　CAR-009
-5. [租房中遇到押金、维修或房东纠纷时如何应对](knowledge/scenarios/ADT-005.md)　ADT-005
-6. [日常生活中遇到诈骗或财产风险时如何识别](knowledge/scenarios/ADT-008.md)　ADT-008
-7. [晚年财产保管和继承安排存在风险时如何保护自己](knowledge/scenarios/ELD-003.md)　ELD-003
-8. [老年人遭遇诈骗或不当诱导时如何识别风险](knowledge/scenarios/ELD-007.md)　ELD-007
-
-## 第六章　重大人生选择
-
-处理升学、职业、婚恋、迁移、照护和其他高影响、难撤回的选择。
-
-1. [兼职或实习中承诺与实际安排不符时如何判断](knowledge/scenarios/UNI-007.md)　UNI-007
-2. [第一份工作与预期差距很大时如何做去留判断](knowledge/scenarios/CAR-006.md)　CAR-006
-3. [收入刚能覆盖生活时如何安排独立生活](knowledge/scenarios/CAR-010.md)　CAR-010
-4. [恋爱选择中难以判断对方是否合适时如何收集信息](knowledge/scenarios/REL-001.md)　REL-001
-5. [婚前对金钱、家庭和生活方式分歧很大时如何面对](knowledge/scenarios/REL-003.md)　REL-003
-6. [面临转行、迁居或其他重大人生选择时如何决策](knowledge/scenarios/MID-007.md)　MID-007
-7. [养老方式选择中家庭意见不一致时如何处理](knowledge/scenarios/ELD-001.md)　ELD-001
-8. [晚年生活安排缺少共识时如何做长期规划](knowledge/scenarios/ELD-008.md)　ELD-008
-
-## 第七章　心理与情绪困境
-
-处理压力、孤独、羞耻、愤怒、失落等情绪困扰，并在必要时提示寻求专业帮助。
-
-1. [青少年情感困扰中如何区分喜欢、压力与边界](knowledge/scenarios/TEA-005.md)　TEA-005
-2. [自我评价过低时如何避免被单一比较定义](knowledge/scenarios/TEA-006.md)　TEA-006
-3. [进入大学后持续不适应时如何拆解问题](knowledge/scenarios/UNI-009.md)　UNI-009
-4. [成年人长期自我否定时如何区分事实与评价](knowledge/scenarios/ADT-009.md)　ADT-009
-5. [中年事业停滞或失业压力下如何判断下一步](knowledge/scenarios/MID-001.md)　MID-001
-6. [健康问题开始影响工作和家庭时如何调整生活](knowledge/scenarios/MID-008.md)　MID-008
-7. [健康照护责任不清或照护者压力过大时如何处理](knowledge/scenarios/ELD-006.md)　ELD-006
 
 ---
 

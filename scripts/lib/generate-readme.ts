@@ -113,9 +113,9 @@ export function generateRootReadme(): void {
 
   const content = [
     renderIntro(),
-    renderTheoryCatalog(modules, topics, articlesByTopic),
-    renderLifeStageCatalog(lifeStages, scenarios, scenarioArticles),
     renderProblemCatalog(problemTypes, scenarios, scenarioArticles),
+    renderLifeStageCatalog(lifeStages, scenarios, scenarioArticles),
+    renderTheoryCatalog(modules, topics, articlesByTopic),
     renderAttachmentCatalog(cases, models, glossary, sources),
     '本知识库使用 [MIT License](LICENSE)。',
     ''
@@ -138,7 +138,7 @@ Social Intelligence & Life Navigation Knowledge Base
 
 阅读时把心理过程和社会运行放在一起看。欲望、情绪、自尊、比较与信任，会与当时的关系、资源和规范交织。先分清可以核对的事实、对动机的推测，以及仍缺少依据的部分。理解人性，是为了把行为和处境看清楚；理解社会，是为了看见规则与约束如何限制选择。
 
-本库同时保留理论知识、人生阶段和生活场景、跨阶段现实问题三条线索。目录中可以点击的条目已经有可阅读内容；暂时不能点击的条目还没有写成正文。当前已入库正文多为草稿，适合直接阅读，尚未作为正式发布稿。
+本库同时保留跨阶段现实问题、人生阶段和生活场景、理论知识三条线索。目录中可以点击的条目已经有可阅读内容；暂时不能点击的条目还没有写成正文。当前已入库正文多为草稿，适合直接阅读，尚未作为正式发布稿。
 `
 }
 
@@ -162,7 +162,7 @@ function renderTheoryCatalog(
 
   return `---
 
-# 第一编　理论知识体系
+# 第三编　理论知识体系
 
 本编按十二个理论模块编排。每个模块列出十个二级主题。可以点击的主题已经有可阅读文章。
 
@@ -307,7 +307,7 @@ ${items}
 
   return `---
 
-# 第三编　现实问题与解决方法
+# 第一编　现实问题与解决方法
 
 本编按七个跨阶段问题方向编排，便于按困扰查找。可以点击的场景已经有可阅读文章。
 
