@@ -17,13 +17,13 @@ Human Nature and Behavioral Psychology
 
 ## 阅读说明
 
-- 本页是模块介绍和主题导航，不是知识正文。
-- 知识文章统一保存在 `knowledge/articles/`，完成研究后再进入对应主题。
-- 当前主题状态均为 **规划中**。
+- 本页用于进入本模块的各个主题。
+- 尚未完成的主题标记为规划中；已有草稿的主题会单独标明。
+- 没有正文的主题不会用虚构内容填充。
 
 ## 二级主题
 
-- [01-01 人的基本欲望与行为动机](/modules/01-human-psychology/topics/01-01) · 规划中
+- [01-01 人的基本欲望与行为动机](/modules/01-human-psychology/topics/01-01) · 草稿
 - [01-02 自尊、虚荣与社会比较](/modules/01-human-psychology/topics/01-02) · 规划中
 - [01-03 利益、恐惧与趋利避害](/modules/01-human-psychology/topics/01-03) · 规划中
 - [01-04 嫉妒、攀比与竞争心理](/modules/01-human-psychology/topics/01-04) · 规划中

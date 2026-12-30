@@ -1002,7 +1002,7 @@ export const generatedSidebar: DefaultTheme.SidebarItem[] = [
     ]
   },
   {
-    "text": "现实问题解决中心",
+    "text": "现实问题",
     "items": [
       {
         "text": "问题总览",

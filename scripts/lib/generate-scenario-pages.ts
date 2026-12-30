@@ -96,7 +96,7 @@ export function buildScenarioSidebar(
       ]
     },
     {
-      text: '现实问题解决中心',
+      text: '现实问题',
       items: [
         { text: '问题总览', link: '/problems/' },
         ...problemTypes.map((problemType) => ({
@@ -133,7 +133,7 @@ description: 八个人生阶段与真实生活场景入口。年龄只作为参�
 
 # 人生阶段
 
-本页按人生阶段组织真实生活场景。年龄范围只作为参考，不得把所有人机械地按年龄分类。同一个现实问题可以关联多个阶段。
+问题发生在某个生活阶段时，从这里进入。年龄只作为参考，不把所有人按年龄机械分类。同一个现实问题可以出现在多个阶段。尚未写成正文的场景会标记为规划中。
 
 <LifeStageGrid />
 
@@ -146,7 +146,7 @@ ${rows}
 ## 相关入口
 
 - [理论知识](/modules/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)
 `
 
   writeFileSync(join(dir, 'index.md'), content, 'utf8')
@@ -245,7 +245,7 @@ ${statusSummary}
 ## 相关入口
 
 - [返回人生阶段总览](/life-stages/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)
 - [理论知识](/modules/)
 `
 
@@ -277,7 +277,7 @@ ${categoryProblemLines}
 ## 相关入口
 
 - [返回阶段介绍](/life-stages/${stage.slug}/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)
 `
 
       writeFileSync(join(stageDir, `${category.slug}.md`), categoryContent, 'utf8')
@@ -303,13 +303,13 @@ function writeProblemIndex(problemTypes: ProblemType[]): void {
     .join('\n')
 
   const content = `---
-title: 现实问题解决中心
-description: 按问题方向、人生阶段和关键词检索现实场景。
+title: 现实问题
+description: 按问题方向、人生阶段和关键词查找具体场景。
 ---
 
-# 现实问题解决中心
+# 现实问题
 
-本页用于浏览和检索跨人生阶段的高频现实问题。同一篇场景文章可以属于一个主要方向，并拥有多个关联标签。
+已经知道自己遇到哪类问题时，从这里进入。可以按问题方向、人生阶段或关键词查找具体场景。尚未写成正文的条目会标记为规划中。
 
 <ProblemCenter />
 
@@ -370,7 +370,7 @@ ${lines}
 
 ## 相关入口
 
-- [返回现实问题解决中心](/problems/)
+- [返回现实问题](/problems/)
 - [人生阶段](/life-stages/)
 `
 

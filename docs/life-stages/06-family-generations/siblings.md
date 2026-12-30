@@ -15,4 +15,4 @@ description: 家庭关系与代际关系阶段 / 兄弟姐妹关系
 ## 相关入口
 
 - [返回阶段介绍](/life-stages/06-family-generations/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)

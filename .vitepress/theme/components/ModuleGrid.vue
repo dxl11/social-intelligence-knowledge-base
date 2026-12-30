@@ -11,8 +11,8 @@ const modules = modulesFile.modules
 
 <template>
   <section class="kb-home-modules">
-    <h2>十二大知识模块</h2>
-    <p>按主题进入模块介绍页，再通过二级主题继续阅读。尚未完成的内容会标记为规划中。</p>
+    <h2>理论知识</h2>
+    <p>从模块进入主题。尚未完成的内容会标记为规划中或草稿。</p>
     <div class="kb-module-grid">
       <a
         v-for="moduleItem in modules"

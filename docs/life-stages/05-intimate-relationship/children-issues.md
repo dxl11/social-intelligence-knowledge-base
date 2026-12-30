@@ -15,4 +15,4 @@ description: 恋爱、婚姻与伴侣关系阶段 / 子女问题
 ## 相关入口
 
 - [返回阶段介绍](/life-stages/05-intimate-relationship/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)

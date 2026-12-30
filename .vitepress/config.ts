@@ -45,7 +45,7 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '理论知识', link: '/modules/' },
       { text: '人生阶段', link: '/life-stages/' },
-      { text: '问题解决', link: '/problems/' },
+      { text: '现实问题', link: '/problems/' },
       { text: '指南', link: '/guide/introduction' },
       { text: '案例库', link: '/cases/' },
       { text: '关于', link: '/about/' }

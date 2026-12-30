@@ -15,4 +15,4 @@ description: 老年生活与晚年阶段 / 晚年规划
 ## 相关入口
 
 - [返回阶段介绍](/life-stages/08-elder-life/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)

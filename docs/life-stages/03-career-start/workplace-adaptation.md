@@ -15,4 +15,4 @@ description: 毕业生与初入职场阶段 / 职场适应
 ## 相关入口
 
 - [返回阶段介绍](/life-stages/03-career-start/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)

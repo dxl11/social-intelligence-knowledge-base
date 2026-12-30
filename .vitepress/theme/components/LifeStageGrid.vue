@@ -11,8 +11,8 @@ const lifeStages = lifeStagesFile.lifeStages
 
 <template>
   <section class="kb-home-modules">
-    <h2>八个人生阶段</h2>
-    <p>按常见生活处境进入阶段介绍和场景目录。年龄范围只作为参考，同一问题可以关联多个阶段。</p>
+    <h2>人生阶段</h2>
+    <p>按常见生活处境进入场景。年龄只作为参考，同一问题可以出现在多个阶段。</p>
     <div class="kb-module-grid">
       <a
         v-for="stage in lifeStages"

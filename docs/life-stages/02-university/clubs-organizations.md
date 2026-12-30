@@ -15,4 +15,4 @@ description: 大学生与校园生活阶段 / 社团与学生组织
 ## 相关入口
 
 - [返回阶段介绍](/life-stages/02-university/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)

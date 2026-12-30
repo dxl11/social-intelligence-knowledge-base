@@ -17,9 +17,9 @@ Interpersonal Relationships and Social Interaction
 
 ## 阅读说明
 
-- 本页是模块介绍和主题导航，不是知识正文。
-- 知识文章统一保存在 `knowledge/articles/`，完成研究后再进入对应主题。
-- 当前主题状态均为 **规划中**。
+- 本页用于进入本模块的各个主题。
+- 尚未完成的主题标记为规划中；已有草稿的主题会单独标明。
+- 没有正文的主题不会用虚构内容填充。
 
 ## 二级主题
 
@@ -29,7 +29,7 @@ Interpersonal Relationships and Social Interaction
 - [02-04 人情往来与互惠原则](/modules/02-social-relationships/topics/02-04) · 规划中
 - [02-05 朋友关系与利益关系](/modules/02-social-relationships/topics/02-05) · 规划中
 - [02-06 熟人社会与陌生人社会](/modules/02-social-relationships/topics/02-06) · 规划中
-- [02-07 关系冲突与矛盾处理](/modules/02-social-relationships/topics/02-07) · 规划中
+- [02-07 关系冲突与矛盾处理](/modules/02-social-relationships/topics/02-07) · 草稿
 - [02-08 关系降级与关系终止](/modules/02-social-relationships/topics/02-08) · 规划中
 - [02-09 社交圈层与关系网络](/modules/02-social-relationships/topics/02-09) · 规划中
 - [02-10 孤独、归属感与社会支持](/modules/02-social-relationships/topics/02-10) · 规划中

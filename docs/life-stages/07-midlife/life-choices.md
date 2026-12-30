@@ -15,4 +15,4 @@ description: 中年生活阶段 / 人生选择
 ## 相关入口
 
 - [返回阶段介绍](/life-stages/07-midlife/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)

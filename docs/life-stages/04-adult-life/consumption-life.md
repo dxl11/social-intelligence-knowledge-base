@@ -15,4 +15,4 @@ description: 成年人日常社会生活阶段 / 消费生活
 ## 相关入口
 
 - [返回阶段介绍](/life-stages/04-adult-life/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)

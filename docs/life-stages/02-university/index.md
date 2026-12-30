@@ -73,5 +73,5 @@ University and Campus Life
 ## 相关入口
 
 - [返回人生阶段总览](/life-stages/)
-- [现实问题解决中心](/problems/)
+- [现实问题](/problems/)
 - [理论知识](/modules/)
