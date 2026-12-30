@@ -27,7 +27,10 @@
 5. [场景目录](knowledge/scenarios.md)
 6. [知识研究方法](knowledge/guide/knowledge-methodology.md)
 7. [证据和资料分级标准](knowledge/guide/evidence-standards.md)
-8. [AI Skill](skills/SKILL.md)
+8. [内容建设规范](knowledge/guide/content-construction.md)
+9. [统一知识索引](knowledge/index.md)
+10. [第一批文章任务清单](knowledge/content-plan.md)
+11. [AI Skill](skills/SKILL.md)
 
 推荐路径：
 
@@ -114,6 +117,7 @@ social-intelligence-knowledge-base/
 
 - [知识研究方法](knowledge/guide/knowledge-methodology.md)
 - [证据和资料分级标准](knowledge/guide/evidence-standards.md)
+- [内容建设规范](knowledge/guide/content-construction.md)
 - [贡献规范](CONTRIBUTING.md)
 
 ## 项目维护者说明

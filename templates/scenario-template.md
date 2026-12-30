@@ -18,7 +18,7 @@ jurisdiction: 未标注
 
 # 场景文章标题
 
-> 使用本模板时，请先填写上方元数据。正文只保存在 `knowledge/scenarios/`。根据场景性质调整章节，不要把所有问题都简化成话术。不要伪造案例或来源。规划中的场景不得标记为已完成。
+> 使用本模板时，请先填写上方元数据。正文只保存在 `knowledge/scenarios/`。写作前阅读 `knowledge/guide/content-construction.md`。根据场景性质调整章节，不要把所有问题都简化成话术。不要伪造案例或来源。规划中的场景不得标记为已完成。
 
 ## 1. 现实场景描述
 
@@ -78,4 +78,4 @@ jurisdiction: 未标注
 
 ## 15. 参考资料
 
-列出可追溯来源，并与 Front Matter 中的 `sources` 保持一致。找不到出处时明确写“待核实”。
+列出可追溯来源，并与 Front Matter 中的 `sources` 保持一致。资料 ID 对应 `knowledge/sources/` 中的条目。找不到出处时明确写“待核实”，不得编造作者、年份或结论。

@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import {
   findCategoryLocation,
@@ -10,8 +10,10 @@ import {
   scenariosForStage,
   statusLabel
 } from './lib/catalog.ts'
+import { parseFrontMatter } from './lib/frontmatter.ts'
 import {
   loadArticles,
+  loadKnowledgeAttachments,
   loadLifeStages,
   loadModules,
   loadProblemTypes,
@@ -108,8 +110,11 @@ export function generateGithubIndex(): void {
   writeLifeStagePages(lifeStages, problemTypes, scenarios, articleMap, modules)
   writeProblemsIndex(problemTypes, scenarios, lifeStages, articleMap)
   writeScenarioCatalog(scenarios, lifeStages, problemTypes, articleMap)
+  writeCasesIndex()
+  writeSourcesIndex()
+  writeUnifiedIndex(modules, topics, articles, lifeStages, problemTypes, scenarios, scenarioArticles)
 
-  console.log('已生成 GitHub 阅读索引：模块、人生阶段、问题方向和场景目录。')
+  console.log('已生成 GitHub 阅读索引：模块、人生阶段、问题方向、场景目录、案例、资料和统一索引。')
 }
 
 /**
@@ -450,6 +455,197 @@ ${lines}
 `
 
   writeFileSync(join(KNOWLEDGE_DIR, 'scenarios.md'), content, 'utf8')
+}
+
+/**
+ * 写出案例索引。没有入库案例时明确说明，不生成虚构条目。
+ *
+ * @returns 无返回值
+ * @throws 当案例文件无法读取或 Markdown 写入失败时抛出异常
+ */
+function writeCasesIndex(): void {
+  const files = loadKnowledgeAttachments().cases
+  const lines =
+    files.length === 0
+      ? '当前没有入库的已核验案例。页面不会用虚构故事填充。'
+      : files
+          .map((filePath) => formatAttachmentLine(filePath, 'cases'))
+          .join('\n')
+
+  const content = `# 案例索引
+
+案例正文只保存在 \`knowledge/cases/\`。案例用于说明情境，不能单独当作普遍规律。
+
+${lines}
+
+## 相关入口
+
+- [返回知识库首页](README.md)
+- [案例目录说明](cases/README.md)
+- [统一知识索引](index.md)
+- [内容建设规范](guide/content-construction.md)
+`
+
+  writeFileSync(join(KNOWLEDGE_DIR, 'cases.md'), content, 'utf8')
+}
+
+/**
+ * 写出参考资料索引。没有入库资料时明确说明，不预填未经核实的书目。
+ *
+ * @returns 无返回值
+ * @throws 当资料文件无法读取或 Markdown 写入失败时抛出异常
+ */
+function writeSourcesIndex(): void {
+  const files = loadKnowledgeAttachments().sources
+  const lines =
+    files.length === 0
+      ? '当前没有入库的参考资料。找不到可靠出处时，不得编造书目。'
+      : files
+          .map((filePath) => formatAttachmentLine(filePath, 'sources'))
+          .join('\n')
+
+  const content = `# 参考资料索引
+
+可追溯资料只保存在 \`knowledge/sources/\`。文章通过资料 ID 引用，不在多处维护互相冲突的书目。
+
+${lines}
+
+## 相关入口
+
+- [返回知识库首页](README.md)
+- [资料目录说明](sources/README.md)
+- [统一知识索引](index.md)
+- [证据和资料分级标准](guide/evidence-standards.md)
+`
+
+  writeFileSync(join(KNOWLEDGE_DIR, 'sources.md'), content, 'utf8')
+}
+
+/**
+ * 写出统一知识索引，便于按模块、主题、阶段、问题方向和关联字段查找条目。
+ *
+ * @param modules 模块列表
+ * @param topics 主题列表
+ * @param articles 理论文章
+ * @param lifeStages 人生阶段
+ * @param problemTypes 问题方向
+ * @param scenarios 场景目录
+ * @param scenarioArticles 场景文章
+ * @returns 无返回值
+ * @throws 当 Markdown 写入失败时抛出异常
+ */
+function writeUnifiedIndex(
+  modules: KnowledgeModule[],
+  topics: KnowledgeTopic[],
+  articles: ParsedArticle[],
+  lifeStages: LifeStage[],
+  problemTypes: ProblemType[],
+  scenarios: ScenarioCatalogItem[],
+  scenarioArticles: ParsedScenario[]
+): void {
+  const topicMap = new Map(topics.map((topic) => [topic.id, topic]))
+  const moduleMap = new Map(modules.map((moduleItem) => [moduleItem.id, moduleItem]))
+  const articleMap = indexScenarioArticles(scenarioArticles)
+
+  const theoryRows =
+    articles.length === 0
+      ? '| 无 | 当前没有入库理论文章 |  |  |  |  |  |  |'
+      : articles
+          .map((article) => {
+            const id = String(article.meta.id ?? article.fileName)
+            const title = String(article.meta.title ?? id)
+            const moduleId = String(article.meta.module ?? '')
+            const topicId = String(article.meta.topic ?? '')
+            const moduleTitle = moduleMap.get(moduleId)?.title ?? moduleId
+            const topicTitle = topicMap.get(topicId)?.title ?? topicId
+            const related = formatIdList(article.meta.related)
+            const relatedScenarios = formatIdList(article.meta.related_scenarios)
+            const sources = formatIdList(article.meta.sources)
+            return `| [${id}](articles/${article.fileName}) | ${title} | ${moduleId} ${moduleTitle} | ${topicId} ${topicTitle} | ${statusLabel(String(article.meta.status ?? 'draft'))} | ${related} | ${relatedScenarios} | ${sources} |`
+          })
+          .join('\n')
+
+  const scenarioRows = scenarios
+    .map((item) => {
+      const article = articleMap.get(item.id)
+      const title = article
+        ? `[${item.title}](scenarios/${article.fileName})`
+        : item.title
+      const stages = item.life_stage
+        .map((stageId) => findLifeStage(lifeStages, stageId)?.title ?? stageId)
+        .join('、')
+      const category = findCategoryLocation(lifeStages, item.scenario_category)?.category.title ?? item.scenario_category
+      const problemType = findProblemType(problemTypes, item.problem_type)?.title ?? item.problem_type
+      const status = statusLabel(resolveScenarioStatus(item, article))
+      return `| ${item.id} | ${title} | ${stages} | ${item.scenario_category} ${category} | ${item.problem_type} ${problemType} | ${status} | ${formatIdList(item.related_articles)} | ${formatIdList(item.related_cases)} | ${formatIdList(item.sources)} |`
+    })
+    .join('\n')
+
+  const content = `# 统一知识索引
+
+本页汇总理论文章和场景目录的检索字段。新增文章后，由维护者重新生成索引，读者仍可直接在 GitHub 打开本页查找。
+
+第一批待写条目见 [第一批文章任务清单](content-plan.md)。
+
+## 理论文章
+
+| ID | 标题 | 所属模块 | 所属主题 | 状态 | 关联文章 | 关联场景 | 参考资料 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+${theoryRows}
+
+## 现实场景
+
+| ID | 标题 | 所属人生阶段 | 场景分类 | 现实问题分类 | 状态 | 关联文章 | 关联案例 | 参考资料 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+${scenarioRows}
+
+## 案例与资料
+
+- [案例索引](cases.md)
+- [参考资料索引](sources.md)
+
+## 相关入口
+
+- [返回知识库首页](README.md)
+- [十二大模块](modules.md)
+- [人生阶段](life-stages.md)
+- [现实问题](problems.md)
+- [场景目录](scenarios.md)
+`
+
+  writeFileSync(join(KNOWLEDGE_DIR, 'index.md'), content, 'utf8')
+}
+
+/**
+ * 将附件 Markdown 格式化为索引行。
+ *
+ * @param filePath 附件绝对路径
+ * @param folder 相对 knowledge/ 的目录名
+ * @returns Markdown 列表行
+ * @throws 当附件无法读取或 Front Matter 非法时抛出异常
+ */
+function formatAttachmentLine(filePath: string, folder: string): string {
+  const raw = readFileSync(filePath, 'utf8')
+  const parsed = parseFrontMatter(raw)
+  const fileName = filePath.split(/[\\/]/).pop() ?? filePath
+  const id = String(parsed.data.id ?? fileName.replace(/\.md$/i, ''))
+  const title = String(parsed.data.title ?? id)
+  const status = typeof parsed.data.status === 'string' ? statusLabel(parsed.data.status) : '未标注状态'
+  return `- [${id} ${title}](${folder}/${fileName}) · ${status}`
+}
+
+/**
+ * 将 ID 数组格式化为可读文本。
+ *
+ * @param value 元数据中的数组字段
+ * @returns 以顿号连接的 ID；空值时返回“无”
+ * @throws 本函数不主动抛出异常
+ */
+function formatIdList(value: unknown): string {
+  if (!Array.isArray(value) || value.length === 0) {
+    return '无'
+  }
+  return value.map(String).join('、')
 }
 
 /**

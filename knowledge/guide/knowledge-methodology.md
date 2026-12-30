@@ -66,3 +66,4 @@
 
 - [返回知识库首页](../README.md)
 - [证据和资料分级标准](evidence-standards.md)
+- [内容建设规范](content-construction.md)

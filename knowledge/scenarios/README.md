@@ -19,6 +19,8 @@
 ## 相关入口
 
 - [返回知识库首页](../README.md)
+- [统一知识索引](../index.md)
+- [第一批文章任务清单](../content-plan.md)
 - [场景目录](../scenarios.md)
 - [人生阶段](../life-stages.md)
 - [现实问题](../problems.md)

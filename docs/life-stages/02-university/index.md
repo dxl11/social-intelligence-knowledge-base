@@ -19,8 +19,8 @@ University and Campus Life
 
 ## 二级场景分类
 
-- [宿舍与室友关系](/life-stages/02-university/dorm-roommates) · 1 个目录条目
-- [朋友与校园社交](/life-stages/02-university/friends-campus-social) · 1 个目录条目
+- [宿舍与室友关系](/life-stages/02-university/dorm-roommates) · 4 个目录条目
+- [朋友与校园社交](/life-stages/02-university/friends-campus-social) · 2 个目录条目
 - [校园恋爱与情感](/life-stages/02-university/campus-romance) · 1 个目录条目
 - [学习与校园合作](/life-stages/02-university/study-cooperation) · 1 个目录条目
 - [社团与学生组织](/life-stages/02-university/clubs-organizations) · 1 个目录条目
@@ -35,13 +35,17 @@ University and Campus Life
 - [宿舍室友长期冲突时如何处理](/scenarios/generated/UNI-001) · UNI-001 · 草稿 · 大学生与校园生活阶段 · 冲突与矛盾
 - [大学里难以建立稳定朋友关系时如何判断原因](/scenarios/generated/UNI-002) · UNI-002 · 规划中 · 大学生与校园生活阶段 · 人际关系困境
 - [校园恋爱中出现控制或反复拉扯时如何看待](/scenarios/generated/UNI-003) · UNI-003 · 规划中 · 大学生与校园生活阶段 · 人际关系困境
-- [小组作业中分工严重不均时如何处理](/scenarios/generated/UNI-004) · UNI-004 · 规划中 · 大学生与校园生活阶段 · 人际关系困境
+- [小组作业有人不做事或分工严重不均时如何处理](/scenarios/generated/UNI-004) · UNI-004 · 规划中 · 大学生与校园生活阶段 · 人际关系困境
 - [社团或学生组织中被过度摊派事务时如何应对](/scenarios/generated/UNI-005) · UNI-005 · 规划中 · 大学生与校园生活阶段 · 人际关系困境
 - [与导师沟通不畅或期待不一致时如何处理](/scenarios/generated/UNI-006) · UNI-006 · 规划中 · 大学生与校园生活阶段 · 人际关系困境
 - [兼职或实习中承诺与实际安排不符时如何判断](/scenarios/generated/UNI-007) · UNI-007 · 规划中 · 大学生与校园生活阶段 · 重大人生选择
 - [同学之间借贷或共同消费产生矛盾时如何处理](/scenarios/generated/UNI-008) · UNI-008 · 规划中 · 大学生与校园生活阶段 · 利益与金钱纠纷
 - [进入大学后持续不适应时如何拆解问题](/scenarios/generated/UNI-009) · UNI-009 · 规划中 · 大学生与校园生活阶段 · 心理与情绪困境
 - [校园中遇到骚扰、欺凌或人身威胁时如何识别风险](/scenarios/generated/UNI-010) · UNI-010 · 规划中 · 大学生与校园生活阶段 · 自我保护
+- [室友不讲卫生怎么办](/scenarios/generated/UNI-011) · UNI-011 · 规划中 · 大学生与校园生活阶段 · 冲突与矛盾
+- [室友未经允许使用自己的物品怎么办](/scenarios/generated/UNI-012) · UNI-012 · 规划中 · 大学生与校园生活阶段 · 冲突与矛盾
+- [室友借钱不还怎么办](/scenarios/generated/UNI-013) · UNI-013 · 规划中 · 大学生与校园生活阶段 · 利益与金钱纠纷
+- [朋友突然疏远自己怎么办](/scenarios/generated/UNI-014) · UNI-014 · 规划中 · 大学生与校园生活阶段 · 人际关系困境
 
 ## 关联理论知识
 
@@ -62,7 +66,7 @@ University and Campus Life
 ## 文章建设状态
 
 - 草稿：1
-- 规划中：9
+- 规划中：13
 
 规划中的条目只表示已经立项，不代表正文已经完成。
 

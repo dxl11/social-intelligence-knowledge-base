@@ -17,6 +17,8 @@
 
 - `knowledge/guide/knowledge-methodology.md`
 - `knowledge/guide/evidence-standards.md`
+- `knowledge/guide/content-construction.md`
+- `knowledge/content-plan.md`
 - `skills/references/safety-boundaries.md`
 
 ## 必须遵守的原则
@@ -74,7 +76,7 @@
 - `published`：正式发布
 - `archived`：归档
 
-未完成来源核对的文章，不要标记为 `published`。
+未完成来源核对的文章，不要标记为 `published`。版本号、审核清单、案例匿名化和引用格式见 `knowledge/guide/content-construction.md`。
 
 ## 禁止提交的内容
 

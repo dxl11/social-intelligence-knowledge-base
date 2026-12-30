@@ -43,3 +43,4 @@
 
 - [返回知识库首页](../README.md)
 - [知识研究方法](knowledge-methodology.md)
+- [内容建设规范](content-construction.md)

@@ -8,10 +8,13 @@
 2. [人生阶段](life-stages.md)
 3. [现实问题](problems.md)
 4. [场景目录](scenarios.md)
-5. [已入库理论文章](articles/README.md)
-6. [已入库场景文章](scenarios/README.md)
-7. [知识研究方法](guide/knowledge-methodology.md)
-8. [证据和资料分级标准](guide/evidence-standards.md)
+5. [统一知识索引](index.md)
+6. [已入库理论文章](articles/README.md)
+7. [已入库场景文章](scenarios/README.md)
+8. [知识研究方法](guide/knowledge-methodology.md)
+9. [证据和资料分级标准](guide/evidence-standards.md)
+10. [内容建设规范](guide/content-construction.md)
+11. [第一批文章任务清单](content-plan.md)
 
 ## 这个知识库包含什么
 
@@ -37,15 +40,18 @@
 | `knowledge/cases/` | 案例库 |
 | `knowledge/models/` | 分析模型库 |
 | `knowledge/sources/` | 参考资料 |
-| `knowledge/guide/` | 研究方法与证据标准 |
+| `knowledge/guide/` | 研究方法、证据标准与内容建设规范 |
+| `knowledge/index.md` | 统一检索：模块、主题、阶段、问题方向、关联文章、案例和资料 |
+| `knowledge/content-plan.md` | 第一批文章任务清单 |
 | `knowledge/*.json` | 维护用目录数据。阅读时优先打开对应 Markdown |
 
 ## 当前已入库正文
 
+- 理论草稿：[人的基本欲望与行为动机](articles/SI-01-001.md)
 - 理论草稿：[关系冲突中如何区分事实、感受与利益分歧](articles/SI-02-001.md)
 - 场景草稿：[宿舍室友长期冲突时如何处理](scenarios/UNI-001.md)
 
-这两篇用于验证分类、关联和阅读路径，不是正式发布条目。
+这些条目仍是草稿，用于继续研究和审核，不是正式发布结论。
 
 ## 阅读建议
 

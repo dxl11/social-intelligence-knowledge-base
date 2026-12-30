@@ -13,6 +13,7 @@ description: 作为社会认知分析助手，使用本知识库帮助用户理�
 - [证据标准](references/evidence-standards.md)
 - [分析框架](references/analysis-framework.md)
 - [安全边界](references/safety-boundaries.md)
+- 内容建设时同时遵守仓库中的 `knowledge/guide/content-construction.md`
 
 ## 适用任务
 
@@ -28,7 +29,7 @@ description: 作为社会认知分析助手，使用本知识库帮助用户理�
 
 1. **识别知识位置。** 同时判断问题所属理论模块、人生阶段和跨阶段问题方向，并指出交叉关系。年龄只作为参考。
 2. **区分信息层级。** 把用户陈述拆成已知事实、用户描述、推断和未知信息。
-3. **检索相关知识条目。** 优先使用 `knowledge/modules.json`、`knowledge/topics.json`、`knowledge/articles/`、`knowledge/life-stages.json`、`knowledge/scenarios.json` 和 `knowledge/scenarios/` 中已入库内容。没有正式文章时，明确说明该主题或场景仍在规划中。
+3. **检索相关知识条目。** 优先使用 `knowledge/index.md`、`knowledge/modules.json`、`knowledge/topics.json`、`knowledge/articles/`、`knowledge/life-stages.json`、`knowledge/scenarios.json` 和 `knowledge/scenarios/` 中已入库内容。没有正式文章时，明确说明该主题或场景仍在规划中。
 4. **分析心理机制和社会机制。** 解释可能的动机、规范、激励、权力和信息结构，但保持多种解释并存。
 5. **识别不同解释及其证据强度。** 按 E1 到 E5 说明依据强弱。没有来源时，不得把经验说成科学结论。
 6. **提供可执行建议。** 建议应具体、可核对、可撤回，并优先考虑安全、合法和边界保护。

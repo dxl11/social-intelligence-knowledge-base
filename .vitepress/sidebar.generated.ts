@@ -20,6 +20,10 @@ export const generatedSidebar: DefaultTheme.SidebarItem[] = [
       {
         "text": "证据标准",
         "link": "/guide/evidence-standards"
+      },
+      {
+        "text": "内容建设规范",
+        "link": "/guide/content-construction"
       }
     ]
   },
@@ -1079,6 +1083,7 @@ export const generatedSidebar: DefaultTheme.SidebarItem[] = [
 ]
 
 export const generatedArticleRoutes: Record<string, string> = {
+  'SI-01-001': '/articles/generated/SI-01-001',
   'SI-02-001': '/articles/generated/SI-02-001'
 }
 
@@ -1100,6 +1105,10 @@ export const generatedScenarioRoutes: Record<string, string> = {
   'UNI-008': '/scenarios/generated/UNI-008',
   'UNI-009': '/scenarios/generated/UNI-009',
   'UNI-010': '/scenarios/generated/UNI-010',
+  'UNI-011': '/scenarios/generated/UNI-011',
+  'UNI-012': '/scenarios/generated/UNI-012',
+  'UNI-013': '/scenarios/generated/UNI-013',
+  'UNI-014': '/scenarios/generated/UNI-014',
   'CAR-001': '/scenarios/generated/CAR-001',
   'CAR-002': '/scenarios/generated/CAR-002',
   'CAR-003': '/scenarios/generated/CAR-003',

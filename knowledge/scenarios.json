@@ -247,7 +247,7 @@
     },
     {
       "id": "UNI-004",
-      "title": "小组作业中分工严重不均时如何处理",
+      "title": "小组作业有人不做事或分工严重不均时如何处理",
       "life_stage": [
         "02"
       ],
@@ -408,6 +408,110 @@
         "02",
         "03",
         "05"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-011",
+      "title": "室友不讲卫生怎么办",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-01",
+      "problem_type": "04",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "宿舍与室友关系",
+        "第一批内容建设"
+      ],
+      "related_articles": [
+        "SI-01-001"
+      ],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-012",
+      "title": "室友未经允许使用自己的物品怎么办",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-01",
+      "problem_type": "04",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "宿舍与室友关系",
+        "第一批内容建设"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "11"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-013",
+      "title": "室友借钱不还怎么办",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-01",
+      "problem_type": "02",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "宿舍与室友关系",
+        "第一批内容建设"
+      ],
+      "related_articles": [],
+      "related_modules": [
+        "02",
+        "03",
+        "05",
+        "09"
+      ],
+      "related_cases": [],
+      "sources": [],
+      "jurisdiction": "未标注"
+    },
+    {
+      "id": "UNI-014",
+      "title": "朋友突然疏远自己怎么办",
+      "life_stage": [
+        "02"
+      ],
+      "scenario_category": "02-02",
+      "problem_type": "01",
+      "status": "planned",
+      "tags": [
+        "大学生与校园生活阶段",
+        "朋友与校园社交",
+        "第一批内容建设"
+      ],
+      "related_articles": [
+        "SI-01-001"
+      ],
+      "related_modules": [
+        "01",
+        "02",
+        "05",
+        "06"
       ],
       "related_cases": [],
       "sources": [],

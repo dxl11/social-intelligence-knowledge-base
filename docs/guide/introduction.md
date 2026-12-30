@@ -30,6 +30,7 @@
 - [如何使用本知识库](how-to-use.md)
 - [知识研究方法](knowledge-methodology.md)
 - [证据和资料分级标准](evidence-standards.md)
+- [内容建设规范](content-construction.md)
 - [理论知识](../modules/index.md)
 - [人生阶段](../life-stages/index.md)
 - [现实问题解决中心](../problems/index.md)

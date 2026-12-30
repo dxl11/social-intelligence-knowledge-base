@@ -82,7 +82,8 @@ function writeSidebarFile(
         { text: '项目介绍', link: '/guide/introduction' },
         { text: '如何使用', link: '/guide/how-to-use' },
         { text: '知识研究方法', link: '/guide/knowledge-methodology' },
-        { text: '证据标准', link: '/guide/evidence-standards' }
+        { text: '证据标准', link: '/guide/evidence-standards' },
+        { text: '内容建设规范', link: '/guide/content-construction' }
       ]
     },
     {

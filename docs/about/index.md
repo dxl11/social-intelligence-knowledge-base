@@ -46,4 +46,4 @@
 
 ## 当前版本
 
-当前版本为 `0.2.1`。详细变更见 `CHANGELOG.md`，后续计划见 `ROADMAP.md`。
+当前版本为 `0.2.2`。详细变更见 `CHANGELOG.md`，后续计划见 `ROADMAP.md`。
