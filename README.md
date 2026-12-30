@@ -474,6 +474,14 @@ Social Intelligence & Life Navigation Knowledge Base
 - [CASE-006 婚后家务长期由一方承担且难以商量](knowledge/cases/CASE-006.md)
 - [CASE-007 中年岗位调整后需要判断继续争取还是准备转换](knowledge/cases/CASE-007.md)
 - [CASE-008 加班、伴侣不满和家人催婚叠在同一周](knowledge/cases/CASE-008.md)
+- [CASE-009 退租时房东以原有污渍为由扣下全部押金](knowledge/cases/CASE-009.md)
+- [CASE-010 亲戚反复催问工作和婚恋安排](knowledge/cases/CASE-010.md)
+- [CASE-011 恋爱中从报备逐渐变成查定位和限制交往](knowledge/cases/CASE-011.md)
+- [CASE-012 入职时被要求先不签合同并留下证件原件](knowledge/cases/CASE-012.md)
+- [CASE-013 楼上夜间噪音持续一周后才被当面说明](knowledge/cases/CASE-013.md)
+- [CASE-014 老朋友半年少回消息后说明自己在换工作](knowledge/cases/CASE-014.md)
+- [CASE-015 一提起家庭开支对方就离开并贬低追问](knowledge/cases/CASE-015.md)
+- [CASE-016 父亲住院后兄妹开始争论费用和房产安排](knowledge/cases/CASE-016.md)
 
 ## 第二章　研究资料库
 

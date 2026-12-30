@@ -1,6 +1,6 @@
 # 场景目录
 
-场景目录以 `knowledge/scenarios.json` 为准。已撰写正文只保存在 `knowledge/scenarios/`。尚未撰写的条目标记为规划中。
+场景目录以 `knowledge/scenarios.json` 为准。已撰写正文只保存在 `knowledge/scenarios/`。当前已入库场景均为草稿。
 
 - [被同学孤立或排挤时如何判断处境](scenarios/TEA-001.md) · TEA-001 · 草稿 · 青少年与学生阶段 · 同学关系 · 人际关系困境
 - [校园中难以融入集体时如何看待自己的处境](scenarios/TEA-002.md) · TEA-002 · 草稿 · 青少年与学生阶段 · 校园交往 · 人际关系困境

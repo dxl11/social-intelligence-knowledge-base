@@ -211,7 +211,7 @@ ${notes?.caution ?? '阅读时请区分事实、解释和建议。'}
 
 - 本页根据 \`knowledge/modules.json\` 和 \`knowledge/topics.json\` 生成，可直接在 GitHub 阅读。
 - 理论正文只保存在 \`knowledge/articles/\`。
-- 尚未完成研究的主题标记为规划中，不会用虚构正文填充。
+- 已入库主题目前均为草稿，不会用虚构正文填充尚未写成的条目。
 - 建设状态：**${statusLabel(moduleItem.status)}**
 
 ## 二级主题
@@ -443,7 +443,7 @@ function writeScenarioCatalog(
 
   const content = `# 场景目录
 
-场景目录以 \`knowledge/scenarios.json\` 为准。已撰写正文只保存在 \`knowledge/scenarios/\`。尚未撰写的条目标记为规划中。
+场景目录以 \`knowledge/scenarios.json\` 为准。已撰写正文只保存在 \`knowledge/scenarios/\`。当前已入库场景均为草稿。
 
 ${lines}
 
@@ -586,7 +586,7 @@ function writeUnifiedIndex(
 
 本页汇总理论文章和场景目录的检索字段。新增文章后，由维护者重新生成索引，读者仍可直接在 GitHub 打开本页查找。
 
-第一批待写条目见 [第一批文章任务清单](content-plan.md)。
+已入库条目目前均为草稿。早期任务清单见 [第一批文章任务清单](content-plan.md)。
 
 ## 理论文章
 

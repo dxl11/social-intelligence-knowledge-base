@@ -286,7 +286,9 @@
         "03",
         "05"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-011"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -315,7 +317,9 @@
         "03",
         "05"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-005"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -696,7 +700,9 @@
         "04",
         "05"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-002"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -812,7 +818,9 @@
         "04",
         "05"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-012"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -928,7 +936,9 @@
         "04",
         "05"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-014"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -986,7 +996,9 @@
         "04",
         "05"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-001"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -1015,7 +1027,9 @@
         "04",
         "05"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-013"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -1044,7 +1058,9 @@
         "04",
         "05"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-009"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -1276,7 +1292,9 @@
         "05",
         "06"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-006"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -1305,7 +1323,9 @@
         "05",
         "06"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-015"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -1508,7 +1528,9 @@
         "05",
         "08"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-004"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -1537,7 +1559,9 @@
         "05",
         "08"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-016"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -1595,7 +1619,9 @@
         "05",
         "08"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-010"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -1682,7 +1708,9 @@
         "08",
         "09"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-007"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -2059,7 +2087,9 @@
         "08",
         "09"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-004"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -2088,7 +2118,9 @@
         "08",
         "09"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-003"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     },
@@ -2148,7 +2180,9 @@
         "05",
         "10"
       ],
-      "related_cases": [],
+      "related_cases": [
+        "CASE-008"
+      ],
       "sources": [],
       "jurisdiction": "未标注"
     }

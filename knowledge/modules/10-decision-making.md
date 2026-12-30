@@ -14,7 +14,7 @@ Life Decisions and Cognitive Upgrade
 
 - 本页根据 `knowledge/modules.json` 和 `knowledge/topics.json` 生成，可直接在 GitHub 阅读。
 - 理论正文只保存在 `knowledge/articles/`。
-- 尚未完成研究的主题标记为规划中，不会用虚构正文填充。
+- 已入库主题目前均为草稿，不会用虚构正文填充尚未写成的条目。
 - 建设状态：**草稿**
 
 ## 二级主题

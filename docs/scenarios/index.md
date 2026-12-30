@@ -5,7 +5,7 @@ description: 现实场景文章索引。正文统一存储于 knowledge/scenario
 
 # 场景文章
 
-场景目录以 `knowledge/scenarios.json` 为准。已撰写正文只保存在 `knowledge/scenarios/`。尚未撰写的条目标记为规划中。
+场景目录以 `knowledge/scenarios.json` 为准。已撰写正文只保存在 `knowledge/scenarios/`。当前已入库场景均为草稿。
 
 - [被同学孤立或排挤时如何判断处境](/scenarios/generated/TEA-001) · TEA-001 · 草稿 · 青少年与学生阶段 · 人际关系困境
 - [校园中难以融入集体时如何看待自己的处境](/scenarios/generated/TEA-002) · TEA-002 · 草稿 · 青少年与学生阶段 · 人际关系困境
