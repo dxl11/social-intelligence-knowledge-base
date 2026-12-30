@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "年龄范围只作为参考，不得将所有人机械地按照年龄分类。同一现实问题可以关联多个阶段。",
   "lifeStages": [
     {
@@ -11,7 +11,7 @@
       "englishTitle": "Adolescence and School Years",
       "ageHint": "参考年龄大约为 12 至 18 岁，仅供理解常见处境，不以年龄作为唯一划分标准。",
       "summary": "关注中学及同龄学生在同学、师生、家庭、情感、网络和自我成长中的常见处境。",
-      "status": "planned",
+      "status": "draft",
       "relatedModules": ["01", "02", "05", "06", "08", "11", "12"],
       "categories": [
         { "id": "01-01", "order": 1, "slug": "classmate-relations", "title": "同学关系" },
@@ -31,7 +31,7 @@
       "englishTitle": "University and Campus Life",
       "ageHint": "参考对象为大学生及同等校园生活阶段，不以年龄作为唯一划分标准。",
       "summary": "关注宿舍、校园社交、恋爱、学习合作、社团、师生、实习求职、消费和校园安全。",
-      "status": "planned",
+      "status": "draft",
       "relatedModules": ["01", "02", "03", "05", "06", "07", "09", "11", "12"],
       "categories": [
         { "id": "02-01", "order": 1, "slug": "dorm-roommates", "title": "宿舍与室友关系" },
@@ -54,7 +54,7 @@
       "englishTitle": "Graduates and Early Career",
       "ageHint": "参考对象为即将毕业或刚进入职场的人，不以年龄作为唯一划分标准。",
       "summary": "关注职场适应、上下级与同事关系、工作分配、沟通、发展、权益、边界、风险和经济独立。",
-      "status": "planned",
+      "status": "draft",
       "relatedModules": ["02", "03", "04", "05", "06", "07", "09", "10", "11"],
       "categories": [
         { "id": "03-01", "order": 1, "slug": "workplace-adaptation", "title": "职场适应" },
@@ -77,7 +77,7 @@
       "englishTitle": "Everyday Adult Social Life",
       "ageHint": "覆盖成年人日常社会生活，不以固定年龄段作为唯一划分标准。",
       "summary": "关注朋友、社交、金钱往来、邻里、租房、人情、消费、社会安全和日常自我成长。",
-      "status": "planned",
+      "status": "draft",
       "relatedModules": ["02", "03", "04", "05", "06", "09", "11", "12"],
       "categories": [
         { "id": "04-01", "order": 1, "slug": "friendship", "title": "朋友关系" },
@@ -99,7 +99,7 @@
       "englishTitle": "Romance, Marriage and Partnership",
       "ageHint": "按恋爱、婚姻或伴侣关系状态归类，不以年龄作为唯一划分标准。",
       "summary": "关注恋爱选择与相处、婚前婚后、夫妻沟通、家庭边界、信任、子女、婚姻危机和家庭财务。",
-      "status": "planned",
+      "status": "draft",
       "relatedModules": ["01", "02", "05", "06", "08", "09", "11", "12"],
       "categories": [
         { "id": "05-01", "order": 1, "slug": "partner-choice", "title": "恋爱选择" },
@@ -122,7 +122,7 @@
       "englishTitle": "Family and Intergenerational Relations",
       "ageHint": "按家庭角色和代际关系归类，不以年龄作为唯一划分标准。",
       "summary": "关注亲子、养老、兄弟姐妹、家庭财务、亲属、亲家和家庭责任分配。",
-      "status": "planned",
+      "status": "draft",
       "relatedModules": ["02", "03", "05", "08", "09", "11", "12"],
       "categories": [
         { "id": "06-01", "order": 1, "slug": "parent-child", "title": "亲子关系" },
@@ -142,7 +142,7 @@
       "englishTitle": "Midlife",
       "ageHint": "参考年龄大约为 40 至 60 岁，仅供理解常见处境，不以年龄作为唯一划分标准。",
       "summary": "关注事业压力、夫妻关系、子女教育、父母养老、家庭财务、人际、人生选择和健康生活。",
-      "status": "planned",
+      "status": "draft",
       "relatedModules": ["02", "07", "08", "09", "10", "11", "12"],
       "categories": [
         { "id": "07-01", "order": 1, "slug": "career-pressure", "title": "事业压力" },
@@ -163,7 +163,7 @@
       "englishTitle": "Later Life and Aging",
       "ageHint": "参考年龄大约为 60 岁以上，仅供理解常见处境，不以年龄作为唯一划分标准。",
       "summary": "关注养老生活、子女关系、财产保护、亲密关系、社会交往、健康照护、社会风险和晚年规划。",
-      "status": "planned",
+      "status": "draft",
       "relatedModules": ["02", "06", "08", "09", "10", "11", "12"],
       "categories": [
         { "id": "08-01", "order": 1, "slug": "elder-living", "title": "养老生活" },

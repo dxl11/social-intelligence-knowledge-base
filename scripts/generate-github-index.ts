@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import {
   findCategoryLocation,
@@ -22,6 +22,7 @@ import {
   loadTopics
 } from './lib/load-knowledge.ts'
 import { KNOWLEDGE_DIR } from './lib/paths.ts'
+import { writeUtf8File } from './lib/write-text-file.ts'
 import type {
   KnowledgeModule,
   KnowledgeTopic,
@@ -160,7 +161,7 @@ ${rows}
 - [理论文章目录](articles/README.md)
 `
 
-  writeFileSync(join(KNOWLEDGE_DIR, 'modules.md'), content, 'utf8')
+  writeUtf8File(join(KNOWLEDGE_DIR, 'modules.md'), content, 'utf8')
 }
 
 /**
@@ -230,7 +231,7 @@ ${scenarioLines}
 - [证据和资料分级标准](../guide/evidence-standards.md)
 `
 
-    writeFileSync(join(KNOWLEDGE_DIR, 'modules', `${moduleItem.slug}.md`), content, 'utf8')
+    writeUtf8File(join(KNOWLEDGE_DIR, 'modules', `${moduleItem.slug}.md`), content, 'utf8')
   }
 }
 
@@ -265,7 +266,7 @@ ${rows}
 - [场景目录](scenarios.md)
 `
 
-  writeFileSync(join(KNOWLEDGE_DIR, 'life-stages.md'), content, 'utf8')
+  writeUtf8File(join(KNOWLEDGE_DIR, 'life-stages.md'), content, 'utf8')
 }
 
 /**
@@ -351,7 +352,7 @@ ${moduleLines}
 - [现实问题](../problems.md)
 `
 
-    writeFileSync(join(KNOWLEDGE_DIR, 'life-stages', `${stage.slug}.md`), content, 'utf8')
+    writeUtf8File(join(KNOWLEDGE_DIR, 'life-stages', `${stage.slug}.md`), content, 'utf8')
   }
 }
 
@@ -409,7 +410,7 @@ ${sections}
 - [场景目录](scenarios.md)
 `
 
-  writeFileSync(join(KNOWLEDGE_DIR, 'problems.md'), content, 'utf8')
+  writeUtf8File(join(KNOWLEDGE_DIR, 'problems.md'), content, 'utf8')
 }
 
 /**
@@ -454,7 +455,7 @@ ${lines}
 - [现实问题](problems.md)
 `
 
-  writeFileSync(join(KNOWLEDGE_DIR, 'scenarios.md'), content, 'utf8')
+  writeUtf8File(join(KNOWLEDGE_DIR, 'scenarios.md'), content, 'utf8')
 }
 
 /**
@@ -486,7 +487,7 @@ ${lines}
 - [内容建设规范](guide/content-construction.md)
 `
 
-  writeFileSync(join(KNOWLEDGE_DIR, 'cases.md'), content, 'utf8')
+  writeUtf8File(join(KNOWLEDGE_DIR, 'cases.md'), content, 'utf8')
 }
 
 /**
@@ -518,7 +519,7 @@ ${lines}
 - [证据和资料分级标准](guide/evidence-standards.md)
 `
 
-  writeFileSync(join(KNOWLEDGE_DIR, 'sources.md'), content, 'utf8')
+  writeUtf8File(join(KNOWLEDGE_DIR, 'sources.md'), content, 'utf8')
 }
 
 /**
@@ -613,7 +614,7 @@ ${scenarioRows}
 - [场景目录](scenarios.md)
 `
 
-  writeFileSync(join(KNOWLEDGE_DIR, 'index.md'), content, 'utf8')
+  writeUtf8File(join(KNOWLEDGE_DIR, 'index.md'), content, 'utf8')
 }
 
 /**

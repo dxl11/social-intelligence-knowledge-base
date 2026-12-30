@@ -21,6 +21,9 @@ export const CASES_DIR = resolve(KNOWLEDGE_DIR, 'cases')
 /** 分析模型目录。 */
 export const MODELS_DIR = resolve(KNOWLEDGE_DIR, 'models')
 
+/** 术语词典目录。 */
+export const GLOSSARY_DIR = resolve(KNOWLEDGE_DIR, 'glossary')
+
 /** 参考资料目录。 */
 export const SOURCES_DIR = resolve(KNOWLEDGE_DIR, 'sources')
 

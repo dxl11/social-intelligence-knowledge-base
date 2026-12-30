@@ -6,9 +6,12 @@ node_modules/
 .vitepress/cache/
 docs/.vitepress/
 
-# 文章阅读页由 knowledge/articles 与 knowledge/scenarios 投影生成，避免正文重复入库
+# 文章阅读页由 knowledge/ 投影生成，避免正文重复入库
 docs/articles/generated/
 docs/scenarios/generated/
+docs/cases/generated/
+docs/models/generated/
+docs/glossary/generated/
 
 # 日志与缓存
 npm-debug.log*

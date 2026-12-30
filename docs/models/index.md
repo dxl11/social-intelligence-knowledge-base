@@ -1,20 +1,17 @@
+---
+title: 分析模型库
+description: 分析模型阅读索引。正文统一存储于 knowledge/models/。
+---
+
 # 分析模型库
 
-分析模型库用于保存可复用的观察框架和决策框架，例如情境拆解、利益结构识别和风险信号核对。
+正文只保存在 `knowledge/models/`。本页根据已入库条目自动生成索引。
 
-## 当前状态
+模型是辅助思考的框架，必须同时看到适用条件和误用风险。
 
-第一阶段只建立目录和模板，尚未发布正式模型条目。
+## 当前条目
 
-## 使用约定
-
-- 模型是辅助思考的工具，不是对现实的完整描述。
-- 每个模型都应写明适用条件、失效条件和常见误用。
-- 模型不能替代证据，也不能直接给具体个人下诊断。
-- 新增模型请使用仓库中的 `templates/model-template.md`，文件保存到 `knowledge/models/`。
-
-## 相关入口
-
-- [案例库](../cases/index.md)
-- [知识研究方法](../guide/knowledge-methodology.md)
-- [AI 分析工作流](../about/index.md)
+- [MODEL-001 事实、陈述、推断与未知信息分层](/models/generated/MODEL-001) · 草稿
+- [MODEL-002 利益、约束与退出成本核对](/models/generated/MODEL-002) · 草稿
+- [MODEL-003 风险信号与独立核实](/models/generated/MODEL-003) · 草稿
+- [MODEL-004 约束条件下的选择与优先级](/models/generated/MODEL-004) · 草稿

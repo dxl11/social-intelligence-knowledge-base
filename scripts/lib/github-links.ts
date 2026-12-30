@@ -11,6 +11,9 @@ export function rewriteKnowledgeLinksForSite(body: string): string {
   return body
     .replace(/\]\(\.\.\/scenarios\/([A-Z]+-\d+)\.md\)/g, '](/scenarios/generated/$1)')
     .replace(/\]\(\.\.\/articles\/([A-Za-z0-9-]+)\.md\)/g, '](/articles/generated/$1)')
+    .replace(/\]\(\.\.\/cases\/(CASE-\d+)\.md\)/g, '](/cases/generated/$1)')
+    .replace(/\]\(\.\.\/models\/(MODEL-\d+)\.md\)/g, '](/models/generated/$1)')
+    .replace(/\]\(\.\.\/glossary\/(TERM-\d+)\.md\)/g, '](/glossary/generated/$1)')
     .replace(/\]\((SI-[A-Za-z0-9-]+)\.md\)/g, '](/articles/generated/$1)')
     .replace(/\]\(\.\.\/scenarios\.md\)/g, '](/scenarios/)')
     .replace(/\[([^\]]+)\]\(\.\.\/sources\/SRC-[A-Za-z0-9-]+\.md\)/g, '$1')

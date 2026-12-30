@@ -1,4 +1,4 @@
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdirSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 import {
   findCategoryLocation,
@@ -13,6 +13,7 @@ import {
 import { stringifyScenarioFrontMatter } from './frontmatter.ts'
 import { rewriteKnowledgeLinksForSite } from './github-links.ts'
 import { DOCS_DIR } from './paths.ts'
+import { writeUtf8File } from './write-text-file.ts'
 import { articlePagePath, scenarioPagePath } from './scenario-ids.ts'
 import type {
   KnowledgeModule,
@@ -149,7 +150,7 @@ ${rows}
 - [现实问题](/problems/)
 `
 
-  writeFileSync(join(dir, 'index.md'), content, 'utf8')
+  writeUtf8File(join(dir, 'index.md'), content, 'utf8')
 }
 
 /**
@@ -249,7 +250,7 @@ ${statusSummary}
 - [理论知识](/modules/)
 `
 
-    writeFileSync(join(stageDir, 'index.md'), content, 'utf8')
+    writeUtf8File(join(stageDir, 'index.md'), content, 'utf8')
 
     for (const category of stage.categories) {
       const categoryScenarios = stageScenarios.filter((item) => item.scenario_category === category.id)
@@ -280,7 +281,7 @@ ${categoryProblemLines}
 - [现实问题](/problems/)
 `
 
-      writeFileSync(join(stageDir, `${category.slug}.md`), categoryContent, 'utf8')
+      writeUtf8File(join(stageDir, `${category.slug}.md`), categoryContent, 'utf8')
     }
   }
 }
@@ -326,7 +327,7 @@ ${rows}
 - [场景文章索引](/scenarios/)
 `
 
-  writeFileSync(join(dir, 'index.md'), content, 'utf8')
+  writeUtf8File(join(dir, 'index.md'), content, 'utf8')
 }
 
 /**
@@ -374,7 +375,7 @@ ${lines}
 - [人生阶段](/life-stages/)
 `
 
-    writeFileSync(join(DOCS_DIR, 'problems', `${problemType.slug}.md`), content, 'utf8')
+    writeUtf8File(join(DOCS_DIR, 'problems', `${problemType.slug}.md`), content, 'utf8')
   }
 }
 
@@ -409,7 +410,7 @@ ${lines}
 `
 
   mkdirSync(join(DOCS_DIR, 'scenarios'), { recursive: true })
-  writeFileSync(join(DOCS_DIR, 'scenarios', 'index.md'), content, 'utf8')
+  writeUtf8File(join(DOCS_DIR, 'scenarios', 'index.md'), content, 'utf8')
 }
 
 /**
@@ -523,7 +524,7 @@ function writeScenarioReadingPages(
       ''
     ].join('\n')
 
-    writeFileSync(join(outputDir, `${item.id}.md`), header, 'utf8')
+    writeUtf8File(join(outputDir, `${item.id}.md`), header, 'utf8')
   }
 }
 

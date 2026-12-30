@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "本文件是场景目录的权威清单。正文如已撰写，保存在 knowledge/scenarios/，状态以文章元数据为准。规划中条目不得标记为已完成。",
   "scenarios": [
     {
@@ -11,12 +11,17 @@
       ],
       "scenario_category": "01-01",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "青少年与学生阶段",
         "同学关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-010",
+        "SI-02-004",
+        "SI-06-001",
+        "SI-06-008"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -35,12 +40,17 @@
       ],
       "scenario_category": "01-02",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "青少年与学生阶段",
         "校园交往"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-010",
+        "SI-02-002",
+        "SI-02-009",
+        "SI-12-004"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -59,12 +69,17 @@
       ],
       "scenario_category": "01-03",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "青少年与学生阶段",
         "师生关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-04-003",
+        "SI-05-006",
+        "SI-02-004",
+        "SI-06-008"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -83,12 +98,17 @@
       ],
       "scenario_category": "01-04",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "青少年与学生阶段",
         "家庭关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-007",
+        "SI-05-005",
+        "SI-05-008",
+        "SI-08-006"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -107,12 +127,17 @@
       ],
       "scenario_category": "01-05",
       "problem_type": "07",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "青少年与学生阶段",
         "青少年情感"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-004",
+        "SI-05-005",
+        "SI-06-008",
+        "SI-12-007"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -131,12 +156,17 @@
       ],
       "scenario_category": "01-06",
       "problem_type": "07",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "青少年与学生阶段",
         "自我成长"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-002",
+        "SI-01-004",
+        "SI-12-001",
+        "SI-12-006"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -155,12 +185,17 @@
       ],
       "scenario_category": "01-07",
       "problem_type": "05",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "青少年与学生阶段",
         "网络社交"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-11-002",
+        "SI-11-006",
+        "SI-06-008",
+        "SI-02-004"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -205,12 +240,17 @@
       ],
       "scenario_category": "02-02",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "朋友与校园社交"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-009",
+        "SI-02-002",
+        "SI-02-009",
+        "SI-02-010"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -229,12 +269,17 @@
       ],
       "scenario_category": "02-03",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "校园恋爱与情感"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-06-004",
+        "SI-06-008",
+        "SI-08-009",
+        "SI-11-005"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -253,12 +298,17 @@
       ],
       "scenario_category": "02-04",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "学习与校园合作"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-003",
+        "SI-03-001",
+        "SI-03-003",
+        "SI-05-005"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -277,12 +327,17 @@
       ],
       "scenario_category": "02-05",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "社团与学生组织"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-010",
+        "SI-03-006",
+        "SI-05-005",
+        "SI-12-007"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -301,12 +356,17 @@
       ],
       "scenario_category": "02-06",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "师生与导师关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-04-009",
+        "SI-05-002",
+        "SI-05-009",
+        "SI-04-003"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -325,12 +385,17 @@
       ],
       "scenario_category": "02-07",
       "problem_type": "06",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "兼职、实习与求职"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-03-007",
+        "SI-06-002",
+        "SI-06-005",
+        "SI-11-007"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -349,12 +414,17 @@
       ],
       "scenario_category": "02-08",
       "problem_type": "02",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "金钱与消费问题"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-006",
+        "SI-03-002",
+        "SI-03-007",
+        "SI-09-010"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -373,12 +443,17 @@
       ],
       "scenario_category": "02-09",
       "problem_type": "07",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "个人成长与校园适应"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-010",
+        "SI-10-008",
+        "SI-12-002",
+        "SI-12-009"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -397,12 +472,17 @@
       ],
       "scenario_category": "02-10",
       "problem_type": "05",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "校园安全与风险"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-06-008",
+        "SI-11-009",
+        "SI-11-010",
+        "SI-02-004"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -421,14 +501,17 @@
       ],
       "scenario_category": "02-01",
       "problem_type": "04",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "宿舍与室友关系",
         "第一批内容建设"
       ],
       "related_articles": [
-        "SI-01-001"
+        "SI-01-001",
+        "SI-02-003",
+        "SI-05-005",
+        "SI-02-001"
       ],
       "related_modules": [
         "01",
@@ -448,13 +531,18 @@
       ],
       "scenario_category": "02-01",
       "problem_type": "04",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "宿舍与室友关系",
         "第一批内容建设"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-003",
+        "SI-02-004",
+        "SI-05-005",
+        "SI-11-003"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -473,13 +561,18 @@
       ],
       "scenario_category": "02-01",
       "problem_type": "02",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "宿舍与室友关系",
         "第一批内容建设"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-003",
+        "SI-02-006",
+        "SI-03-007",
+        "SI-09-007"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -498,14 +591,17 @@
       ],
       "scenario_category": "02-02",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "大学生与校园生活阶段",
         "朋友与校园社交",
         "第一批内容建设"
       ],
       "related_articles": [
-        "SI-01-001"
+        "SI-01-001",
+        "SI-01-005",
+        "SI-01-007",
+        "SI-02-008"
       ],
       "related_modules": [
         "01",
@@ -525,12 +621,17 @@
       ],
       "scenario_category": "03-01",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "职场适应"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-07-001",
+        "SI-07-002",
+        "SI-12-002",
+        "SI-12-009"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -549,12 +650,17 @@
       ],
       "scenario_category": "03-02",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "上下级关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-07-002",
+        "SI-07-008",
+        "SI-03-008",
+        "SI-05-005"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -573,12 +679,17 @@
       ],
       "scenario_category": "03-03",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "同事关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-07-003",
+        "SI-07-005",
+        "SI-03-001",
+        "SI-06-001"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -597,12 +708,17 @@
       ],
       "scenario_category": "03-04",
       "problem_type": "02",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "工作分配"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-07-005",
+        "SI-03-006",
+        "SI-04-007",
+        "SI-05-002"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -621,12 +737,17 @@
       ],
       "scenario_category": "03-05",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "职场沟通"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-07-004",
+        "SI-05-001",
+        "SI-05-009",
+        "SI-01-007"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -645,12 +766,17 @@
       ],
       "scenario_category": "03-06",
       "problem_type": "06",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "职业发展"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-07-007",
+        "SI-07-010",
+        "SI-10-003",
+        "SI-10-005"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -669,12 +795,17 @@
       ],
       "scenario_category": "03-07",
       "problem_type": "05",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "劳动权益"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-07-008",
+        "SI-11-004",
+        "SI-11-007",
+        "SI-06-007"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -693,12 +824,17 @@
       ],
       "scenario_category": "03-08",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "人际边界"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-004",
+        "SI-05-005",
+        "SI-07-003",
+        "SI-11-002"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -717,12 +853,17 @@
       ],
       "scenario_category": "03-09",
       "problem_type": "05",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "职场风险"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-06-008",
+        "SI-07-006",
+        "SI-11-007",
+        "SI-11-009"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -741,12 +882,17 @@
       ],
       "scenario_category": "03-10",
       "problem_type": "06",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "毕业生与初入职场阶段",
         "经济独立与生活适应"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-09-001",
+        "SI-09-002",
+        "SI-09-005",
+        "SI-09-007"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -765,12 +911,17 @@
       ],
       "scenario_category": "04-01",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "成年人日常社会生活阶段",
         "朋友关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-003",
+        "SI-02-008",
+        "SI-02-006",
+        "SI-05-002"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -789,12 +940,17 @@
       ],
       "scenario_category": "04-02",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "成年人日常社会生活阶段",
         "社会交往"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-002",
+        "SI-01-004",
+        "SI-06-006",
+        "SI-03-001"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -813,12 +969,17 @@
       ],
       "scenario_category": "04-03",
       "problem_type": "02",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "成年人日常社会生活阶段",
         "金钱往来"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-006",
+        "SI-03-007",
+        "SI-09-007",
+        "SI-09-010"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -837,12 +998,17 @@
       ],
       "scenario_category": "04-04",
       "problem_type": "04",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "成年人日常社会生活阶段",
         "邻里关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-001",
+        "SI-04-002",
+        "SI-05-006",
+        "SI-02-004"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -861,12 +1027,17 @@
       ],
       "scenario_category": "04-05",
       "problem_type": "05",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "成年人日常社会生活阶段",
         "租房生活"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-11-003",
+        "SI-11-004",
+        "SI-03-007",
+        "SI-10-006"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -885,12 +1056,17 @@
       ],
       "scenario_category": "04-06",
       "problem_type": "02",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "成年人日常社会生活阶段",
         "人情往来"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-005",
+        "SI-03-002",
+        "SI-05-005",
+        "SI-06-006"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -909,12 +1085,17 @@
       ],
       "scenario_category": "04-07",
       "problem_type": "02",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "成年人日常社会生活阶段",
         "消费生活"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-01-002",
+        "SI-01-004",
+        "SI-09-002",
+        "SI-09-001"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -933,12 +1114,17 @@
       ],
       "scenario_category": "04-08",
       "problem_type": "05",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "成年人日常社会生活阶段",
         "社会安全"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-11-001",
+        "SI-11-003",
+        "SI-06-005",
+        "SI-06-007"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -957,12 +1143,17 @@
       ],
       "scenario_category": "04-09",
       "problem_type": "07",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "成年人日常社会生活阶段",
         "自我成长"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-12-001",
+        "SI-12-006",
+        "SI-01-002",
+        "SI-06-010"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -981,12 +1172,17 @@
       ],
       "scenario_category": "05-01",
       "problem_type": "06",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "恋爱选择"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-003",
+        "SI-06-001",
+        "SI-06-002",
+        "SI-08-001"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1005,12 +1201,17 @@
       ],
       "scenario_category": "05-02",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "恋爱相处"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-006",
+        "SI-05-006",
+        "SI-02-001",
+        "SI-12-002"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1029,12 +1230,17 @@
       ],
       "scenario_category": "05-03",
       "problem_type": "06",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "婚前问题"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-003",
+        "SI-08-005",
+        "SI-09-010",
+        "SI-03-005"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1053,12 +1259,17 @@
       ],
       "scenario_category": "05-04",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "婚后生活"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-004",
+        "SI-08-005",
+        "SI-05-005",
+        "SI-08-006"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1077,12 +1288,17 @@
       ],
       "scenario_category": "05-05",
       "problem_type": "04",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "夫妻沟通"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-006",
+        "SI-05-006",
+        "SI-06-004",
+        "SI-11-005"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1101,12 +1317,17 @@
       ],
       "scenario_category": "05-06",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "家庭边界"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-008",
+        "SI-02-004",
+        "SI-08-005",
+        "SI-05-005"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1125,12 +1346,17 @@
       ],
       "scenario_category": "05-07",
       "problem_type": "03",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "忠诚与信任"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-009",
+        "SI-01-008",
+        "SI-06-002",
+        "SI-06-005"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1149,12 +1375,17 @@
       ],
       "scenario_category": "05-08",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "子女问题"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-007",
+        "SI-08-006",
+        "SI-08-005",
+        "SI-05-006"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1173,12 +1404,17 @@
       ],
       "scenario_category": "05-09",
       "problem_type": "04",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "婚姻危机"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-010",
+        "SI-08-009",
+        "SI-06-008",
+        "SI-11-009"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1197,12 +1433,17 @@
       ],
       "scenario_category": "05-10",
       "problem_type": "02",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "恋爱、婚姻与伴侣关系阶段",
         "家庭财务与财产"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-09-010",
+        "SI-08-005",
+        "SI-11-008",
+        "SI-03-008"
+      ],
       "related_modules": [
         "01",
         "02",
@@ -1221,12 +1462,17 @@
       ],
       "scenario_category": "06-01",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "家庭关系与代际关系阶段",
         "亲子关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-007",
+        "SI-08-006",
+        "SI-05-003",
+        "SI-05-010"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -1245,12 +1491,17 @@
       ],
       "scenario_category": "06-02",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "家庭关系与代际关系阶段",
         "父母养老"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-004",
+        "SI-03-005",
+        "SI-08-006",
+        "SI-09-003"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -1269,12 +1520,17 @@
       ],
       "scenario_category": "06-03",
       "problem_type": "04",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "家庭关系与代际关系阶段",
         "兄弟姐妹关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-006",
+        "SI-03-005",
+        "SI-11-008",
+        "SI-02-001"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -1293,12 +1549,17 @@
       ],
       "scenario_category": "06-04",
       "problem_type": "02",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "家庭关系与代际关系阶段",
         "家庭财务"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-09-010",
+        "SI-08-005",
+        "SI-03-005",
+        "SI-11-008"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -1317,12 +1578,17 @@
       ],
       "scenario_category": "06-05",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "家庭关系与代际关系阶段",
         "亲属交往"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-004",
+        "SI-05-005",
+        "SI-08-008",
+        "SI-12-007"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -1341,12 +1607,17 @@
       ],
       "scenario_category": "06-06",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "家庭关系与代际关系阶段",
         "亲家关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-005",
+        "SI-08-006",
+        "SI-03-005",
+        "SI-05-008"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -1365,12 +1636,17 @@
       ],
       "scenario_category": "06-07",
       "problem_type": "04",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "家庭关系与代际关系阶段",
         "家庭责任分配"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-004",
+        "SI-08-005",
+        "SI-03-005",
+        "SI-12-007"
+      ],
       "related_modules": [
         "02",
         "03",
@@ -1389,12 +1665,17 @@
       ],
       "scenario_category": "07-01",
       "problem_type": "07",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "中年生活阶段",
         "事业压力"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-07-009",
+        "SI-07-010",
+        "SI-10-005",
+        "SI-12-009"
+      ],
       "related_modules": [
         "02",
         "07",
@@ -1413,12 +1694,17 @@
       ],
       "scenario_category": "07-02",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "中年生活阶段",
         "夫妻关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-006",
+        "SI-08-009",
+        "SI-08-004",
+        "SI-12-002"
+      ],
       "related_modules": [
         "02",
         "07",
@@ -1437,12 +1723,17 @@
       ],
       "scenario_category": "07-03",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "中年生活阶段",
         "子女教育"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-007",
+        "SI-01-002",
+        "SI-08-006",
+        "SI-10-009"
+      ],
       "related_modules": [
         "02",
         "07",
@@ -1461,12 +1752,17 @@
       ],
       "scenario_category": "07-04",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "中年生活阶段",
         "父母养老"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-09-003",
+        "SI-10-009",
+        "SI-08-004",
+        "SI-10-008"
+      ],
       "related_modules": [
         "02",
         "07",
@@ -1485,12 +1781,17 @@
       ],
       "scenario_category": "07-05",
       "problem_type": "02",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "中年生活阶段",
         "家庭财务"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-09-002",
+        "SI-09-007",
+        "SI-10-005",
+        "SI-09-008"
+      ],
       "related_modules": [
         "02",
         "07",
@@ -1509,12 +1810,17 @@
       ],
       "scenario_category": "07-06",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "中年生活阶段",
         "人际关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-010",
+        "SI-02-009",
+        "SI-02-003",
+        "SI-12-002"
+      ],
       "related_modules": [
         "02",
         "07",
@@ -1533,12 +1839,17 @@
       ],
       "scenario_category": "07-07",
       "problem_type": "06",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "中年生活阶段",
         "人生选择"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-10-009",
+        "SI-10-005",
+        "SI-07-010",
+        "SI-10-008"
+      ],
       "related_modules": [
         "02",
         "07",
@@ -1557,12 +1868,17 @@
       ],
       "scenario_category": "07-08",
       "problem_type": "07",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "中年生活阶段",
         "健康与生活"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-12-003",
+        "SI-10-009",
+        "SI-09-003",
+        "SI-12-009"
+      ],
       "related_modules": [
         "02",
         "07",
@@ -1581,12 +1897,17 @@
       ],
       "scenario_category": "08-01",
       "problem_type": "06",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "老年生活与晚年阶段",
         "养老生活"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-005",
+        "SI-08-006",
+        "SI-10-009",
+        "SI-03-005"
+      ],
       "related_modules": [
         "02",
         "06",
@@ -1605,12 +1926,17 @@
       ],
       "scenario_category": "08-02",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "老年生活与晚年阶段",
         "子女关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-008",
+        "SI-08-006",
+        "SI-05-002",
+        "SI-02-004"
+      ],
       "related_modules": [
         "02",
         "06",
@@ -1629,12 +1955,17 @@
       ],
       "scenario_category": "08-03",
       "problem_type": "05",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "老年生活与晚年阶段",
         "财产保护"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-11-008",
+        "SI-11-004",
+        "SI-09-010",
+        "SI-06-006"
+      ],
       "related_modules": [
         "02",
         "06",
@@ -1653,12 +1984,17 @@
       ],
       "scenario_category": "08-04",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "老年生活与晚年阶段",
         "亲密关系"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-009",
+        "SI-11-005",
+        "SI-06-008",
+        "SI-02-004"
+      ],
       "related_modules": [
         "02",
         "06",
@@ -1677,12 +2013,17 @@
       ],
       "scenario_category": "08-05",
       "problem_type": "01",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "老年生活与晚年阶段",
         "社会交往"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-010",
+        "SI-02-003",
+        "SI-02-009",
+        "SI-12-001"
+      ],
       "related_modules": [
         "02",
         "06",
@@ -1701,12 +2042,17 @@
       ],
       "scenario_category": "08-06",
       "problem_type": "07",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "老年生活与晚年阶段",
         "健康照护"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-08-004",
+        "SI-09-003",
+        "SI-10-009",
+        "SI-12-007"
+      ],
       "related_modules": [
         "02",
         "06",
@@ -1725,12 +2071,17 @@
       ],
       "scenario_category": "08-07",
       "problem_type": "05",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "老年生活与晚年阶段",
         "社会风险"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-11-001",
+        "SI-06-005",
+        "SI-06-007",
+        "SI-11-003"
+      ],
       "related_modules": [
         "02",
         "06",
@@ -1749,12 +2100,17 @@
       ],
       "scenario_category": "08-08",
       "problem_type": "06",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "老年生活与晚年阶段",
         "晚年规划"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-10-001",
+        "SI-10-009",
+        "SI-08-005",
+        "SI-09-005"
+      ],
       "related_modules": [
         "02",
         "06",
@@ -1775,13 +2131,18 @@
       ],
       "scenario_category": "03-08",
       "problem_type": "04",
-      "status": "planned",
+      "status": "draft",
       "tags": [
         "跨阶段",
         "边界",
         "冲突"
       ],
-      "related_articles": [],
+      "related_articles": [
+        "SI-02-001",
+        "SI-02-004",
+        "SI-10-008",
+        "SI-05-009"
+      ],
       "related_modules": [
         "02",
         "05",

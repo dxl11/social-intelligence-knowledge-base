@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "modules": [
     {
       "id": "01",
@@ -9,7 +9,7 @@
       "title": "人性与行为心理学",
       "englishTitle": "Human Nature and Behavioral Psychology",
       "summary": "研究人的欲望、动机、情绪、认知偏差与群体行为，帮助理解行为背后的心理机制。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "02",
@@ -18,7 +18,7 @@
       "title": "人际关系与社会交往",
       "englishTitle": "Interpersonal Relationships and Social Interaction",
       "summary": "研究关系建立、维护、边界、冲突与终止，帮助理解人与人如何长期互动。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "03",
@@ -27,7 +27,7 @@
       "title": "利益交换与博弈思维",
       "englishTitle": "Interest Exchange and Game Thinking",
       "summary": "研究利益结构、合作竞争、谈判激励与议价能力，帮助识别现实中的交换关系。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "04",
@@ -36,7 +36,7 @@
       "title": "社会规则与组织运行",
       "englishTitle": "Social Rules and Organizational Functioning",
       "summary": "研究正式与非正式规则、权力结构、组织行为与社会资本，帮助理解社会如何运转。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "05",
@@ -45,7 +45,7 @@
       "title": "沟通表达与说话艺术",
       "englishTitle": "Communication and Expression",
       "summary": "研究表达、倾听、说服、拒绝与冲突沟通，帮助提升真实场景中的沟通质量。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "06",
@@ -54,7 +54,7 @@
       "title": "识人、辨人和风险识别",
       "englishTitle": "People Assessment and Risk Identification",
       "summary": "研究行为观察、可信度判断、操纵识别与错误归因，帮助降低识人偏差。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "07",
@@ -63,7 +63,7 @@
       "title": "职场生存与发展",
       "englishTitle": "Workplace Survival and Development",
       "summary": "研究组织规则、协作汇报、绩效交换、职业风险与长期发展，帮助理解职场现实。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "08",
@@ -72,7 +72,7 @@
       "title": "家庭、婚姻与亲密关系",
       "englishTitle": "Family, Marriage and Intimate Relationships",
       "summary": "研究亲密关系、婚姻分工、家庭冲突、亲子与代际影响，帮助理解最亲近的关系。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "09",
@@ -81,7 +81,7 @@
       "title": "财富、资源与现实利益",
       "englishTitle": "Wealth, Resources and Practical Interests",
       "summary": "研究财富认知、消费决策、信用债务、资源分配与金钱关系，帮助建立现实财务判断。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "10",
@@ -90,7 +90,7 @@
       "title": "人生决策与认知升级",
       "englishTitle": "Life Decisions and Cognitive Upgrade",
       "summary": "研究决策质量、概率思维、机会成本、系统分析与复盘学习，帮助提高选择质量。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "11",
@@ -99,7 +99,7 @@
       "title": "社会风险与自我保护",
       "englishTitle": "Social Risks and Self-Protection",
       "summary": "研究诈骗、隐私、交易、合同、关系操纵与危机应对，帮助建立基本风险防范意识。",
-      "status": "planned"
+      "status": "draft"
     },
     {
       "id": "12",
@@ -108,7 +108,7 @@
       "title": "认知成长与个人修养",
       "englishTitle": "Cognitive Growth and Personal Cultivation",
       "summary": "研究自我认知、情绪调节、独立判断、边界意识与人格发展，帮助形成长期修养。",
-      "status": "planned"
+      "status": "draft"
     }
   ]
 }

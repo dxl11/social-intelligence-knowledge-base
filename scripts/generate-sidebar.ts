@@ -1,4 +1,4 @@
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdirSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 import {
   indexScenarioArticles,
@@ -8,6 +8,7 @@ import {
 import { stringifyFrontMatter } from './lib/frontmatter.ts'
 import { generateGithubIndex } from './generate-github-index.ts'
 import { rewriteKnowledgeLinksForSite } from './lib/github-links.ts'
+import { generateAttachmentPages } from './lib/generate-attachment-pages.ts'
 import { buildScenarioSidebar, generateScenarioPages } from './lib/generate-scenario-pages.ts'
 import {
   loadArticles,
@@ -20,6 +21,7 @@ import {
 } from './lib/load-knowledge.ts'
 import { DOCS_DIR, VITEPRESS_DIR } from './lib/paths.ts'
 import { STATUS_LABELS, articlePagePath, scenarioPagePath } from './lib/scenario-ids.ts'
+import { writeUtf8File } from './lib/write-text-file.ts'
 import type {
   ArticleMeta,
   KnowledgeModule,
@@ -50,10 +52,11 @@ export function generateSidebar(): void {
   writeArticlePages(modules, topics, articles, scenarios)
   writeArticleIndex(articles)
   generateScenarioPages(modules, lifeStages, problemTypes, scenarios, scenarioArticles, articles)
+  const attachments = generateAttachmentPages()
   generateGithubIndex()
 
   console.log(
-    `已生成侧边栏、${topics.length} 个主题导航页、${articles.length} 个理论文章阅读页、${lifeStages.length} 个人生阶段，以及 ${scenarios.length} 个场景阅读页。`
+    `已生成侧边栏、${topics.length} 个主题导航页、${articles.length} 个理论文章阅读页、${lifeStages.length} 个人生阶段、${scenarios.length} 个场景阅读页、${attachments.cases} 个案例阅读页、${attachments.models} 个模型阅读页，以及 ${attachments.glossary} 个术语阅读页。`
   )
 }
 
@@ -146,7 +149,7 @@ ${scenarioLinks.join(',\n')}
 `
 
   mkdirSync(VITEPRESS_DIR, { recursive: true })
-  writeFileSync(join(VITEPRESS_DIR, 'sidebar.generated.ts'), fileContent, 'utf8')
+  writeUtf8File(join(VITEPRESS_DIR, 'sidebar.generated.ts'), fileContent, 'utf8')
 }
 
 /**
@@ -239,7 +242,7 @@ ${scenarioLines.join('\n')}
 3. 如需处理具体生活问题，可进入[人生阶段](/life-stages/)或[现实问题](/problems/)。
 `
 
-      writeFileSync(join(topicDir, `${topic.id}.md`), content, 'utf8')
+      writeUtf8File(join(topicDir, `${topic.id}.md`), content, 'utf8')
     }
   }
 }
@@ -303,7 +306,7 @@ function writeArticlePages(
       ''
     ].join('\n')
 
-    writeFileSync(join(outputDir, `${meta.id}.md`), header, 'utf8')
+    writeUtf8File(join(outputDir, `${meta.id}.md`), header, 'utf8')
   }
 }
 
@@ -340,7 +343,7 @@ ${lines.join('\n')}
 `
 
   mkdirSync(join(DOCS_DIR, 'articles'), { recursive: true })
-  writeFileSync(join(DOCS_DIR, 'articles', 'index.md'), content, 'utf8')
+  writeUtf8File(join(DOCS_DIR, 'articles', 'index.md'), content, 'utf8')
 }
 
 /**

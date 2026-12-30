@@ -13,7 +13,7 @@ Family and Intergenerational Relations
 
 按家庭角色和代际关系归类，不以年龄作为唯一划分标准。
 
-建设状态：**规划中**
+建设状态：**草稿**
 
 本阶段用于组织真实生活中的常见处境，不把年龄当作唯一分类标准。同一问题可以同时出现在其他人生阶段中。
 
@@ -29,13 +29,13 @@ Family and Intergenerational Relations
 
 ## 具体现实问题目录
 
-- [亲子冲突长期无法沟通时如何拆解问题](/scenarios/generated/FAM-001) · FAM-001 · 规划中 · 家庭关系与代际关系阶段 · 人际关系困境
-- [父母养老责任在子女之间分配不均时如何处理](/scenarios/generated/FAM-002) · FAM-002 · 规划中 · 家庭关系与代际关系阶段 · 人际关系困境
-- [兄弟姐妹因赡养或财产发生矛盾时如何处理](/scenarios/generated/FAM-003) · FAM-003 · 规划中 · 家庭关系与代际关系阶段 · 冲突与矛盾
-- [家庭共同财务缺少规则时如何建立边界](/scenarios/generated/FAM-004) · FAM-004 · 规划中 · 家庭关系与代际关系阶段 · 利益与金钱纠纷
-- [亲属频繁干涉私人决定时如何应对](/scenarios/generated/FAM-005) · FAM-005 · 规划中 · 家庭关系与代际关系阶段 · 人际关系困境
-- [亲家之间因礼俗或责任发生冲突时如何处理](/scenarios/generated/FAM-006) · FAM-006 · 规划中 · 家庭关系与代际关系阶段 · 人际关系困境
-- [家庭责任长期由一人承担时如何重新协商](/scenarios/generated/FAM-007) · FAM-007 · 规划中 · 家庭关系与代际关系阶段 · 冲突与矛盾
+- [亲子冲突长期无法沟通时如何拆解问题](/scenarios/generated/FAM-001) · FAM-001 · 草稿 · 家庭关系与代际关系阶段 · 人际关系困境
+- [父母养老责任在子女之间分配不均时如何处理](/scenarios/generated/FAM-002) · FAM-002 · 草稿 · 家庭关系与代际关系阶段 · 人际关系困境
+- [兄弟姐妹因赡养或财产发生矛盾时如何处理](/scenarios/generated/FAM-003) · FAM-003 · 草稿 · 家庭关系与代际关系阶段 · 冲突与矛盾
+- [家庭共同财务缺少规则时如何建立边界](/scenarios/generated/FAM-004) · FAM-004 · 草稿 · 家庭关系与代际关系阶段 · 利益与金钱纠纷
+- [亲属频繁干涉私人决定时如何应对](/scenarios/generated/FAM-005) · FAM-005 · 草稿 · 家庭关系与代际关系阶段 · 人际关系困境
+- [亲家之间因礼俗或责任发生冲突时如何处理](/scenarios/generated/FAM-006) · FAM-006 · 草稿 · 家庭关系与代际关系阶段 · 人际关系困境
+- [家庭责任长期由一人承担时如何重新协商](/scenarios/generated/FAM-007) · FAM-007 · 草稿 · 家庭关系与代际关系阶段 · 冲突与矛盾
 
 ## 关联理论知识
 
@@ -53,7 +53,7 @@ Family and Intergenerational Relations
 
 ## 文章建设状态
 
-- 规划中：7
+- 草稿：7
 
 规划中的条目只表示已经立项，不代表正文已经完成。
 
